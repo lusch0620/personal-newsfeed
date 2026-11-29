@@ -1,62 +1,19 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "2 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-        "refId": "4585632dfb7f",
-        "source": "CNBC Finance"
-      },
-      {
-        "text": "Liesman: Nvidia whiplash tests Kevin Warsh\u2019s push to read market signals",
-        "refId": "f102b4113635",
-        "source": "CNBC Finance"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "FIG \u2014 Asset & Wealth Management": {
     "lede": "No stories in this lane today.",
     "bullets": []
   },
   "FIG \u2014 Insurance": {
-    "lede": "5 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "Starr confirms underwriting and claims leadership structure for International and London divisions",
-        "refId": "c20c63b3428d",
-        "source": "Reinsurance News"
-      },
-      {
-        "text": "Lockton continues growth across Middle East and Africa with two senior promotions",
-        "refId": "e386a3bc1e4e",
-        "source": "Reinsurance News"
-      },
-      {
-        "text": "Boards of SCOR and Japan Post Insurance approve reinsurance partnership",
-        "refId": "c1e452c167ce",
-        "source": "Reinsurance News"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "5 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "Truelayer and Papa John\u2019s transact AI-powered agentic Pay by Bank payment",
-        "refId": "26abe22b42df",
-        "source": "Finextra"
-      },
-      {
-        "text": "Binance withdrawals back online after $6.3 bn loss in cyberattack",
-        "refId": "1e40ade39267",
-        "source": "Finextra"
-      },
-      {
-        "text": "SAP may cut 10,000 jobs to make room for AI",
-        "refId": "aefb1653091e",
-        "source": "Finextra"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "PE & Deals": {
     "lede": "No stories in this lane today.",
@@ -66,38 +23,33 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Chinese shares soar after Beijing signals more support",
-        "refId": "f7692390b7b1",
+        "text": "Copper thieves prey on Japan\u2019s ancient shrines in AI frenzy",
+        "refId": "599bc1916279",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Ladbrokes owner to settle Australia money laundering case",
-        "refId": "4c7eb65b364d",
+        "text": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+        "refId": "4720ae3fa2d2",
         "source": "Financial Times Markets"
       },
       {
-        "text": "92 Labour MPs call for Rosebank oilfield to be rejected",
-        "refId": "b5e4907f40dc",
+        "text": "How to get more UK money into UK equity markets",
+        "refId": "7e4fa03932f8",
         "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
-    "lede": "5 stories in this lane today.",
+    "lede": "2 stories in this lane today.",
     "bullets": [
       {
-        "text": "Third Places Are So Back",
-        "refId": "9daba69a4678",
+        "text": "The Diversification Dilemma: How the AI Trade Has Changed Investing",
+        "refId": "df19cf4dc1ca",
         "source": "The Daily Upside"
       },
       {
-        "text": "Pentagon Urges Detroit to Spread Its Wings and Fly Into the Drone Biz",
-        "refId": "f5721b9cf24e",
-        "source": "The Daily Upside"
-      },
-      {
-        "text": "Inflation, GDP Both Run Hot in Latest Commerce Department Data",
-        "refId": "17f109ef183d",
+        "text": "US Firms\u2019 2027 Resolutions Probably Won\u2019t Include Cutting Back on M&A",
+        "refId": "5b480c8b67e5",
         "source": "The Daily Upside"
       }
     ]
@@ -110,19 +62,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "My podcast with Hasan",
-        "refId": "6095bc91f8bf",
+        "text": "Disempowerment vs. net disempowerment",
+        "refId": "a6de81ef48bc",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "The mental illness theory of politics is modestly underrated",
-        "refId": "9f6b8c2f98b2",
+        "text": "Saturday assorted links",
+        "refId": "f05b2ba589a8",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "India is on the Move",
-        "refId": "94718fd26bd5",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "It\u2019s now or never for permitting reform in Congress",
+        "refId": "a002da5a2448",
+        "source": "Noahpinion (Noah Smith)"
       }
     ]
   },
@@ -130,19 +82,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Third Places Are So Back",
-        "refId": "9daba69a4678",
-        "source": "The Daily Upside"
+        "text": "Copper thieves prey on Japan\u2019s ancient shrines in AI frenzy",
+        "refId": "599bc1916279",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "Pentagon Urges Detroit to Spread Its Wings and Fly Into the Drone Biz",
-        "refId": "f5721b9cf24e",
-        "source": "The Daily Upside"
+        "text": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+        "refId": "4720ae3fa2d2",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "Inflation, GDP Both Run Hot in Latest Commerce Department Data",
-        "refId": "17f109ef183d",
-        "source": "The Daily Upside"
+        "text": "How to get more UK money into UK equity markets",
+        "refId": "7e4fa03932f8",
+        "source": "Financial Times Markets"
       }
     ]
   },
@@ -179,7 +131,7 @@
     },
     {
       "nm": "KBW Banks",
-      "v": 165.9454,
+      "v": 165.945,
       "base": 163.17,
       "bp": false
     }
