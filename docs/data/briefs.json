@@ -1,19 +1,47 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "1 story in this lane today.",
+    "bullets": [
+      {
+        "text": "Amalgamated Bank taps Morgan Stanley exec for sustainability chief",
+        "refId": "0271c18df765",
+        "source": "Banking Dive"
+      }
+    ]
   },
   "FIG \u2014 Asset & Wealth Management": {
     "lede": "No stories in this lane today.",
     "bullets": []
   },
   "FIG \u2014 Insurance": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "FEMA OKs $162 Million for Disaster Recovery, Mitigation in Western States",
+        "refId": "3747ee4d0512",
+        "source": "Insurance Journal"
+      },
+      {
+        "text": "Judge Clears New York Rent Freeze Backed by Mayor Mamdani",
+        "refId": "b4a43401f04f",
+        "source": "Insurance Journal"
+      },
+      {
+        "text": "California Commissioner Orders One-Year Insurance Moratorium After Fire",
+        "refId": "9022de4113c3",
+        "source": "Insurance Journal"
+      }
+    ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "1 story in this lane today.",
+    "bullets": [
+      {
+        "text": "Briqs raises \u20ac1.5m to let payment companies offer financing under their own brand",
+        "refId": "5c33b6cab6cc",
+        "source": "Finextra"
+      }
+    ]
   },
   "PE & Deals": {
     "lede": "No stories in this lane today.",
@@ -23,24 +51,24 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Copper thieves prey on Japan\u2019s ancient shrines in AI frenzy",
-        "refId": "599bc1916279",
+        "text": "UK housebuilders embark on share buyback spree",
+        "refId": "07e6c5864866",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-        "refId": "4720ae3fa2d2",
+        "text": "AI disruption prompts US law firms to delay private equity deals",
+        "refId": "654626c6c114",
         "source": "Financial Times Markets"
       },
       {
-        "text": "How to get more UK money into UK equity markets",
-        "refId": "7e4fa03932f8",
+        "text": "Margaret Atwood takes on trading titan in flap over \u2018bird sushi\u2019 radio tower",
+        "refId": "c516c3b0f683",
         "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
-    "lede": "2 stories in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
         "text": "The Diversification Dilemma: How the AI Trade Has Changed Investing",
@@ -50,6 +78,11 @@
       {
         "text": "US Firms\u2019 2027 Resolutions Probably Won\u2019t Include Cutting Back on M&A",
         "refId": "5b480c8b67e5",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "China\u2019s EV Market Is Finally Out of Juice",
+        "refId": "0b5b0807ce7d",
         "source": "The Daily Upside"
       }
     ]
@@ -62,10 +95,25 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Disempowerment vs. net disempowerment",
-        "refId": "a6de81ef48bc",
+        "text": "Saturday assorted links",
+        "refId": "f05b2ba589a8",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
+      {
+        "text": "It\u2019s now or never for permitting reform in Congress",
+        "refId": "a002da5a2448",
+        "source": "Noahpinion (Noah Smith)"
+      },
+      {
+        "text": "Reading List 11/28/2026",
+        "refId": "c53847d33170",
+        "source": "Construction Physics (Brian Potter)"
+      }
+    ]
+  },
+  "all": {
+    "lede": "5 stories in this lane today.",
+    "bullets": [
       {
         "text": "Saturday assorted links",
         "refId": "f05b2ba589a8",
@@ -75,26 +123,11 @@
         "text": "It\u2019s now or never for permitting reform in Congress",
         "refId": "a002da5a2448",
         "source": "Noahpinion (Noah Smith)"
-      }
-    ]
-  },
-  "all": {
-    "lede": "5 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "Copper thieves prey on Japan\u2019s ancient shrines in AI frenzy",
-        "refId": "599bc1916279",
-        "source": "Financial Times Markets"
       },
       {
-        "text": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-        "refId": "4720ae3fa2d2",
-        "source": "Financial Times Markets"
-      },
-      {
-        "text": "How to get more UK money into UK equity markets",
-        "refId": "7e4fa03932f8",
-        "source": "Financial Times Markets"
+        "text": "Reading List 11/28/2026",
+        "refId": "c53847d33170",
+        "source": "Construction Physics (Brian Potter)"
       }
     ]
   },
@@ -125,8 +158,8 @@
     },
     {
       "nm": "VIX",
-      "v": 23.81,
-      "base": 26.8,
+      "v": 23.41,
+      "base": 23.81,
       "bp": false
     },
     {
