@@ -1,44 +1,80 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "1 story in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
         "text": "Amalgamated Bank taps Morgan Stanley exec for sustainability chief",
         "refId": "0271c18df765",
         "source": "Banking Dive"
+      },
+      {
+        "text": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
+        "refId": "5363ecd86a08",
+        "source": "CNBC Finance"
+      },
+      {
+        "text": "Dive Deposits: FinCEN, StanChart and Barclays see cyber incidents",
+        "refId": "8cf63f938e8c",
+        "source": "Banking Dive"
       }
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "Goldman Says Hedge Funds Return To Buying U.S. Stocks After Month",
+        "refId": "c2d04aecbb56",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "Insider Buying Of U.S. Stocks Hit 18-Month High In November Rout",
+        "refId": "4ce183f5da26",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "Morgan Stanley's Wilson Says Buy Stocks Before Fed Risks Clear",
+        "refId": "afbcfc1edffd",
+        "source": "Financial Advisor Magazine"
+      }
+    ]
   },
   "FIG \u2014 Insurance": {
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "FEMA OKs $162 Million for Disaster Recovery, Mitigation in Western States",
-        "refId": "3747ee4d0512",
+        "text": "Lockton Re Bermuda adds Coates as Senior Broker & Hopper as Broker",
+        "refId": "332bb32d8c7a",
+        "source": "Reinsurance News"
+      },
+      {
+        "text": "AM Best Revises Outlooks to Negative for Leatherstocking Insurance",
+        "refId": "fdb21ae7e7b0",
         "source": "Insurance Journal"
       },
       {
-        "text": "Judge Clears New York Rent Freeze Backed by Mayor Mamdani",
-        "refId": "b4a43401f04f",
-        "source": "Insurance Journal"
-      },
-      {
-        "text": "California Commissioner Orders One-Year Insurance Moratorium After Fire",
-        "refId": "9022de4113c3",
+        "text": "Luxury Home Insurance Payouts Under Threat From UK Flood Reforms",
+        "refId": "6aadd5db233a",
         "source": "Insurance Journal"
       }
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "1 story in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
         "text": "Briqs raises \u20ac1.5m to let payment companies offer financing under their own brand",
         "refId": "5c33b6cab6cc",
+        "source": "Finextra"
+      },
+      {
+        "text": "AI investment startup Supertake raises $20m",
+        "refId": "bb7f861f57ae",
+        "source": "Finextra"
+      },
+      {
+        "text": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
+        "refId": "4cba3a475837",
         "source": "Finextra"
       }
     ]
@@ -51,18 +87,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "UK housebuilders embark on share buyback spree",
-        "refId": "07e6c5864866",
+        "text": "Macro Trades: Alpha Generation",
+        "refId": "7f35ed5fd269",
+        "source": "Capital Flows Research"
+      },
+      {
+        "text": "America\u2019s retirees are more vulnerable than they might think",
+        "refId": "7c3bf4369d6d",
         "source": "Financial Times Markets"
       },
       {
-        "text": "AI disruption prompts US law firms to delay private equity deals",
-        "refId": "654626c6c114",
-        "source": "Financial Times Markets"
-      },
-      {
-        "text": "Margaret Atwood takes on trading titan in flap over \u2018bird sushi\u2019 radio tower",
-        "refId": "c516c3b0f683",
+        "text": "Gold industry calls for crackdown on $90bn illicit trade",
+        "refId": "ae2c47235fb6",
         "source": "Financial Times Markets"
       }
     ]
@@ -95,19 +131,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Saturday assorted links",
-        "refId": "f05b2ba589a8",
+        "text": "Can America grow its way out of debt?",
+        "refId": "d2b21043c1c8",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "It\u2019s now or never for permitting reform in Congress",
-        "refId": "a002da5a2448",
-        "source": "Noahpinion (Noah Smith)"
+        "text": "Sunday assorted links",
+        "refId": "c3858eafcafa",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Reading List 11/28/2026",
-        "refId": "c53847d33170",
-        "source": "Construction Physics (Brian Potter)"
+        "text": "Satya Nadella Says Trailing the AI Frontier by 3 to 6 Months Works at 5% to 20% of the Compute. Here Is the License That Makes It Work.",
+        "refId": "bc16aaca9856",
+        "source": "The AI Corner (Ruben Dominguez)"
       }
     ]
   },
@@ -115,57 +151,57 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Saturday assorted links",
-        "refId": "f05b2ba589a8",
+        "text": "Can America grow its way out of debt?",
+        "refId": "d2b21043c1c8",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "It\u2019s now or never for permitting reform in Congress",
-        "refId": "a002da5a2448",
-        "source": "Noahpinion (Noah Smith)"
+        "text": "The Diversification Dilemma: How the AI Trade Has Changed Investing",
+        "refId": "df19cf4dc1ca",
+        "source": "The Daily Upside"
       },
       {
-        "text": "Reading List 11/28/2026",
-        "refId": "c53847d33170",
-        "source": "Construction Physics (Brian Potter)"
+        "text": "US Firms\u2019 2027 Resolutions Probably Won\u2019t Include Cutting Back on M&A",
+        "refId": "5b480c8b67e5",
+        "source": "The Daily Upside"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7297.49,
-      "base": 7201.09,
+      "v": 7344.73,
+      "base": 7182.78,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24129.5,
-      "base": 23733.54,
+      "v": 24479.207,
+      "base": 23585.8,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 50774.94,
-      "base": 50018.7,
+      "v": 50823.73,
+      "base": 50182.95,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 4.936,
+      "v": 4.923,
       "base": 4.848,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 23.41,
+      "v": 21.96,
       "base": 23.81,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 165.945,
-      "base": 163.17,
+      "v": 165.178,
+      "base": 163.73,
       "bp": false
     }
   ]

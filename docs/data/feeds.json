@@ -1,124 +1,5 @@
 [
   {
-    "id": "f05b2ba589a8",
-    "title": "Saturday assorted links",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
-    "source": "Marginal Revolution (Tyler Cowen)",
-    "section": "Learn",
-    "date": "2026-11-28T15:29:06+00:00",
-    "summary_raw": "<p>1. When the Great Stagnation ended.\u00a0 Me from 2020. 2. How history&#8217;s great minds architecht their days. 3. Is regulating robots the key? 4. &#8220;Not merely another scriptural portal\u2014an original, end-to-end verse-by-verse translation and classical commentary synthesis of India\u2019s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight\u2014comparing living traditional [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolu",
-    "summary_ai": {
-      "digest": "Saturday assorted links",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "a002da5a2448",
-    "title": "It\u2019s now or never for permitting reform in Congress",
-    "url": "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform",
-    "source": "Noahpinion (Noah Smith)",
-    "section": "Learn",
-    "date": "2026-11-28T17:17:22+00:00",
-    "summary_raw": "A guest post by Alec Stapp of the Institute for Progress",
-    "summary_ai": {
-      "digest": "It\u2019s now or never for permitting reform in Congress",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "c53847d33170",
-    "title": "Reading List 11/28/2026",
-    "url": "https://www.construction-physics.com/p/reading-list-11282026",
-    "source": "Construction Physics (Brian Potter)",
-    "section": "Learn",
-    "date": "2026-11-28T18:16:29+00:00",
-    "summary_raw": "Prefab startup Boxabl&#8217;s struggles, Asian electricity demand, SpaceX&#8217;s &#8220;Starmind&#8221; satellite constellation, Anthropic&#8217;s internal compute use, and more.",
-    "summary_ai": {
-      "digest": "Reading List 11/28/2026",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "33cd8157d653",
-    "title": "Can a Language Model Write Like an Economist?",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
-    "source": "Marginal Revolution (Tyler Cowen)",
-    "section": "Learn",
-    "date": "2026-11-28T19:24:06+00:00",
-    "summary_raw": "<p>In most comparisons against economists\u2019 prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors\u2019 paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-w",
-    "summary_ai": {
-      "digest": "Can a Language Model Write Like an Economist?",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "f8b24934a431",
-    "title": "I Run a Media Company With 13 Bots and Claude. Here's the Org Chart.",
-    "url": "https://www.the-ai-corner.com/p/run-your-company-grok-bot-claude-ai-operating-system",
-    "source": "The AI Corner (Ruben Dominguez)",
-    "section": "Learn",
-    "date": "2026-11-28T20:29:47+00:00",
-    "summary_raw": "Sixteen bots, nine routines, four Claude seats and one rule: drafts only. The full operating system for running a startup with Grok Bot and Claude.",
-    "summary_ai": {
-      "digest": "I Run a Media Company With 13 Bots and Claude. Here's the Org Chart.",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "07e6c5864866",
-    "title": "UK housebuilders embark on share buyback spree",
-    "url": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-11-29T05:00:18+00:00",
-    "summary_raw": "Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence",
-    "summary_ai": {
-      "digest": "UK housebuilders embark on share buyback spree",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "654626c6c114",
-    "title": "AI disruption prompts US law firms to delay private equity deals",
-    "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-11-29T05:01:08+00:00",
-    "summary_raw": "Investors seek assurance that firms will adapt to the technology with new billing practices",
-    "summary_ai": {
-      "digest": "AI disruption prompts US law firms to delay private equity deals",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "d2b21043c1c8",
     "title": "Can America grow its way out of debt?",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
@@ -170,40 +51,6 @@
     }
   },
   {
-    "id": "c516c3b0f683",
-    "title": "Margaret Atwood takes on trading titan in flap over \u2018bird sushi\u2019 radio tower",
-    "url": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-11-29T15:52:17+00:00",
-    "summary_raw": "Author says Donald Wilson\u2019s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
-    "summary_ai": {
-      "digest": "Margaret Atwood takes on trading titan in flap over \u2018bird sushi\u2019 radio tower",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "feeefc10abd3",
-    "title": "US corn farmers\u2019 push for ethanol \u2018lifeline\u2019 rankles oil refiners",
-    "url": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-11-29T16:00:02+00:00",
-    "summary_raw": "Growers urge Congress to approve year-round sales of E15 as producers struggle to cover farm input costs",
-    "summary_ai": {
-      "digest": "US corn farmers\u2019 push for ethanol \u2018lifeline\u2019 rankles oil refiners",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "c3858eafcafa",
     "title": "Sunday assorted links",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-592",
@@ -247,74 +94,6 @@
     "summary_raw": "The importance of focusing on WHY flows are moving in framing the next big trade",
     "summary_ai": {
       "digest": "Macro Trades: Alpha Generation",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "5c33b6cab6cc",
-    "title": "Briqs raises \u20ac1.5m to let payment companies offer financing under their own brand",
-    "url": "https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand?utm_medium=rssfinextra&utm_source=finextrafeed",
-    "source": "Finextra",
-    "section": "FIG \u2014 Specialty Finance",
-    "date": "2026-11-30T00:01:00+00:00",
-    "summary_raw": "Briqs, a startup founded by former Adyen staffers to help payment companies offer financing under their own brands, has raised \u20ac1.5 million in pre-seed funding.",
-    "summary_ai": {
-      "digest": "Briqs raises \u20ac1.5m to let payment companies offer financing under their own brand",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "0271c18df765",
-    "title": "Amalgamated Bank taps Morgan Stanley exec for sustainability chief",
-    "url": "https://www.bankingdive.com/news/amalgamated-bank-hires-morgan-stanley-alum-sean-wright-cso-sustainability/875806/",
-    "source": "Banking Dive",
-    "section": "FIG \u2014 Banks",
-    "date": "2026-11-30T03:54:00+00:00",
-    "summary_raw": "<figure><div><img src=\"https://imgproxy.divecdn.com/BWG6NCJmli69awaXiB92Z0WZlkUbApOB4i0DlqWlqoI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjY1ODcwMjUzLmpwZw==.webp\" /></div></figure><p>Sean Wright, who was Morgan Stanley&rsquo;s global head of climate transition, will now lead climate and sustainable finance strategy at the bank with a 2045 net-zero target date.</p>",
-    "summary_ai": {
-      "digest": "Amalgamated Bank taps Morgan Stanley exec for sustainability chief",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "5624fc7409aa",
-    "title": "Energy sector confronts $675bn bill for \u2018just in case\u2019 system to reduce disruption",
-    "url": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-11-30T05:00:08+00:00",
-    "summary_raw": "Investment in pipelines, emergency reserves and shipping fleets needed to guard against disruption",
-    "summary_ai": {
-      "digest": "Energy sector confronts $675bn bill for \u2018just in case\u2019 system to reduce disruption",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "a861b24601f1",
-    "title": "\u2018We drilled all the easy wells\u2019: Is America\u2019s fracking boom over?",
-    "url": "https://www.ft.com/content/68be9c58-2789-4f90-aecc-6ff3f2374353?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-11-30T05:00:08+00:00",
-    "summary_raw": "Oil groups cut investment as Permian Basin output expected to peak in 2033",
-    "summary_ai": {
-      "digest": "\u2018We drilled all the easy wells\u2019: Is America\u2019s fracking boom over?",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -510,74 +289,6 @@
     }
   },
   {
-    "id": "3747ee4d0512",
-    "title": "FEMA OKs $162 Million for Disaster Recovery, Mitigation in Western States",
-    "url": "https://www.insurancejournal.com/news/west/2026/11/30/893545.htm",
-    "source": "Insurance Journal",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T06:00:28+00:00",
-    "summary_raw": "FEMA approved more than $162 million for disaster recovery and mitigation projects in Arizona, California, Hawaii and Nevada. The total also includes the Northern Mariana Islands. More than $78 million in funding is coming through FEMA&#8217;s Public Assistance program, nearly &#8230;",
-    "summary_ai": {
-      "digest": "FEMA OKs $162 Million for Disaster Recovery, Mitigation in Western States",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "b4a43401f04f",
-    "title": "Judge Clears New York Rent Freeze Backed by Mayor Mamdani",
-    "url": "https://www.insurancejournal.com/news/east/2026/11/30/893871.htm",
-    "source": "Insurance Journal",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T06:00:43+00:00",
-    "summary_raw": "A rent freeze backed by New York City Mayor Zohran Mamdani&#8217;s administration was cleared by a state judge who dismissed a lawsuit filed by a group of landlords seeking to void the measure, which went into effect last month. The &#8230;",
-    "summary_ai": {
-      "digest": "Judge Clears New York Rent Freeze Backed by Mayor Mamdani",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "9022de4113c3",
-    "title": "California Commissioner Orders One-Year Insurance Moratorium After Fire",
-    "url": "https://www.insurancejournal.com/news/west/2026/11/30/893791.htm",
-    "source": "Insurance Journal",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T06:00:44+00:00",
-    "summary_raw": "California Insurance Commissioner Ricardo Lara ordered insurers to preserve residential property coverage for roughly 2,000 policyholders in Humboldt County and part of Del Norte County following the Mile Post 18 Fire. The order follows an emergency declaration from Gov. Gavin &#8230;",
-    "summary_ai": {
-      "digest": "California Commissioner Orders One-Year Insurance Moratorium After Fire",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "9e21eb626531",
-    "title": "Pay to Play? Florida Brokers Say Property Management Firms Demand Fees and More",
-    "url": "https://www.insurancejournal.com/news/southeast/2026/11/30/893840.htm",
-    "source": "Insurance Journal",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T06:02:33+00:00",
-    "summary_raw": "Imagine having to split sales commissions 50-50 with an insurance agent who had done nothing to secure the coverage. Or, worse, imagine that you don&#8217;t agree to such a plan and end up losing out altogether on business with some &#8230;",
-    "summary_ai": {
-      "digest": "Pay to Play? Florida Brokers Say Property Management Firms Demand Fees and More",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "e228d3675b40",
     "title": "What I\u2019ve been reading",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-299",
@@ -587,23 +298,6 @@
     "summary_raw": "<p>Stephen H. Smith, Albion&#8217;s Glory: A Celebration of Twentieth Century English Composers.\u00a0 Do you wish to know which works by Herbert Howells to listen to and why?\u00a0 If so, this is the book for you.\u00a0 And yes that is I. Wasif Jawhariyyeh, The Storyteller of Jerusalem: The Life and Times of Wasif Jawhariyyeh, 1904-1948.\u00a0 An [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html\">What I&#8217;ve been reading</a> appeared fir",
     "summary_ai": {
       "digest": "What I\u2019ve been reading",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "3e18359bd253",
-    "title": "Hackers Breach Air Force Flagship Cloud One Computing Platform",
-    "url": "https://www.insurancejournal.com/news/national/2026/11/30/893864.htm",
-    "source": "Insurance Journal",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T06:20:14+00:00",
-    "summary_raw": "Hackers breached the US Air Force&#8217;s flagship cloud computing platform, three people familiar with the matter told Reuters, in a development that could jeopardize a vast swathe of sensitive tactical, personnel and logistics data. The intrusion at Cloud One was &#8230;",
-    "summary_ai": {
-      "digest": "Hackers Breach Air Force Flagship Cloud One Computing Platform",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -629,57 +323,6 @@
     }
   },
   {
-    "id": "7c9331bc83df",
-    "title": "OpenAI Countersues Apple for Stealing Trade Secrets",
-    "url": "https://www.insurancejournal.com/news/national/2026/11/30/893867.htm",
-    "source": "Insurance Journal",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T06:33:00+00:00",
-    "summary_raw": "OpenAI sued Apple, accusing the Big Tech giant of stealing its trade secrets and discouraging hardware suppliers from working on future OpenAI devices, after Apple sued OpenAI for allegedly poaching its employees to gain access to its technology. The ChatGPT &#8230;",
-    "summary_ai": {
-      "digest": "OpenAI Countersues Apple for Stealing Trade Secrets",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "de003c9a3c4d",
-    "title": "Markel expands London Political Risk underwriting team with Kerry Magnus appointment",
-    "url": "https://www.reinsurancene.ws/markel-expands-london-political-risk-underwriting-team-with-kerry-magnus-appointment/",
-    "source": "Reinsurance News",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T07:00:42+00:00",
-    "summary_raw": "<p>Markel Insurance, the insurance business of Markel Group Inc., has named Kerry Magnus as Senior Underwriter \u2013 Political Risk, strengthening its London Market underwriting operations with immediate effect. Magnus will focus on expanding its business with banks and multilateral organisations, collaborating with brokers and colleagues across Markel\u2019s international Political Risk underwriting operations. Her remit will [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/markel-expands",
-    "summary_ai": {
-      "digest": "Markel expands London Political Risk underwriting team with Kerry Magnus appointment",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "019f56ae0bb7",
-    "title": "Texel\u2019s new Madrid office to be led by Andres Ortiz",
-    "url": "https://www.reinsurancene.ws/texels-new-madrid-office-to-be-led-by-andres-ortiz/",
-    "source": "Reinsurance News",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T08:00:27+00:00",
-    "summary_raw": "<p>The Texel Group (Texel), an independent specialist credit risk insurance broker, has strengthened its European presence with the opening of a new office in Madrid, run by Andres Ortiz, Managing Director of Texel Spain. Ortiz joined Texel as a consultant in January 2026 to provide strategic and commercial advice to the management team. \u00a0His background [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/texels-new-madrid-office-to-be-led-by-andres-ortiz/\">Texel&#8217;s new Madrid of",
-    "summary_ai": {
-      "digest": "Texel\u2019s new Madrid office to be led by Andres Ortiz",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "de6777e2b31e",
     "title": "Markets threaten to force hand of policymakers and companies",
     "url": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1",
@@ -697,15 +340,1154 @@
     }
   },
   {
-    "id": "f271eea47fc0",
-    "title": "Cedar Trace Advisers names Roman Romeo as CUO, Specialty & Property",
-    "url": "https://www.reinsurancene.ws/cedar-trace-advisers-names-roman-romeo-as-cuo-specialty-property/",
+    "id": "c2d04aecbb56",
+    "title": "Goldman Says Hedge Funds Return To Buying U.S. Stocks After Month",
+    "url": "https://www.fa-mag.com/news/goldman-says-hedge-funds-return-to-buying-u-s--stocks-after-month-89367.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T09:30:00+00:00",
+    "summary_raw": "These funds took advantage of a sharp rebound in the S&amp;P 500.",
+    "summary_ai": {
+      "digest": "Goldman Says Hedge Funds Return To Buying U.S. Stocks After Month",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "4ce183f5da26",
+    "title": "Insider Buying Of U.S. Stocks Hit 18-Month High In November Rout",
+    "url": "https://www.fa-mag.com/news/insider-buying-of-u-s--stocks-hit-18-month-high-in-november-rout-89369.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T09:45:00+00:00",
+    "summary_raw": "One group was buying during the recent stock rout: corporate insiders.",
+    "summary_ai": {
+      "digest": "Insider Buying Of U.S. Stocks Hit 18-Month High In November Rout",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "afbcfc1edffd",
+    "title": "Morgan Stanley's Wilson Says Buy Stocks Before Fed Risks Clear",
+    "url": "https://www.fa-mag.com/news/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear-89370.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T09:45:00+00:00",
+    "summary_raw": "The firm's strategists see a rally brewing, hoping the Fed won't raise rates too much.",
+    "summary_ai": {
+      "digest": "Morgan Stanley's Wilson Says Buy Stocks Before Fed Risks Clear",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "63535be7daee",
+    "title": "Inflation-Linked Bond Bets Sour As Returns Lag Most Since 2022",
+    "url": "https://www.fa-mag.com/news/inflation-linked-bond-bets-sour-as-returns-lag-most-since-2022-89372.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T10:15:00+00:00",
+    "summary_raw": "Talk of an economic slowdown has supplanted the fear of rising prices.",
+    "summary_ai": {
+      "digest": "Inflation-Linked Bond Bets Sour As Returns Lag Most Since 2022",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "160bf7e1224e",
+    "title": "Merit Establishes Flagship Office In Bay Area With Purchase Of $930M RIA",
+    "url": "https://www.fa-mag.com/news/merit-establishes-flagship-office-in-bay-area-with-buy-of--930m-ria-89371.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T10:30:00+00:00",
+    "summary_raw": "Roof Eidam Maycock Peralta is the 13th acquisition this year for the Atlanta-based Merit.",
+    "summary_ai": {
+      "digest": "Merit Establishes Flagship Office In Bay Area With Purchase Of $930M RIA",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "0271c18df765",
+    "title": "Amalgamated Bank taps Morgan Stanley exec for sustainability chief",
+    "url": "https://www.bankingdive.com/news/amalgamated-bank-hires-morgan-stanley-alum-sean-wright-cso-sustainability/875806/",
+    "source": "Banking Dive",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-11-30T10:49:00+00:00",
+    "summary_raw": "<figure><div><img src=\"https://imgproxy.divecdn.com/BWG6NCJmli69awaXiB92Z0WZlkUbApOB4i0DlqWlqoI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjY1ODcwMjUzLmpwZw==.webp\" /></div></figure><p>Sean Wright, who was Morgan Stanley&rsquo;s global head of climate transition, will now lead climate and sustainable finance strategy at the bank with a 2045 net-zero target date.</p>",
+    "summary_ai": {
+      "digest": "Amalgamated Bank taps Morgan Stanley exec for sustainability chief",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "5c33b6cab6cc",
+    "title": "Briqs raises \u20ac1.5m to let payment companies offer financing under their own brand",
+    "url": "https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "section": "FIG \u2014 Specialty Finance",
+    "date": "2026-11-30T11:00:00+00:00",
+    "summary_raw": "Briqs, a startup founded by former Adyen staffers to help payment companies offer financing under their own brands, has raised \u20ac1.5 million in pre-seed funding.",
+    "summary_ai": {
+      "digest": "Briqs raises \u20ac1.5m to let payment companies offer financing under their own brand",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "966c0770c5cd",
+    "title": "Agentic Commerce and Cart Construction",
+    "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+    "source": "Stratechery (Ben Thompson)",
+    "section": "Learn",
+    "date": "2026-11-30T11:00:00+00:00",
+    "summary_raw": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems \u2014 and constructs carts \u2014 is the future, and Meta's big opportunity.",
+    "summary_ai": {
+      "digest": "Agentic Commerce and Cart Construction",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "2101ae500241",
+    "title": "Capital Gains Tax Break Could Cut Home Prices By $10,000, Report Says",
+    "url": "https://www.fa-mag.com/news/capital-gains-tax-break-could-cut-home-prices-by--10-000--report-says-89374.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T11:15:00+00:00",
+    "summary_raw": "A policy change could jolt the beleaguered housing market, says the National Association of Realtors.",
+    "summary_ai": {
+      "digest": "Capital Gains Tax Break Could Cut Home Prices By $10,000, Report Says",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "0a28f5d1469e",
+    "title": "Anthropic Delays AI Model, Urges Rules To Slow Development",
+    "url": "https://www.fa-mag.com/news/anthropic-delays-ai-model--urges-rules-to-slow-development-89375.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T11:15:00+00:00",
+    "summary_raw": "CEO Dario Amodei has called for safety legislation in AI development.",
+    "summary_ai": {
+      "digest": "Anthropic Delays AI Model, Urges Rules To Slow Development",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "9b04f1c317e9",
+    "title": "Will Everything Be Cracked?",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked",
+    "source": "Marginal Revolution (Tyler Cowen)",
+    "section": "Learn",
+    "date": "2026-11-30T12:12:45+00:00",
+    "summary_raw": "<p>From Andrew Curran: Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop &#8211; convened behind closed doors at MIT CSAIL, with NIST\u2019s post-quantum standards specialists sitting on a Day 1 panel on &#8216;Responsible (Non)Disclosure.&#8217; [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolution/2026/11/will-e",
+    "summary_ai": {
+      "digest": "Will Everything Be Cracked?",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "3881e7bcdf2e",
+    "title": "UK arm of Iran\u2019s Bank Sepah collapses after being hit by sanctions",
+    "url": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-11-30T12:14:14+00:00",
+    "summary_raw": "Tehran-owned lender serves Iranian armed forces as well as the wider public",
+    "summary_ai": {
+      "digest": "UK arm of Iran\u2019s Bank Sepah collapses after being hit by sanctions",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "332bb32d8c7a",
+    "title": "Lockton Re Bermuda adds Coates as Senior Broker & Hopper as Broker",
+    "url": "https://www.reinsurancene.ws/lockton-re-bermuda-adds-coates-as-senior-broker-hopper-as-broker/",
     "source": "Reinsurance News",
     "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T08:30:51+00:00",
-    "summary_raw": "<p>Cedar Trace Advisers Limited, a Bermuda-based insurance, reinsurance and asset management group, has appointed Roman Romeo as its new Chief Underwriting Officer (CUO), Specialty &#38; Property. Romeo has over 25 years of reinsurance experience across underwriting, broking, and leadership, and has most recently served as the Partner &#38; President of Acrisure Reinsurance Bermuda. In the [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/cedar-trace-advisers-names-roman-romeo-as-c",
+    "date": "2026-11-30T12:30:41+00:00",
+    "summary_raw": "<p>Lockton Re, the reinsurance broking business of independent insurance broker Lockton, has appointed Thomas Coates as a Senior Broker. Simultaneously, Jemima Hopper will relocate from the firm&#8217;s London office to the Bermuda office to serve as a Broker. Both the appointments are expected to be effective in early 2027, subject to immigration clearance. In his [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/lockton-re-bermuda-adds-coates-as-senior-broker-hopper-as-broker/\">L",
     "summary_ai": {
-      "digest": "Cedar Trace Advisers names Roman Romeo as CUO, Specialty & Property",
+      "digest": "Lockton Re Bermuda adds Coates as Senior Broker & Hopper as Broker",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "fdb21ae7e7b0",
+    "title": "AM Best Revises Outlooks to Negative for Leatherstocking Insurance",
+    "url": "https://www.insurancejournal.com/news/east/2026/11/30/893875.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T12:36:53+00:00",
+    "summary_raw": "AM Best has revised the outlooks to negative from stable while also affirming the Financial Strength Rating of A (Excellent) and the Long-Term Issuer Credit Rating of &#8220;a&#8221; (Excellent) of Leatherstocking Cooperative Insurance Co. of Cooperstown, New York. AM Best &#8230;",
+    "summary_ai": {
+      "digest": "AM Best Revises Outlooks to Negative for Leatherstocking Insurance",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "6aadd5db233a",
+    "title": "Luxury Home Insurance Payouts Under Threat From UK Flood Reforms",
+    "url": "https://www.insurancejournal.com/news/international/2026/11/30/893903.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T12:56:19+00:00",
+    "summary_raw": "When a wealthy client&#8217;s home was flooded five years ago, one UK insurance company had to spend tens of thousands of pounds putting them up at the luxury hotel Claridge&#8217;s for several weeks. Another insurer racked up a giant bill &#8230;",
+    "summary_ai": {
+      "digest": "Luxury Home Insurance Payouts Under Threat From UK Flood Reforms",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "9c537550e915",
+    "title": "Deeper, more stable capital base strengthens resilience to future market shifts: Aon",
+    "url": "https://www.reinsurancene.ws/deeper-more-stable-capital-base-strengthens-resilience-to-future-market-shifts-aon/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T13:00:18+00:00",
+    "summary_raw": "<p>The growing diversification of capital supporting the global insurance market is creating a deeper and more stable capital base, one that is more resilient to future shifts in market conditions, according to Aon\u2019s Q3 2026 Global Insurance Market Overview. Aon said strong reinsurer balance sheets and favourable treaty renewals have supported capacity this year, alongside [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/deeper-more-stable-capital-base-strengthens-resilience-to-fu",
+    "summary_ai": {
+      "digest": "Deeper, more stable capital base strengthens resilience to future market shifts: Aon",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "4d3971a2e3c7",
+    "title": "Million-Dollar Mistakes Advisors Can Help Clients Avoid Before IPOs",
+    "url": "https://www.fa-mag.com/news/million-dollar-mistakes-advisors-can-help-clients-avoid-before-ipos-89376.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T13:15:00+00:00",
+    "summary_raw": "As corporate dealmaking accelerates, advisors have a narrowing window to protect clients' newfound wealth.",
+    "summary_ai": {
+      "digest": "Million-Dollar Mistakes Advisors Can Help Clients Avoid Before IPOs",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "83c14cf1dda0",
+    "title": "Iran\u2019s currency falls to record low",
+    "url": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-11-30T13:19:59+00:00",
+    "summary_raw": "Rial weakens past 3mn to the dollar as US blockade pushes economic pain to historic levels",
+    "summary_ai": {
+      "digest": "Iran\u2019s currency falls to record low",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "50ae51f1a9e2",
+    "title": "Argenta\u2019s Syndicate 1962 secures underwriting capacity of \u00a380m",
+    "url": "https://www.reinsurancene.ws/argentas-syndicate-1962-secures-underwriting-capacity-of-80m/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T13:30:25+00:00",
+    "summary_raw": "<p>Argenta\u2019s Syndicate 1962 has secured underwriting capacity of \u00a380 million, after receiving in-principle approval from Lloyd\u2019s for its planned launch on 1 January 2027. The new syndicate combines Hannover Re\u2019s established reinsurance portfolio and underwriting expertise with Argenta\u2019s Lloyd\u2019s platform and experience in third-party capital. Syndicate 1962 will operate within Argenta\u2019s existing governance and operational [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/argentas-sy",
+    "summary_ai": {
+      "digest": "Argenta\u2019s Syndicate 1962 secures underwriting capacity of \u00a380m",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "5363ecd86a08",
+    "title": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
+    "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+    "source": "CNBC Finance",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-11-30T13:39:19+00:00",
+    "summary_raw": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+    "summary_ai": {
+      "digest": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "ab8d0b1f1052",
+    "title": "Shorter claims payment patterns could drive US casualty reinsurance hardening in 2027: Westfield Specialty",
+    "url": "https://www.reinsurancene.ws/shorter-claims-payment-patterns-could-drive-us-casualty-reinsurance-hardening-in-2027-westfield-specialty/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T14:00:01+00:00",
+    "summary_raw": "<p>US casualty reinsurance could diverge from the wider reinsurance market in 2027 as shorter claims payment patterns, social inflation and historic under-reserving place increasing pressure on reinsurers, according to Westfield Specialty International, a speciality insurance and reinsurance provider operating through the Lloyd\u2019s market. Christopher Gray, Divisional Director, Reinsurance at Westfield Specialty International, expects the broader [&#8230;]</p>\n<p>The post <a href=\"https://www.rein",
+    "summary_ai": {
+      "digest": "Shorter claims payment patterns could drive US casualty reinsurance hardening in 2027: Westfield Specialty",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "e7f92ea6b914",
+    "title": "Inside the Future of EZLynx: An AI-Powered Platform That Runs Your Workflows",
+    "url": "https://www.insurancejournal.com/perspectives/ezlynx/inside-the-future-of-ezlynx-an-ai-powered-platform-that-does-the-work.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T14:00:33+00:00",
+    "summary_raw": "It&#8217;s Monday morning, and the phone is ringing. A client is calling about a claim. A lender needs a certificate of insurance by noon, a prospect wants a quote, and a policyholder needs an ID card sent over. Running an &#8230;",
+    "summary_ai": {
+      "digest": "Inside the Future of EZLynx: An AI-Powered Platform That Runs Your Workflows",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "bb7f861f57ae",
+    "title": "AI investment startup Supertake raises $20m",
+    "url": "https://www.finextra.com/newsarticle/48832/ai-investment-startup-supertake-raises-20m?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "section": "FIG \u2014 Specialty Finance",
+    "date": "2026-11-30T14:04:00+00:00",
+    "summary_raw": "Supertake, an investing startup that uses AI to turn users' 'takes' into portfolios, has raised $20 million in a seed funding round.",
+    "summary_ai": {
+      "digest": "AI investment startup Supertake raises $20m",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "5beccfef6657",
+    "title": "NY Insurance Fund Reports $32M Saved Due to Anti-Fraud Efforts",
+    "url": "https://www.insurancejournal.com/news/east/2026/11/30/893910.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T14:26:54+00:00",
+    "summary_raw": "The New York State Insurance Fund (NYSIF) has reported that it saved more than $32 million in workers&#8217; compensation costs in the 2025 fiscal year. through its anti-fraud fraud efforts. The state&#8217;s largest workers&#8217; compensation insurer credited efforts of its &#8230;",
+    "summary_ai": {
+      "digest": "NY Insurance Fund Reports $32M Saved Due to Anti-Fraud Efforts",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "8cf63f938e8c",
+    "title": "Dive Deposits: FinCEN, StanChart and Barclays see cyber incidents",
+    "url": "https://www.bankingdive.com/news/cyber-incident-breach-fincen-standard-chartered-zodia-barclays-best-egg/875845/",
+    "source": "Banking Dive",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-11-30T14:27:30+00:00",
+    "summary_raw": "<figure><div><img src=\"https://imgproxy.divecdn.com/DJwvDfevvS1Xu91DZTxCA-NBEFuwhtVEWz09Mtp0U5k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDkwOTkxMTVfMS5qcGc=.webp\" /></div></figure><p>Treasury&rsquo;s suspicious-activity unit took some systems offline last week while investigating an incident. One bank&rsquo;s crypto unit saw a breach. And two exposures were disclosed at another lender.</p>",
+    "summary_ai": {
+      "digest": "Dive Deposits: FinCEN, StanChart and Barclays see cyber incidents",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "c985e5c43d6a",
+    "title": "Steadfast shareholders vote in favour of Amwins and Dragoneer acquisition",
+    "url": "https://www.reinsurancene.ws/steadfast-shareholders-vote-in-favour-of-amwins-and-dragoneer-acquisition/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T14:30:18+00:00",
+    "summary_raw": "<p>Steadfast shareholders have voted in favour of the proposed acquisition of Steadfast by Starboard BidCo Pty Ltd (Starboard BidCo), an entity indirectly owned by funds managed or advised by affiliates of Dragoneer and Kohlberg Kravis Roberts &#38; Co. L.P. (KKR), by way of a scheme of arrangement (Scheme). In June 2026, Steadfast received a conditional, [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/steadfast-shareholders-vote-in-favour-of-amwins-and-dragoneer-acquisition/\">St",
+    "summary_ai": {
+      "digest": "Steadfast shareholders vote in favour of Amwins and Dragoneer acquisition",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "bce8350fe2bd",
+    "title": "The WealthStack Podcast: When AI Stops Taking Notes and Starts Driving Growth with Torie Happe",
+    "url": "https://www.wealthmanagement.com/artificial-intelligence/the-wealthstack-podcast-when-ai-stops-taking-notes-and-starts-driving-growth-with-torie-happe",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T14:35:16+00:00",
+    "summary_raw": "Jump\u2019s Torie Happe talks about the next phase of AI in wealth management.",
+    "summary_ai": {
+      "digest": "The WealthStack Podcast: When AI Stops Taking Notes and Starts Driving Growth with Torie Happe",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "4cba3a475837",
+    "title": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
+    "url": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "section": "FIG \u2014 Specialty Finance",
+    "date": "2026-11-30T14:38:00+00:00",
+    "summary_raw": "Deutsche Bank has chosen cryptocurrency and blockchain surveillance and analytics specialist Elliptic to support on-chain risk management for its digital asset custody service.",
+    "summary_ai": {
+      "digest": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "7c3be6a2b236",
+    "title": "Trump family\u2019s WLFI token sinks to record low amid scrutiny of financing",
+    "url": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-11-30T14:53:05+00:00",
+    "summary_raw": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
+    "summary_ai": {
+      "digest": "Trump family\u2019s WLFI token sinks to record low amid scrutiny of financing",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "320f979bbb09",
+    "title": "CelsiusPro and Global Parametrics unify brand for next phase of growth",
+    "url": "https://www.reinsurancene.ws/celsiuspro-and-global-parametrics-unify-brand-for-next-phase-of-growth/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T15:00:54+00:00",
+    "summary_raw": "<p>CelsiusPro and Global Parametrics, providers of parametric insurance products for climate and disaster risks, have unified their market-facing operations under the single Global Parametrics brand. This strategic move offers clients and partners one place to access the Group\u2019s combined parametric capabilities, backed by dedicated risk capacity. The move follows CelsiusPro Group\u2019s 2023 acquisition of Global [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/celsiuspro-and-global-pa",
+    "summary_ai": {
+      "digest": "CelsiusPro and Global Parametrics unify brand for next phase of growth",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "ec291281ec6e",
+    "title": "UK\u2019s Biggest-Spending Government Department Confirms it Was Hit by Cyberattack",
+    "url": "https://www.insurancejournal.com/news/international/2026/11/30/893919.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T15:12:44+00:00",
+    "summary_raw": "Britain&#8217;s biggest-spending government department confirmed on Saturday that the cyber incident that prompted it to take its systems offline over the past couple of days was a deliberate cyberattack. The Department for Work and Pensions, which pays out benefits to &#8230;",
+    "summary_ai": {
+      "digest": "UK\u2019s Biggest-Spending Government Department Confirms it Was Hit by Cyberattack",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "8b96c45ee21b",
+    "title": "Judge Says Howden US Must Stop Soliciting Brown & Brown Employees",
+    "url": "https://www.insurancejournal.com/news/national/2026/11/30/893913.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T15:17:43+00:00",
+    "summary_raw": "A Superior Court judge in Massachusetts last week granted Brown &#38; Brown certain requests to restrict rival Howden US from recruiting any more Brown &#38; Brown employees for one year. About a year ago, Brown &#38; Brown filed a lawsuit &#8230;",
+    "summary_ai": {
+      "digest": "Judge Says Howden US Must Stop Soliciting Brown & Brown Employees",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "06e33e46d98e",
+    "title": "Los Angeles Faces Life-Threatening Floods in 6-Inch Deluge",
+    "url": "https://www.insurancejournal.com/news/west/2026/11/30/893934.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T15:18:39+00:00",
+    "summary_raw": "Torrential rain is drenching Southern California, raising the risk of life-threatening flash flooding and mudslides and prompting Los Angeles officials to urge residents off roads Tuesday. The storm is forecast to dump as much as 6 inches (15 centimeters) of &#8230;",
+    "summary_ai": {
+      "digest": "Los Angeles Faces Life-Threatening Floods in 6-Inch Deluge",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "6fe94aa5c852",
+    "title": "Ghana limits bank withdrawals after 'agent swarm' cyber-attacks on banks",
+    "url": "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "section": "FIG \u2014 Specialty Finance",
+    "date": "2026-11-30T15:29:00+00:00",
+    "summary_raw": "The Bank of Ghana has put a temporary limit on how much money customers can withdraw from bank accounts and mobile wallets in response to cyber-attacks on local financial institutions over the weekend.",
+    "summary_ai": {
+      "digest": "Ghana limits bank withdrawals after 'agent swarm' cyber-attacks on banks",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a26576454746",
+    "title": "Neuberger appoints Henry Hughes as Head of International Insurance Investments",
+    "url": "https://www.reinsurancene.ws/neuberger-appoints-henry-hughes-as-head-of-international-insurance-investments/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T15:30:11+00:00",
+    "summary_raw": "<p>Neuberger, an independent, employee-owned investment manager, has announced the appointment of Henry Hughes to the newly created position of Head of Insurance Investments, International. Based in London, Hughes will lead the company\u2019s insurance investment operations outside the US, overseeing multi-asset and fixed income portfolios for insurance clients across Europe, the Middle East and Africa (EMEA) [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/neuberger-appoints-henry-hug",
+    "summary_ai": {
+      "digest": "Neuberger appoints Henry Hughes as Head of International Insurance Investments",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "9f7bade799b0",
+    "title": "Support Grows For Expanding Social Security As Americans Fear Future Benefit Cuts",
+    "url": "https://www.fa-mag.com/news/support-grows-for-expanding-social-security-as-americans-fear-future-benefit-cuts-89377.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T15:45:00+00:00",
+    "summary_raw": "A National Institute on Retirement Security survey found concerns mounting about the program's shortfall.",
+    "summary_ai": {
+      "digest": "Support Grows For Expanding Social Security As Americans Fear Future Benefit Cuts",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "aa263839e1ce",
+    "title": "Trusts &amp; Estates: December 2026 Digital Edition",
+    "url": "https://www.wealthmanagement.com/publications/trusts---estates/trusts-estates-december-2026-digital-edition",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T15:47:13+00:00",
+    "summary_raw": "Features on Estate Planning &amp; Taxation, Ultra-High-Net-Worth Families &amp; Family Offices, Insurance and International Practice",
+    "summary_ai": {
+      "digest": "Trusts &amp; Estates: December 2026 Digital Edition",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "9bd2d798c0eb",
+    "title": "People Moves: King Risk Names Wendell CFO",
+    "url": "https://www.insurancejournal.com/news/southeast/2026/11/30/893944.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T15:54:37+00:00",
+    "summary_raw": "King Risk Partners, the Gainesville, Florida-based insurance brokerage, has named Erin Wendell chief financial officer. Wendell has almost 20 years in financial leadership, including recent stints as CFO at Pinnacle Advisory Group, then with CW Advisors, which acquired Pinnacle in &#8230;",
+    "summary_ai": {
+      "digest": "People Moves: King Risk Names Wendell CFO",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "782df457f446",
+    "title": "US Hurricane Season Produced More Pacific Storms, While Atlantic Got a Break",
+    "url": "https://www.insurancejournal.com/news/national/2026/11/30/893949.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T15:55:42+00:00",
+    "summary_raw": "US weather experts weighing in on the 2026 hurricane season, which officially ends Nov. 30, said the Atlantic received a rare break while the Pacific saw higher than normal storm activity. This year&#8217;s hurricane season was influenced by a very &#8230;",
+    "summary_ai": {
+      "digest": "US Hurricane Season Produced More Pacific Storms, While Atlantic Got a Break",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "e70f26429cf5",
+    "title": "World Bank signs credit insurance facility with 22 re/insurers to expand emerging-market lending",
+    "url": "https://www.reinsurancene.ws/world-bank-signs-credit-insurance-facility-with-22-re-insurers-to-expand-emerging-market-lending/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T16:00:54+00:00",
+    "summary_raw": "<p>The World Bank Group&#8217;s International Finance Corporation (IFC) has secured a credit insurance facility backed by 22 global insurers, freeing up capacity to lend more to businesses in emerging markets. Under the facility, insurers will reportedly provide $7 billion in credit insurance capacity and share the credit risk on a portion of eligible IFC loans, [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/world-bank-signs-credit-insurance-facility-with-22-re-insurers-to-expan",
+    "summary_ai": {
+      "digest": "World Bank signs credit insurance facility with 22 re/insurers to expand emerging-market lending",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "98b90da0354d",
+    "title": "UAE-based fintech Ziina raises $52m",
+    "url": "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "section": "FIG \u2014 Specialty Finance",
+    "date": "2026-11-30T16:03:00+00:00",
+    "summary_raw": "UAE-based fintech Ziina has raised $52 million in Series B funding co-led by Altos Ventures and Spice Expeditions.",
+    "summary_ai": {
+      "digest": "UAE-based fintech Ziina raises $52m",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "9c7df6380bd7",
+    "title": "Your Family Office Just Became a Bank. Nobody Told It.",
+    "url": "https://www.wealthmanagement.com/high-net-worth/your-family-office-just-became-a-bank-nobody-told-it-",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T16:08:20+00:00",
+    "summary_raw": "Family capital is filling the gaps left by banks and direct lenders in middle-market deals.",
+    "summary_ai": {
+      "digest": "Your Family Office Just Became a Bank. Nobody Told It.",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "450c7a5df531",
+    "title": "Merit Acquires $930M RIA, Establishes San Francisco Beachhead",
+    "url": "https://www.wealthmanagement.com/ria-news/-34b-merit-acquires-to-land-first-san-francisco-office-with-930m-ria",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T16:09:16+00:00",
+    "summary_raw": "Roof Eidam Maycock Peralta is Merit\u2019s 13th acquisition this year, putting it among one of the most active acquirers in 2026.",
+    "summary_ai": {
+      "digest": "Merit Acquires $930M RIA, Establishes San Francisco Beachhead",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a3ddacb0aa36",
+    "title": "People Moves: Starr Announces Structure of International and London Leadership Teams; QBE Taps Sumner From WTW as London Client Director",
+    "url": "https://www.insurancejournal.com/news/international/2026/11/30/893941.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T16:18:38+00:00",
+    "summary_raw": "This edition of International People Moves details appointments at Starr and QBE Insurance Group. A summary of these new hires follows here. Starr Announces Structure of International and London Leadership Teams Starr, a global insurance and investment organization, announced the &#8230;",
+    "summary_ai": {
+      "digest": "People Moves: Starr Announces Structure of International and London Leadership Teams; QBE Taps Sumner From WTW as London Client Director",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "4c7729be3e29",
+    "title": "Hannover Re US announces leadership changes and appointments, Hayes named EVP, COO",
+    "url": "https://www.reinsurancene.ws/hannover-re-us-announces-leadership-changes-and-appointments-hayes-named-evp-coo/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T16:30:04+00:00",
+    "summary_raw": "<p>Hannover Life Reassurance Company of America (Hannover Re US) has announced several leadership changes and appointments, effective January 1, 2027. According to the announcement, these updates are designed to further strengthen its US leadership team and support the continued development of its Life and Annuity businesses. Bringing over 25 years of experience in strategy, transformation, [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/hannover-re-us-announces-leadership-change",
+    "summary_ai": {
+      "digest": "Hannover Re US announces leadership changes and appointments, Hayes named EVP, COO",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "f04cdc9e6eba",
+    "title": "First Citizens acquires assets of failed Indiana bank",
+    "url": "https://www.bankingdive.com/news/indiana-bank-failure-united-fidelity-first-citizens-fdic/875877/",
+    "source": "Banking Dive",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-11-30T16:36:14+00:00",
+    "summary_raw": "<figure><div><img src=\"https://imgproxy.divecdn.com/E9wJyetVnazNml5i4_u-O7x7fOzEDfUdjkvSOryQbPc/g:nowe:0:6/c:3000:1694/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNzU2NS5qcGc=.webp\" /></div></figure><p>The closure of Evansville, Indiana-based United Fidelity Bank marks the biggest bank failure since 2024, and the seventh this year.</p>",
+    "summary_ai": {
+      "digest": "First Citizens acquires assets of failed Indiana bank",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "f6da0d435e85",
+    "title": "Perplexity AI\u2019s Comet Browser Snoops on Users Who Shut Off Tracking, Lawsuit Claims",
+    "url": "https://www.insurancejournal.com/news/national/2026/11/30/893959.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T16:37:29+00:00",
+    "summary_raw": "Perplexity AI has been sued by users of its Comet web browser, who alleged that it tracked which websites they visited despite being told to stop. According to a proposed class action filed on Nov. 27 in San Francisco federal &#8230;",
+    "summary_ai": {
+      "digest": "Perplexity AI\u2019s Comet Browser Snoops on Users Who Shut Off Tracking, Lawsuit Claims",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a30d5e76e2c4",
+    "title": "Scottish Mortgage warns of \u2018fraudulent\u2019 liquidation notice",
+    "url": "https://www.ft.com/content/4e7885bb-3076-4d5c-b822-a2306ccab97c?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-11-30T16:57:21+00:00",
+    "summary_raw": "UK\u2019s largest investment trust targeted by false claims online",
+    "summary_ai": {
+      "digest": "Scottish Mortgage warns of \u2018fraudulent\u2019 liquidation notice",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "6132433f1729",
+    "title": "Monday assorted links",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
+    "source": "Marginal Revolution (Tyler Cowen)",
+    "section": "Learn",
+    "date": "2026-11-30T16:58:10+00:00",
+    "summary_raw": "<p>1. &#8220;A study of classical concertgoers has revealed that over a quarter admit to \u201cfaking\u201d their enjoyment of the music being performed. More than a third, meanwhile, admit to having willed a piece to end, and many even try to count the pages of music the violinist has left to play. And over 10 per [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html\">Monday assorted links</a> appeared first on <a href=\"https://margina",
+    "summary_ai": {
+      "digest": "Monday assorted links",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "75fd58886ad8",
+    "title": "Carson Buys $1B AUM PGI Wealth Management",
+    "url": "https://www.fa-mag.com/news/carson-buys--1b-aum-pgi-wealth-management-89379.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T17:00:00+00:00",
+    "summary_raw": "The firm will rebrand as Carson Wealth in Tampa, Fla.",
+    "summary_ai": {
+      "digest": "Carson Buys $1B AUM PGI Wealth Management",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "76e4e6e77af8",
+    "title": "AI adoption brings opportunities and new risks for re/insurers, says Morningstar DBRS",
+    "url": "https://www.reinsurancene.ws/ai-adoption-brings-opportunities-and-new-risks-for-re-insurers-says-morningstar-dbrs/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T17:00:57+00:00",
+    "summary_raw": "<p>Following discussions at PwC Bermuda&#8217;s 19th annual insurance forum in November 2026, Morningstar DBRS, a global credit ratings agency, has outlined its view of artificial intelligence (AI), suggesting it could strengthen insurers&#8217; long-term operating capabilities and competitiveness, although the benefits will depend on effective governance, underwriting discipline and robust risk management. According to Morningstar DBRS, [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurance",
+    "summary_ai": {
+      "digest": "AI adoption brings opportunities and new risks for re/insurers, says Morningstar DBRS",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "99f7ad25f238",
+    "title": "The US financial system needs updating for the AI revolution",
+    "url": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-11-30T17:04:52+00:00",
+    "summary_raw": "It is increasingly clear that we need to devise new checks and balances to provide safety while protecting innovation",
+    "summary_ai": {
+      "digest": "The US financial system needs updating for the AI revolution",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "0e6ea87d7a87",
+    "title": "Composition Wealth Adds Teams In Washington And Wisconsin With $1 Billion Total AUM",
+    "url": "https://www.fa-mag.com/news/composition-wealth-add-teaams-in-washinton-and-wisconsin-89380.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T17:15:00+00:00",
+    "summary_raw": "The Los Angeles RIA added Snider Financial and Evexia Wealth.",
+    "summary_ai": {
+      "digest": "Composition Wealth Adds Teams In Washington And Wisconsin With $1 Billion Total AUM",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "3ebd4da705ed",
+    "title": "OCC terminates USAA consent order",
+    "url": "https://www.bankingdive.com/news/occ-terminates-usaa-consent-order/875891/",
+    "source": "Banking Dive",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-11-30T17:33:49+00:00",
+    "summary_raw": "<figure><div><img src=\"https://imgproxy.divecdn.com/atoLlAn6UUxxrG0N7TqSV1UF0CRi7Ao3ALuQTeVrV9A/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TQV9DYW1wdXMuanBlZw==.webp\" /></div></figure><p>The 2024 consent order, connected to similar orders from 2019 and 2022, directed the bank to fix &ldquo;a range of deficiencies.&rdquo;&nbsp;</p>",
+    "summary_ai": {
+      "digest": "OCC terminates USAA consent order",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "1a643e87b133",
+    "title": "Texas Stock Exchange Sets IPO Rules to Challenge NYSE and Nasdaq",
+    "url": "https://www.insurancejournal.com/news/southcentral/2026/11/30/893974.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T17:40:30+00:00",
+    "summary_raw": "The Texas Stock Exchange plans to give companies more freedom to set up super-voting share structures and use stock to finance acquisitions, in an effort to compete with the New York Stock Exchange and Nasdaq. TXSE would allow firms to &#8230;",
+    "summary_ai": {
+      "digest": "Texas Stock Exchange Sets IPO Rules to Challenge NYSE and Nasdaq",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "bcdad5f0eab8",
+    "title": "Jensen Huang in the Hot Seat",
+    "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+    "source": "Dealbook (NYT)",
+    "section": "Markets & Macro",
+    "date": "2026-11-30T17:41:48+00:00",
+    "summary_raw": "Nvidia\u2019s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.",
+    "summary_ai": {
+      "digest": "Jensen Huang in the Hot Seat",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "527f2f73b688",
+    "title": "Railroad Commission Investigating Dallas Gas Utility Over Alleged Safety Violations",
+    "url": "https://www.insurancejournal.com/news/southcentral/2026/11/30/893978.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T17:42:29+00:00",
+    "summary_raw": "A Dallas pipeline company that ships natural gas is under investigation by state oil and gas regulators for a series of deficiencies that may violate state law, possibly exposing it to up to $2 million in fines. Atmos Energy, which &#8230;",
+    "summary_ai": {
+      "digest": "Railroad Commission Investigating Dallas Gas Utility Over Alleged Safety Violations",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "3bec4509da87",
+    "title": "Indiana Restaurant to Pay $42K in Sex Harassment Lawsuit",
+    "url": "https://www.insurancejournal.com/news/midwest/2026/11/30/893981.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T17:45:20+00:00",
+    "summary_raw": "Bossman Tacos, LLC, which operates Boss Man Tacos in Highland, Indiana, agreed to pay $42,000 and implement significant policy and training reforms to settle a federal sexual harassment lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC), the federal &#8230;",
+    "summary_ai": {
+      "digest": "Indiana Restaurant to Pay $42K in Sex Harassment Lawsuit",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "d75930c5196d",
+    "title": "Views from 6,230: Know What You Own",
+    "url": "https://www.wealthmanagement.com/etfs/views-from-6-230-know-what-you-own",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T17:46:58+00:00",
+    "summary_raw": "Pacer ETFs' Sean O'Hara details how advisors should evaluate ETFs beyond tickers and recent performance.",
+    "summary_ai": {
+      "digest": "Views from 6,230: Know What You Own",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "ef4c54a3d074",
+    "title": "People Moves: Church Mutual Names Dundarawy as Chief Information Officer",
+    "url": "https://www.insurancejournal.com/news/midwest/2026/11/30/893984.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-11-30T17:48:27+00:00",
+    "summary_raw": "Church Mutual Insurance Company has named Amr Dundarawy chief information officer. Dundarawy will lead the company&#8217;s information technology strategy and operations, advancing technology capabilities to support its employees, customers and long-term business objectives. Dundarawy has more than 25 years of &#8230;",
+    "summary_ai": {
+      "digest": "People Moves: Church Mutual Names Dundarawy as Chief Information Officer",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "cf8d9249b76f",
+    "title": "OPEC Takes An Indefinite Breather",
+    "url": "https://www.commoditycontext.com/p/opec-takes-an-indefinite-breather",
+    "source": "Commodity Context",
+    "section": "Markets & Macro",
+    "date": "2026-11-30T18:03:40+00:00",
+    "summary_raw": "No mention of production targets and more delays in reassessing production baselines amidst challenging market realities and stubborn member politics.",
+    "summary_ai": {
+      "digest": "OPEC Takes An Indefinite Breather",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "8a66ffa504fd",
+    "title": "$4.88 Billion of Private-Label CMBS Debt Reaches Hard Maturity in December 2026",
+    "url": "https://www.trepp.com/trepptalk/hard-maturities-in-december-2026",
+    "source": "Trepp Talk",
+    "section": "FIG \u2014 Specialty Finance",
+    "date": "2026-11-30T18:59:59+00:00",
+    "summary_raw": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://www.trepp.com/trepptalk/hard-maturities-in-december-2026\" title=\"\"> <img alt=\"$4.88 Billion of Private-Label CMBS Debt Reaches Hard Maturity in December 2026\" class=\"hs-featured-image\" src=\"https://www.trepp.com/hubfs/bstract%20image%20of%20buildings%20overlaid%20with%20financial%20data%20graphs%20office%20city%20(min).jpg\" style=\"width: auto !important; float: left; margin: 0 15px 15px 0;\" /> </a> \n</div> ",
+    "summary_ai": {
+      "digest": "$4.88 Billion of Private-Label CMBS Debt Reaches Hard Maturity in December 2026",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "99966e1d2883",
+    "title": "DOJ Alleges Montana Advisor Defrauded Clients of $25M",
+    "url": "https://www.wealthmanagement.com/ria-news/montana-advisor-charged-in-25-million-fraud-scheme",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T19:19:41+00:00",
+    "summary_raw": "Investigators claim Missoula-based advisor Richard Blosser diverted millions from investors, allegedly including funds from a deceased client\u2019s trust.",
+    "summary_ai": {
+      "digest": "DOJ Alleges Montana Advisor Defrauded Clients of $25M",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "13a515fd54bb",
+    "title": "Inside GC AI: How a Former General Counsel Built a $40M ARR Legal AI Company",
+    "url": "https://www.the-ai-corner.com/p/gc-ai-cecilia-ziniti-playbook-40m-arr-legal-ai",
+    "source": "The AI Corner (Ruben Dominguez)",
+    "section": "Learn",
+    "date": "2026-11-30T19:46:22+00:00",
+    "summary_raw": "Cecilia Ziniti&#8217;s operating playbook: teach before you ship, hire your customer, and sell the answer to &#8220;Can I sign by Friday?&#8221;",
+    "summary_ai": {
+      "digest": "Inside GC AI: How a Former General Counsel Built a $40M ARR Legal AI Company",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "1ccb815ed1e7",
+    "title": "DC Advisors Evolving Into Specialists, Hybrids, Wealth Camps",
+    "url": "https://www.wealthmanagement.com/rpa-news/dc-advisors-split-into-specialists-hybrids-wealth-camps",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T19:56:46+00:00",
+    "summary_raw": "Advisors are adapting to convergence, plan growth and AI as specialists limit record keepers while hybrids and wealth advisors chase retirement and insurance opportunities.",
+    "summary_ai": {
+      "digest": "DC Advisors Evolving Into Specialists, Hybrids, Wealth Camps",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "7316cd0ca452",
+    "title": "One key stat to remember as you read about Wall Street\u2019s 2027 stock market targets \ud83e\uddee",
+    "url": "https://www.tker.co/p/stock-market-year-end-targets-key-stat",
+    "source": "TKer (Sam Ro)",
+    "section": "Markets & Macro",
+    "date": "2026-11-30T20:24:40+00:00",
+    "summary_raw": "Are they really as inaccurate as they seem?",
+    "summary_ai": {
+      "digest": "One key stat to remember as you read about Wall Street\u2019s 2027 stock market targets \ud83e\uddee",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "dba3e1747731",
+    "title": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies",
+    "url": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-11-30T20:37:12+00:00",
+    "summary_raw": "Argentina LNG could generate about $10bn a year in export revenues over two decades",
+    "summary_ai": {
+      "digest": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a84ad9ee2c93",
+    "title": "Composition Wealth Adds $1B in Double Deal",
+    "url": "https://www.wealthmanagement.com/ria-news/composition-wealth-acquires-two-rias-with-1-billion",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-11-30T20:46:24+00:00",
+    "summary_raw": "The Los Angeles-based registered investment advisor added Snider Financial Group in Washington and Evexia Wealth in Wisconsin, pushing its total assets past $13 billion.",
+    "summary_ai": {
+      "digest": "Composition Wealth Adds $1B in Double Deal",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -715,31 +1497,14 @@
   },
   {
     "id": "f518751511cf",
-    "title": "US tech stocks set to rise at end of bruising month",
+    "title": "US tech stocks rise at end of bruising month",
     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
     "source": "Financial Times Markets",
     "section": "Markets & Macro",
-    "date": "2026-11-30T08:41:24+00:00",
-    "summary_raw": "November has been marked by volatile trading as conviction in AI trade comes under strain",
+    "date": "2026-11-30T21:51:01+00:00",
+    "summary_raw": "November has been marked by volatile trading as investors\u2019 conviction in AI trade comes under strain",
     "summary_ai": {
-      "digest": "US tech stocks set to rise at end of bruising month",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "7aca31c50859",
-    "title": "risktec appoints Michael Fehr as COO",
-    "url": "https://www.reinsurancene.ws/risktec-appoints-michael-fehr-as-coo/",
-    "source": "Reinsurance News",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-11-30T09:00:48+00:00",
-    "summary_raw": "<p>Consulting and technology firm risktec has appointed Michael Fehr as Chief Operating Officer, effective 1 November 2026. In addition to his new role, Fehr will also join the executive management team as a member. This expands the team strength to four members. The existing members are risktec\u2019s three co-founders, Ren\u00e9 Turra, Chief Executive Officer; Marco [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/risktec-appoints-michael-fehr-as-coo/\">risktec appoints Michael Fehr as COO",
-    "summary_ai": {
-      "digest": "risktec appoints Michael Fehr as COO",
+      "digest": "US tech stocks rise at end of bruising month",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
