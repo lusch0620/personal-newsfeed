@@ -3,19 +3,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
+        "text": "STMicroelectronics to expand silicon-photonics design and development capabilities with the acquisition of PICadvanced",
+        "refId": "e016d4e235b3",
+        "source": "GlobeNewswire \u2014 Banking (press releases)"
+      },
+      {
+        "text": "STMicroelectronics va \u00e9tendre ses capacit\u00e9s de conception et de d\u00e9veloppement en photonique sur silicium avec l\u2019acquisition de PICadvanced",
+        "refId": "4853669c58ae",
+        "source": "GlobeNewswire \u2014 Banking (press releases)"
+      },
+      {
         "text": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
         "refId": "7ba0a455da55",
         "source": "CNBC Finance"
-      },
-      {
-        "text": "BCB Bancorp to exit cannabis business",
-        "refId": "7026b724ebb2",
-        "source": "Banking Dive"
-      },
-      {
-        "text": "USAA pursues physical expansion",
-        "refId": "c7fce92e9db1",
-        "source": "Banking Dive"
       }
     ]
   },
@@ -23,18 +23,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Vanguard Creating Target-Date Products With Private Assets",
-        "refId": "fc410a3e7cfa",
+        "text": "Crypto Insiders Urge Calm As AI Fears Fuel Brutal Bitcoin Rout",
+        "refId": "5f40450ae376",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "2027 Home Sales Could Sink To Lowest Level Since 1995",
-        "refId": "477ebb5a541b",
-        "source": "Financial Advisor Magazine"
+        "text": "Schwab pumps brakes, again, by hitting long-short RIA accounts with 105-bps fees and client margin caps, betraying a capacity 'weakness' that Goldman Sachs, IKBR and other emerging custodians are racing to exploit",
+        "refId": "9978d0e4bac1",
+        "source": "RIABiz"
       },
       {
-        "text": "Why Even Bitcoin Diehards Are Bailing On Crypto",
-        "refId": "a4b76fa118e9",
+        "text": "Rich Bernstein Warns Of Another 'Lost Decade' For S&P 500 Investors",
+        "refId": "aef2f120671b",
         "source": "Financial Advisor Magazine"
       }
     ]
@@ -63,18 +63,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Scotland launches project to accelerate quantum innovation in financial services",
-        "refId": "b263b2a35f75",
-        "source": "Finextra"
-      },
-      {
-        "text": "Narrative raises $30 Million for AI-powered compliance judgement",
-        "refId": "f9479580679a",
-        "source": "Finextra"
-      },
-      {
         "text": "US government's cryptography warning sends bitcoin crashing",
         "refId": "09c10c5d460c",
+        "source": "Finextra"
+      },
+      {
+        "text": "Monex Canada relocates Toronto HQ",
+        "refId": "05fe7e8a7379",
+        "source": "Finextra"
+      },
+      {
+        "text": "Synechron expands AI capabilities with Mantel acquisition",
+        "refId": "a0c3af42e4db",
         "source": "Finextra"
       }
     ]
@@ -87,18 +87,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "At a Lunch With Warren Buffett, Lessons About Index Funds",
-        "refId": "df7dfbf553c1",
+        "text": "Round 2 in Washington for Jensen Huang",
+        "refId": "31fda213bc16",
         "source": "Dealbook (NYT)"
       },
       {
-        "text": "What Are Warren Buffett\u2019s Berkshire Hathaway Brands? Heinz, Duracell and More",
-        "refId": "d9aa630ba937",
-        "source": "Dealbook (NYT)"
+        "text": "Nick Train\u2019s trust delivers worst performance in 26 years",
+        "refId": "0b5f7d01f41f",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "How much of US power demand is actually real?",
-        "refId": "c618b23d61f0",
+        "text": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+        "refId": "c9f869223b7a",
         "source": "Financial Times Markets"
       }
     ]
@@ -151,56 +151,56 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "At a Lunch With Warren Buffett, Lessons About Index Funds",
-        "refId": "df7dfbf553c1",
-        "source": "Dealbook (NYT)"
+        "text": "At Berkshire After Buffett, a Leader\u2019s Investing Spirit Lives On",
+        "refId": "b2a360bee26f",
+        "source": "The Daily Upside"
       },
       {
-        "text": "What Are Warren Buffett\u2019s Berkshire Hathaway Brands? Heinz, Duracell and More",
-        "refId": "d9aa630ba937",
-        "source": "Dealbook (NYT)"
+        "text": "Salesforce Calls In Reinforcements",
+        "refId": "1ef326610f23",
+        "source": "The Daily Upside"
       },
       {
-        "text": "Scotland launches project to accelerate quantum innovation in financial services",
-        "refId": "b263b2a35f75",
-        "source": "Finextra"
+        "text": "Rocket Shrugs Off a Slow Housing Market En Route to S&P 500 Listing",
+        "refId": "63c6409fc9e3",
+        "source": "The Daily Upside"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7306.17,
+      "v": 7297.07,
       "base": 7401.26,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24226.742,
+      "v": 24186.78,
       "base": 24689.01,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 50880.78,
+      "v": 50760.79,
       "base": 51257.32,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 5.02,
+      "v": 5.022,
       "base": 5.076,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 20.35,
+      "v": 21.67,
       "base": 18.46,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 161.037,
+      "v": 160.9505,
       "base": 165.39,
       "bp": false
     }
