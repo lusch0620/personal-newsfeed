@@ -1,83 +1,51 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "5 stories in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
       {
-        "text": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-        "refId": "8b41ce1706c0",
+        "text": "Federal Reserve Board announces approval of application by First Bancorp",
+        "refId": "b43eacd1d077",
+        "source": "Federal Reserve Press Releases"
+      },
+      {
+        "text": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+        "refId": "0735de99d0ce",
         "source": "CNBC Finance"
       },
       {
-        "text": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-        "refId": "19e4731af822",
+        "text": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+        "refId": "1027548537b3",
         "source": "CNBC Finance"
-      },
-      {
-        "text": "U.S. Bank names new chief information and tech officer",
-        "refId": "4ed88e420780",
-        "source": "Banking Dive"
       }
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "5 stories in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
       {
-        "text": "Wealthfront shares rebound after-hours on breaking WSJ story revealing play to disrupt long/short market by ditching advisors, lowering costs and slashing minimums to undercut Schwab, Fidelity",
-        "refId": "13ddbf77e1ac",
+        "text": "Eric Trump Launches New Investment Fund as Family Web Expands",
+        "refId": "a288d1dcf17a",
+        "source": "Wealth Management"
+      },
+      {
+        "text": "Schwab nabs ex-Vanguard RIA custody chief to pursue Fidelity 401(k) crown \u2022 Corient apparently tested Bessemer's interest \u2022 Envestnet hits $10T, by adding Vestmark, but RIAs still a challenge \u2022 Vanguard reveals, boom, boom, Blackstone-infused TDFs, and new CIO, with Goldman partner pedigree",
+        "refId": "474b017b41dc",
         "source": "RIABiz"
       },
       {
-        "text": "LPL Lures $360M AUM Illinois Advisor From Rival Ameriprise",
-        "refId": "e3583c6a62da",
-        "source": "Financial Advisor Magazine"
-      },
-      {
-        "text": "BofA's Hartnett Says Equity Markets Underprice Risks To Economy",
-        "refId": "cc741c61567d",
-        "source": "Financial Advisor Magazine"
+        "text": "Advisor Growth in 2027: Your Marketing Roadmap",
+        "refId": "d1f897f1e0fa",
+        "source": "Wealth Management"
       }
     ]
   },
   "FIG \u2014 Insurance": {
-    "lede": "5 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "DUAL Benelux appoints Fred Willemze as Managing Director",
-        "refId": "f5d1f596f989",
-        "source": "Reinsurance News"
-      },
-      {
-        "text": "How Heat Storms Fuel Apocalypse Fires",
-        "refId": "5993f74db817",
-        "source": "Insurance Journal"
-      },
-      {
-        "text": "AfDB launches $7.9m programme to strengthen climate resilience in Sudan",
-        "refId": "2e08c8fc7210",
-        "source": "Reinsurance News"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "5 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "Fed finalises rule for FedNow cross-border payments",
-        "refId": "950902ec6480",
-        "source": "Finextra"
-      },
-      {
-        "text": "OCC clears banks to invest in fintech-focused VCs",
-        "refId": "1152d5bd0a62",
-        "source": "Finextra"
-      },
-      {
-        "text": "ECB to reuse European Payments Council standards for digital euro",
-        "refId": "5fffd7b07363",
-        "source": "Finextra"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "PE & Deals": {
     "lede": "No stories in this lane today.",
@@ -87,38 +55,33 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Gold Fields goes against the commodity M&A rule book",
-        "refId": "3c579f85f3a1",
+        "text": "Oil Context Weekly (W49)",
+        "refId": "be1b3c348da8",
+        "source": "Commodity Context"
+      },
+      {
+        "text": "Airtel Money shows London still has emerging-market pull",
+        "refId": "d2bb7301b5da",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Anthropic to join Nasdaq 100 on December 21",
-        "refId": "16dd0df1101d",
-        "source": "Financial Times Markets"
-      },
-      {
-        "text": "How I defeated Lord Vol-demort in November",
-        "refId": "848b9b36e2e0",
+        "text": "Does the AI panic mean it\u2019s time to stash cash under the mattress?",
+        "refId": "c528587c786b",
         "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
-    "lede": "5 stories in this lane today.",
+    "lede": "2 stories in this lane today.",
     "bullets": [
       {
-        "text": "Hershey Bulks Up With $2.8 Billion Protein Bar Buy",
-        "refId": "141727382df9",
+        "text": "Why a New ECB Leader Now?",
+        "refId": "1da630256ab7",
         "source": "The Daily Upside"
       },
       {
-        "text": "Quantum Companies Surge on Vague (for Now) Fears",
-        "refId": "b54ab865bbed",
-        "source": "The Daily Upside"
-      },
-      {
-        "text": "Cloudflare Shares Hit Record as Cryptography Fears Reemerge",
-        "refId": "b0f4f77f5880",
+        "text": "Four Tax Topics to Mind for Year-End Planning",
+        "refId": "fef4a242e6c3",
         "source": "The Daily Upside"
       }
     ]
@@ -131,19 +94,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Giorcelligate and reinstatement",
-        "refId": "904a3c08cca9",
+        "text": "Microinsurance sales from Kalshi?",
+        "refId": "396ddfd24f0d",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "AI biosecurity: What can we do?",
-        "refId": "e83ad9771205",
-        "source": "Noahpinion (Noah Smith)"
+        "text": "Charter city for St. Nevis?",
+        "refId": "153bcd280017",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "What if the past internet became decryptable?",
-        "refId": "df70ee367187",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "AI-Powered Hackers Reached Admin in Under 3 Hours. The Median Critical Patch Took 43 Days. Here Is the Playbook to Close the Gap",
+        "refId": "a742960939f2",
+        "source": "The AI Corner (Ruben Dominguez)"
       }
     ]
   },
@@ -151,19 +114,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Fed finalises rule for FedNow cross-border payments",
-        "refId": "950902ec6480",
-        "source": "Finextra"
+        "text": "Eric Trump Launches New Investment Fund as Family Web Expands",
+        "refId": "a288d1dcf17a",
+        "source": "Wealth Management"
       },
       {
-        "text": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-        "refId": "8b41ce1706c0",
-        "source": "CNBC Finance"
+        "text": "Oil Context Weekly (W49)",
+        "refId": "be1b3c348da8",
+        "source": "Commodity Context"
       },
       {
-        "text": "Wealthfront shares rebound after-hours on breaking WSJ story revealing play to disrupt long/short market by ditching advisors, lowering costs and slashing minimums to undercut Schwab, Fidelity",
-        "refId": "13ddbf77e1ac",
-        "source": "RIABiz"
+        "text": "Federal Reserve Board announces approval of application by First Bancorp",
+        "refId": "b43eacd1d077",
+        "source": "Federal Reserve Press Releases"
       }
     ]
   },
