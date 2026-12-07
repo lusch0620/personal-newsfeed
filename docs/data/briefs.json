@@ -1,32 +1,22 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "3 stories in this lane today.",
+    "lede": "2 stories in this lane today.",
     "bullets": [
-      {
-        "text": "Federal Reserve Board announces approval of application by First Bancorp",
-        "refId": "b43eacd1d077",
-        "source": "Federal Reserve Press Releases"
-      },
-      {
-        "text": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-        "refId": "0735de99d0ce",
-        "source": "CNBC Finance"
-      },
       {
         "text": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
         "refId": "1027548537b3",
+        "source": "CNBC Finance"
+      },
+      {
+        "text": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
+        "refId": "e9fe5dc3739c",
         "source": "CNBC Finance"
       }
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "3 stories in this lane today.",
+    "lede": "2 stories in this lane today.",
     "bullets": [
-      {
-        "text": "Eric Trump Launches New Investment Fund as Family Web Expands",
-        "refId": "a288d1dcf17a",
-        "source": "Wealth Management"
-      },
       {
         "text": "Schwab nabs ex-Vanguard RIA custody chief to pursue Fidelity 401(k) crown \u2022 Corient apparently tested Bessemer's interest \u2022 Envestnet hits $10T, by adding Vestmark, but RIAs still a challenge \u2022 Vanguard reveals, boom, boom, Blackstone-infused TDFs, and new CIO, with Goldman partner pedigree",
         "refId": "474b017b41dc",
@@ -40,8 +30,24 @@
     ]
   },
   "FIG \u2014 Insurance": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "The Human Handoff: When, Why & How",
+        "refId": "409be6a8ea57",
+        "source": "Insurance Journal"
+      },
+      {
+        "text": "Arising Out of AI? New AI Exclusions and the Coming Coverage Fights",
+        "refId": "963cc1f2493a",
+        "source": "Insurance Journal"
+      },
+      {
+        "text": "Labor Department Makes It Easier for Companies to Classify Workers as Contractors",
+        "refId": "67ae40eebc6a",
+        "source": "Insurance Journal"
+      }
+    ]
   },
   "FIG \u2014 Specialty Finance": {
     "lede": "No stories in this lane today.",
@@ -55,24 +61,24 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Oil Context Weekly (W49)",
-        "refId": "be1b3c348da8",
-        "source": "Commodity Context"
+        "text": "Warren Buffett and the origin of TKer Stock Market Truth No. 1 \ud83e\udd14",
+        "refId": "f42325af3eab",
+        "source": "TKer (Sam Ro)"
       },
       {
-        "text": "Airtel Money shows London still has emerging-market pull",
-        "refId": "d2bb7301b5da",
-        "source": "Financial Times Markets"
+        "text": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+        "refId": "c1f61b7ad7cc",
+        "source": "Dealbook (NYT)"
       },
       {
-        "text": "Does the AI panic mean it\u2019s time to stash cash under the mattress?",
-        "refId": "c528587c786b",
+        "text": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+        "refId": "0918ddfc541a",
         "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
-    "lede": "2 stories in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
         "text": "Why a New ECB Leader Now?",
@@ -82,6 +88,11 @@
       {
         "text": "Four Tax Topics to Mind for Year-End Planning",
         "refId": "fef4a242e6c3",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "Prada\u2019s Parent Rebrands as Luxury Tries to Patch Up Threadbare Sales",
+        "refId": "9999fc791574",
         "source": "The Daily Upside"
       }
     ]
@@ -94,19 +105,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Microinsurance sales from Kalshi?",
-        "refId": "396ddfd24f0d",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "Charter city for St. Nevis?",
-        "refId": "153bcd280017",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
         "text": "AI-Powered Hackers Reached Admin in Under 3 Hours. The Median Critical Patch Took 43 Days. Here Is the Playbook to Close the Gap",
         "refId": "a742960939f2",
         "source": "The AI Corner (Ruben Dominguez)"
+      },
+      {
+        "text": "Reading List 12/05/2026",
+        "refId": "fcf0f19613b7",
+        "source": "Construction Physics (Brian Potter)"
+      },
+      {
+        "text": "Saturday assorted links",
+        "refId": "eca9358198a0",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
@@ -114,19 +125,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Eric Trump Launches New Investment Fund as Family Web Expands",
-        "refId": "a288d1dcf17a",
-        "source": "Wealth Management"
+        "text": "AI-Powered Hackers Reached Admin in Under 3 Hours. The Median Critical Patch Took 43 Days. Here Is the Playbook to Close the Gap",
+        "refId": "a742960939f2",
+        "source": "The AI Corner (Ruben Dominguez)"
       },
       {
-        "text": "Oil Context Weekly (W49)",
-        "refId": "be1b3c348da8",
-        "source": "Commodity Context"
+        "text": "Reading List 12/05/2026",
+        "refId": "fcf0f19613b7",
+        "source": "Construction Physics (Brian Potter)"
       },
       {
-        "text": "Federal Reserve Board announces approval of application by First Bancorp",
-        "refId": "b43eacd1d077",
-        "source": "Federal Reserve Press Releases"
+        "text": "Warren Buffett and the origin of TKer Stock Market Truth No. 1 \ud83e\udd14",
+        "refId": "f42325af3eab",
+        "source": "TKer (Sam Ro)"
       }
     ]
   },
@@ -157,8 +168,8 @@
     },
     {
       "nm": "VIX",
-      "v": 21.67,
-      "base": 18.46,
+      "v": 21.97,
+      "base": 21.67,
       "bp": false
     },
     {
