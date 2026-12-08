@@ -1,31 +1,41 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "2 stories in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
-      {
-        "text": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-        "refId": "1027548537b3",
-        "source": "CNBC Finance"
-      },
       {
         "text": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
         "refId": "e9fe5dc3739c",
         "source": "CNBC Finance"
+      },
+      {
+        "text": "The cost of running a retail bank branch network",
+        "refId": "637189a45f87",
+        "source": "Banking Dive"
+      },
+      {
+        "text": "Bank of America targets treasury teams\u2019 time crunch",
+        "refId": "4e0a4cdd19ae",
+        "source": "Banking Dive"
       }
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "2 stories in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Schwab nabs ex-Vanguard RIA custody chief to pursue Fidelity 401(k) crown \u2022 Corient apparently tested Bessemer's interest \u2022 Envestnet hits $10T, by adding Vestmark, but RIAs still a challenge \u2022 Vanguard reveals, boom, boom, Blackstone-infused TDFs, and new CIO, with Goldman partner pedigree",
-        "refId": "474b017b41dc",
-        "source": "RIABiz"
+        "text": "N.Y. Governor Proposes Tax Hikes On Large Firms And Wealthy",
+        "refId": "95dac592f42e",
+        "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Advisor Growth in 2027: Your Marketing Roadmap",
-        "refId": "d1f897f1e0fa",
-        "source": "Wealth Management"
+        "text": "AI Debt Binge Is Upending A 40-Year Norm In The U.S. Bond Market",
+        "refId": "11530ef61e99",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "Tech Stocks Dominate Trading As Wall Street's 23-Hour Day Begins",
+        "refId": "0418ec5b1c05",
+        "source": "Financial Advisor Magazine"
       }
     ]
   },
@@ -33,25 +43,41 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The Human Handoff: When, Why & How",
-        "refId": "409be6a8ea57",
-        "source": "Insurance Journal"
+        "text": "Gallagher Re names Takumi Nakazawa as Senior Manager, L&H",
+        "refId": "77762a4704fa",
+        "source": "Reinsurance News"
       },
       {
-        "text": "Arising Out of AI? New AI Exclusions and the Coming Coverage Fights",
-        "refId": "963cc1f2493a",
-        "source": "Insurance Journal"
+        "text": "Everest\u2019s Mike Cellura eyes fac growth amid rising demand for structured reinsurance solutions",
+        "refId": "97fc661a4a9e",
+        "source": "Reinsurance News"
       },
       {
-        "text": "Labor Department Makes It Easier for Companies to Classify Workers as Contractors",
-        "refId": "67ae40eebc6a",
-        "source": "Insurance Journal"
+        "text": "Sodalis expands into Central and Eastern Europe with acquisition of CEE Specialty",
+        "refId": "553d1717e5ac",
+        "source": "Reinsurance News"
       }
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "National Bank of Canada taps Wise Platform for international payments",
+        "refId": "3eae7a279217",
+        "source": "Finextra"
+      },
+      {
+        "text": "Apex Group and Bank Frick join forces to streamline traditional and digital asset fund services",
+        "refId": "0ad34c5dbf8c",
+        "source": "Finextra"
+      },
+      {
+        "text": "Shift4 signs Host Hotel Systems",
+        "refId": "83def3980264",
+        "source": "Finextra"
+      }
+    ]
   },
   "PE & Deals": {
     "lede": "No stories in this lane today.",
@@ -61,18 +87,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Warren Buffett and the origin of TKer Stock Market Truth No. 1 \ud83e\udd14",
-        "refId": "f42325af3eab",
+        "text": "Wall Street's 2027 outlook for the stock market \ud83d\udd2d",
+        "refId": "c080f6727f79",
         "source": "TKer (Sam Ro)"
       },
       {
-        "text": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-        "refId": "c1f61b7ad7cc",
-        "source": "Dealbook (NYT)"
+        "text": "The case for collective defined contribution pension schemes",
+        "refId": "47d63b94f686",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
-        "refId": "0918ddfc541a",
+        "text": "US private equity group Clearlake to sell stake to Hunter Point Capital",
+        "refId": "aa64fb37d105",
         "source": "Financial Times Markets"
       }
     ]
@@ -105,18 +131,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "AI-Powered Hackers Reached Admin in Under 3 Hours. The Median Critical Patch Took 43 Days. Here Is the Playbook to Close the Gap",
-        "refId": "a742960939f2",
-        "source": "The AI Corner (Ruben Dominguez)"
+        "text": "Incentives matter, installment #1637",
+        "refId": "f72746da70dd",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Reading List 12/05/2026",
-        "refId": "fcf0f19613b7",
-        "source": "Construction Physics (Brian Potter)"
+        "text": "To what extent can AI replace economists?",
+        "refId": "223e7e0ee956",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Saturday assorted links",
-        "refId": "eca9358198a0",
+        "text": "Tsimerman on the What Riemann Heralds",
+        "refId": "8780919d1614",
         "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
@@ -125,57 +151,57 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "AI-Powered Hackers Reached Admin in Under 3 Hours. The Median Critical Patch Took 43 Days. Here Is the Playbook to Close the Gap",
-        "refId": "a742960939f2",
-        "source": "The AI Corner (Ruben Dominguez)"
+        "text": "Why a New ECB Leader Now?",
+        "refId": "1da630256ab7",
+        "source": "The Daily Upside"
       },
       {
-        "text": "Reading List 12/05/2026",
-        "refId": "fcf0f19613b7",
-        "source": "Construction Physics (Brian Potter)"
+        "text": "Incentives matter, installment #1637",
+        "refId": "f72746da70dd",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Warren Buffett and the origin of TKer Stock Market Truth No. 1 \ud83e\udd14",
-        "refId": "f42325af3eab",
-        "source": "TKer (Sam Ro)"
+        "text": "To what extent can AI replace economists?",
+        "refId": "223e7e0ee956",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7297.07,
-      "base": 7401.26,
+      "v": 7222.54,
+      "base": 7405.98,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24186.78,
-      "base": 24689.01,
+      "v": 23826.035,
+      "base": 24773.02,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 50760.79,
-      "base": 51257.32,
+      "v": 50420.61,
+      "base": 51156.87,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 5.022,
-      "base": 5.076,
+      "v": 5.004,
+      "base": 5.022,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 21.97,
+      "v": 23.26,
       "base": 21.67,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 160.951,
-      "base": 165.39,
+      "v": 159.0605,
+      "base": 162.67,
       "bp": false
     }
   ]
