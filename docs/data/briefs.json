@@ -23,18 +23,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "N.Y. Governor Proposes Tax Hikes On Large Firms And Wealthy",
-        "refId": "95dac592f42e",
+        "text": "Schwab nabs ex-Vanguard RIA custody chief to pursue Fidelity 401(k) crown \u2022 Corient apparently tested Bessemer's interest \u2022 Envestnet hits $10T, by adding Vestmark, but RIAs still a challenge \u2022 Vanguard reveals, boom, boom, Blackstone-infused TDFs, and new CIO, with Goldman partner pedigree",
+        "refId": "474b017b41dc",
+        "source": "RIABiz"
+      },
+      {
+        "text": "Real Estate CLO Pioneer Sinks Into Crisis After 90% Stock Crash",
+        "refId": "cf542ecb27b5",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "AI Debt Binge Is Upending A 40-Year Norm In The U.S. Bond Market",
-        "refId": "11530ef61e99",
-        "source": "Financial Advisor Magazine"
-      },
-      {
-        "text": "Tech Stocks Dominate Trading As Wall Street's 23-Hour Day Begins",
-        "refId": "0418ec5b1c05",
+        "text": "Retail Crowd Sold Stocks At Fastest Pace Since 2017 In November",
+        "refId": "504b2ab63a62",
         "source": "Financial Advisor Magazine"
       }
     ]
@@ -43,18 +43,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Human judgement and personal relationships remain central as AI reshapes claims: TMK",
-        "refId": "52ab3a7529d5",
-        "source": "Reinsurance News"
-      },
-      {
-        "text": "Arkansas Tornado Ruled EF3; Hundreds of Buildings Reportedly Damaged",
-        "refId": "6b658ae476c0",
+        "text": "Permian Risks Oil Cut Due to Toxic Water Problems, Study Says",
+        "refId": "d9f283b52f84",
         "source": "Insurance Journal"
       },
       {
-        "text": "Delaney to Become Farmers CEO as Vargas Moves to Leadership Position at Zurich",
-        "refId": "f68f6881c617",
+        "text": "Munich Re Took Systems Offline Last Week After Cyberattacks",
+        "refId": "dc6fdfde4d50",
+        "source": "Insurance Journal"
+      },
+      {
+        "text": "Australia\u2019s Woolworths Shuts Online Shopping After Second Cyberattack",
+        "refId": "a5bb84f4ca80",
         "source": "Insurance Journal"
       }
     ]
@@ -63,19 +63,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Block\u2019s BNPL Unit Afterpay Enters Consent Order Over Failures to Assess Borrowers\u2019 Ability to Repay",
-        "refId": "5b26cb5d3bef",
-        "source": "Fintech Business Weekly (Jason Mikula)"
+        "text": "UK sets 2028 target for tokenised market rules",
+        "refId": "bff2bf74b9f6",
+        "source": "Finextra"
       },
       {
-        "text": "\ud83d\udca5The \u201cPacked Panel Index\u201d\ud83d\udca5",
-        "refId": "03fff5551ea6",
-        "source": "PETITION (distressed/restructuring)"
+        "text": "Lloyds launches private digital asset wallet for corporate clients",
+        "refId": "5662e2adb121",
+        "source": "Finextra"
       },
       {
-        "text": "Perspective on Risk - Dec. 7, 2026 (Starling\u2019s Interim Report on SVB)",
-        "refId": "75c88d43697b",
-        "source": "Perspective on Risk (private credit)"
+        "text": "Banks invest in pan-European settlement platform for tokenised assets",
+        "refId": "0645b225f37f",
+        "source": "Finextra"
       }
     ]
   },
@@ -87,19 +87,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Wall Street's 2027 outlook for the stock market \ud83d\udd2d",
-        "refId": "c080f6727f79",
-        "source": "TKer (Sam Ro)"
+        "text": "Gaming Out the Fates of SpaceX and Tesla",
+        "refId": "870307a8becf",
+        "source": "Dealbook (NYT)"
       },
       {
-        "text": "Climate risk vs climate uncertainty",
-        "refId": "e0a9f1e3e1dd",
-        "source": "Klement on Investing"
+        "text": "A24, the Studio Behind \u2018You Can See Everything,\u2019 Raises $400 Million",
+        "refId": "2decb6d43d94",
+        "source": "Dealbook (NYT)"
       },
       {
-        "text": "Money Market Snapshot",
-        "refId": "0e69e0249609",
-        "source": "Concoda (funding markets/plumbing)"
+        "text": "Meta Ends Confidentiality Agreements for Data Center Projects",
+        "refId": "06d0107de894",
+        "source": "Dealbook (NYT)"
       }
     ]
   },
@@ -107,9 +107,53 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Four Tax Topics to Mind for Year-End Planning",
-        "refId": "fef4a242e6c3",
+        "text": "Prada\u2019s Parent Rebrands as Luxury Tries to Patch Up Threadbare Sales",
+        "refId": "9999fc791574",
         "source": "The Daily Upside"
+      },
+      {
+        "text": "Meta Hopes AI Is the Key to Finally Cracking Hardware",
+        "refId": "479b718e928f",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "Bill Ackman Calls a Bull Run to End 2026; the Numbers May Back Him",
+        "refId": "3af50ee3b892",
+        "source": "The Daily Upside"
+      }
+    ]
+  },
+  "Career Intel": {
+    "lede": "No stories in this lane today.",
+    "bullets": []
+  },
+  "Learn": {
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "Ideas that were surprisingly early, or late",
+        "refId": "8f353997c89e",
+        "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+        "refId": "7bf9bed449b5",
+        "source": "Stratechery (Ben Thompson)"
+      },
+      {
+        "text": "Structural Macroeconomics with AI Agents",
+        "refId": "86d094931239",
+        "source": "Marginal Revolution (Tyler Cowen)"
+      }
+    ]
+  },
+  "all": {
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
+        "refId": "e9fe5dc3739c",
+        "source": "CNBC Finance"
       },
       {
         "text": "Prada\u2019s Parent Rebrands as Luxury Tries to Patch Up Threadbare Sales",
@@ -123,85 +167,41 @@
       }
     ]
   },
-  "Career Intel": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
-  },
-  "Learn": {
-    "lede": "5 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "Tsimerman on the What Riemann Heralds",
-        "refId": "8780919d1614",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "Sunday assorted links",
-        "refId": "88ee224b4225",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "A requiem for Bitcoin",
-        "refId": "24ac723908ff",
-        "source": "Noahpinion (Noah Smith)"
-      }
-    ]
-  },
-  "all": {
-    "lede": "5 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "Tsimerman on the What Riemann Heralds",
-        "refId": "8780919d1614",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "Four Tax Topics to Mind for Year-End Planning",
-        "refId": "fef4a242e6c3",
-        "source": "The Daily Upside"
-      },
-      {
-        "text": "Wall Street's 2027 outlook for the stock market \ud83d\udd2d",
-        "refId": "c080f6727f79",
-        "source": "TKer (Sam Ro)"
-      }
-    ]
-  },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7222.54,
-      "base": 7405.98,
+      "v": 7257.08,
+      "base": 7297.07,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 23826.035,
-      "base": 24773.02,
+      "v": 24026.105,
+      "base": 24186.78,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 50420.61,
-      "base": 51156.87,
+      "v": 50738.8,
+      "base": 50760.79,
       "bp": false
     },
     {
       "nm": "US 10Y",
       "v": 5.004,
-      "base": 5.022,
+      "base": 5.004,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 22.34,
+      "v": 21.83,
       "base": 23.26,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 159.0605,
-      "base": 162.67,
+      "v": 159.0792,
+      "base": 160.95,
       "bp": false
     }
   ]
