@@ -43,19 +43,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Gallagher Re names Takumi Nakazawa as Senior Manager, L&H",
-        "refId": "77762a4704fa",
+        "text": "Human judgement and personal relationships remain central as AI reshapes claims: TMK",
+        "refId": "52ab3a7529d5",
         "source": "Reinsurance News"
       },
       {
-        "text": "Everest\u2019s Mike Cellura eyes fac growth amid rising demand for structured reinsurance solutions",
-        "refId": "97fc661a4a9e",
-        "source": "Reinsurance News"
+        "text": "Arkansas Tornado Ruled EF3; Hundreds of Buildings Reportedly Damaged",
+        "refId": "6b658ae476c0",
+        "source": "Insurance Journal"
       },
       {
-        "text": "Sodalis expands into Central and Eastern Europe with acquisition of CEE Specialty",
-        "refId": "553d1717e5ac",
-        "source": "Reinsurance News"
+        "text": "Delaney to Become Farmers CEO as Vargas Moves to Leadership Position at Zurich",
+        "refId": "f68f6881c617",
+        "source": "Insurance Journal"
       }
     ]
   },
@@ -63,19 +63,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "National Bank of Canada taps Wise Platform for international payments",
-        "refId": "3eae7a279217",
-        "source": "Finextra"
+        "text": "Block\u2019s BNPL Unit Afterpay Enters Consent Order Over Failures to Assess Borrowers\u2019 Ability to Repay",
+        "refId": "5b26cb5d3bef",
+        "source": "Fintech Business Weekly (Jason Mikula)"
       },
       {
-        "text": "Apex Group and Bank Frick join forces to streamline traditional and digital asset fund services",
-        "refId": "0ad34c5dbf8c",
-        "source": "Finextra"
+        "text": "\ud83d\udca5The \u201cPacked Panel Index\u201d\ud83d\udca5",
+        "refId": "03fff5551ea6",
+        "source": "PETITION (distressed/restructuring)"
       },
       {
-        "text": "Shift4 signs Host Hotel Systems",
-        "refId": "83def3980264",
-        "source": "Finextra"
+        "text": "Perspective on Risk - Dec. 7, 2026 (Starling\u2019s Interim Report on SVB)",
+        "refId": "75c88d43697b",
+        "source": "Perspective on Risk (private credit)"
       }
     ]
   },
@@ -92,25 +92,20 @@
         "source": "TKer (Sam Ro)"
       },
       {
-        "text": "The case for collective defined contribution pension schemes",
-        "refId": "47d63b94f686",
-        "source": "Financial Times Markets"
+        "text": "Climate risk vs climate uncertainty",
+        "refId": "e0a9f1e3e1dd",
+        "source": "Klement on Investing"
       },
       {
-        "text": "US private equity group Clearlake to sell stake to Hunter Point Capital",
-        "refId": "aa64fb37d105",
-        "source": "Financial Times Markets"
+        "text": "Money Market Snapshot",
+        "refId": "0e69e0249609",
+        "source": "Concoda (funding markets/plumbing)"
       }
     ]
   },
   "Newsletters": {
     "lede": "5 stories in this lane today.",
     "bullets": [
-      {
-        "text": "Why a New ECB Leader Now?",
-        "refId": "1da630256ab7",
-        "source": "The Daily Upside"
-      },
       {
         "text": "Four Tax Topics to Mind for Year-End Planning",
         "refId": "fef4a242e6c3",
@@ -119,6 +114,11 @@
       {
         "text": "Prada\u2019s Parent Rebrands as Luxury Tries to Patch Up Threadbare Sales",
         "refId": "9999fc791574",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "Meta Hopes AI Is the Key to Finally Cracking Hardware",
+        "refId": "479b718e928f",
         "source": "The Daily Upside"
       }
     ]
@@ -131,19 +131,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Incentives matter, installment #1637",
-        "refId": "f72746da70dd",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "To what extent can AI replace economists?",
-        "refId": "223e7e0ee956",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
         "text": "Tsimerman on the What Riemann Heralds",
         "refId": "8780919d1614",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Sunday assorted links",
+        "refId": "88ee224b4225",
+        "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "A requiem for Bitcoin",
+        "refId": "24ac723908ff",
+        "source": "Noahpinion (Noah Smith)"
       }
     ]
   },
@@ -151,19 +151,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Why a New ECB Leader Now?",
-        "refId": "1da630256ab7",
+        "text": "Tsimerman on the What Riemann Heralds",
+        "refId": "8780919d1614",
+        "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Four Tax Topics to Mind for Year-End Planning",
+        "refId": "fef4a242e6c3",
         "source": "The Daily Upside"
       },
       {
-        "text": "Incentives matter, installment #1637",
-        "refId": "f72746da70dd",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "To what extent can AI replace economists?",
-        "refId": "223e7e0ee956",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "Wall Street's 2027 outlook for the stock market \ud83d\udd2d",
+        "refId": "c080f6727f79",
+        "source": "TKer (Sam Ro)"
       }
     ]
   },
@@ -194,8 +194,8 @@
     },
     {
       "nm": "VIX",
-      "v": 23.26,
-      "base": 21.67,
+      "v": 22.34,
+      "base": 23.26,
       "bp": false
     },
     {
