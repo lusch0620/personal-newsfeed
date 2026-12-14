@@ -1,209 +1,5 @@
 [
   {
-    "id": "89c643768cff",
-    "title": "Zombie ETFs lurk in shadow of the boom",
-    "url": "https://www.ft.com/content/f24ec7a0-f825-4acd-bb63-b4a200538462",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T05:00:09+00:00",
-    "summary_raw": "Hundreds of exchange traded funds have too few assets to succeed, and analysts believe more funds will end up as the \u2018walking dead\u2019",
-    "summary_ai": {
-      "digest": "Zombie ETFs lurk in shadow of the boom",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "095cce822069",
-    "title": "What investors need to look out for in 2027",
-    "url": "https://www.ft.com/content/413f9539-59a8-43f4-97d7-113138918165?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T05:00:19+00:00",
-    "summary_raw": "There are plenty of things to be optimistic about (providing we avoid catastrophe)",
-    "summary_ai": {
-      "digest": "What investors need to look out for in 2027",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "d45d33756183",
-    "title": "Market strategists should be bolder",
-    "url": "https://www.ft.com/content/b86278f2-3cbc-4e62-a744-d0d2ff6abe75?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T05:00:27+00:00",
-    "summary_raw": "If index targets are a signalling tool, what is the point of herding around the same number in the year-end ritual of forecasts?",
-    "summary_ai": {
-      "digest": "Market strategists should be bolder",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "76a309572e0d",
-    "title": "Vistry shareholders balk at housebuilder\u2019s \u00a3500mn cash call",
-    "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T05:00:37+00:00",
-    "summary_raw": "Some investors say they will not support Bovis Homes owner\u2019s fundraising",
-    "summary_ai": {
-      "digest": "Vistry shareholders balk at housebuilder\u2019s \u00a3500mn cash call",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "1eee649c05d9",
-    "title": "MPs\u2019 pension fund pulls BlackRock equity investments",
-    "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T05:00:37+00:00",
-    "summary_raw": "The mandate accounted for more than 18% of the \u00a3895.9mn fund and was transferred to Legal & General in June",
-    "summary_ai": {
-      "digest": "MPs\u2019 pension fund pulls BlackRock equity investments",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "ad83d68c3607",
-    "title": "Are multi-agent systems excessively bureaucratic?",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
-    "source": "Marginal Revolution (Tyler Cowen)",
-    "section": "Learn",
-    "date": "2026-12-12T06:05:23+00:00",
-    "summary_raw": "<p>New research: In our internal multi-agent systems at\u00a0@AnthropicAI, we\u2019re seeing a range of collective failures that look similar to well-studied governance problems in \u201cmulti-human\u201d systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions. Today, we\u2019re sharing real examples of these governance challenges drawn from our [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolution/2",
-    "summary_ai": {
-      "digest": "Are multi-agent systems excessively bureaucratic?",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "e13b85c7312e",
-    "title": "The internal OpenAI model has studied economics",
-    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
-    "source": "Marginal Revolution (Tyler Cowen)",
-    "section": "Learn",
-    "date": "2026-12-12T08:11:14+00:00",
-    "summary_raw": "<p>New alignment blog post on update-aware reasoning! We\u2019ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples: &#8211; The model stumbled across a git commit it suspected contained the solution. It decided against reading [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-ec",
-    "summary_ai": {
-      "digest": "The internal OpenAI model has studied economics",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "6e3e8c65b7f6",
-    "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
-    "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T10:30:06+00:00",
-    "summary_raw": "The high correlation overshadows other parts of the investment story",
-    "summary_ai": {
-      "digest": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "3bc9b7b878b6",
-    "title": "Struggling endowment\u2019s aggressive turnaround bets draw scrutiny",
-    "url": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T11:00:08+00:00",
-    "summary_raw": "University of Illinois orders review of $3.3bn fund after two professors question investment strategy",
-    "summary_ai": {
-      "digest": "Struggling endowment\u2019s aggressive turnaround bets draw scrutiny",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "31691de2a4be",
-    "title": "Coatue co-president\u2019s exit triggers shake-up at $100bn hedge fund",
-    "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T11:00:08+00:00",
-    "summary_raw": "Peter Wallace was hired by Philippe Laffont\u2019s group after almost three decades at Blackstone",
-    "summary_ai": {
-      "digest": "Coatue co-president\u2019s exit triggers shake-up at $100bn hedge fund",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "ac7879f6c541",
-    "title": "Reading List 12/12/26",
-    "url": "https://www.construction-physics.com/p/reading-list-121226",
-    "source": "Construction Physics (Brian Potter)",
-    "section": "Learn",
-    "date": "2026-12-12T13:02:22+00:00",
-    "summary_raw": "Single stair opposition, the cost of maintaining old houses, the US&#8217;s compute advantage over China, Blue Origin&#8217;s fundraising, and more.",
-    "summary_ai": {
-      "digest": "Reading List 12/12/26",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "5365fa74a233",
-    "title": "Iran expands attacks to throttle Gulf oil exports",
-    "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T14:00:06+00:00",
-    "summary_raw": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
-    "summary_ai": {
-      "digest": "Iran expands attacks to throttle Gulf oil exports",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "081ad8bba5df",
     "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
     "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
@@ -272,40 +68,6 @@
     }
   },
   {
-    "id": "3afa6ea0f5cf",
-    "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-    "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T19:16:00+00:00",
-    "summary_raw": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-    "summary_ai": {
-      "digest": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "836af3b89579",
-    "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-    "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-12T19:50:00+00:00",
-    "summary_raw": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-    "summary_ai": {
-      "digest": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "fd719b14b8e2",
     "title": "Glumlot is really pretty good",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html?utm_source=rss&utm_medium=rss&utm_campaign=glumlot-is-really-pretty-good",
@@ -340,23 +102,6 @@
     }
   },
   {
-    "id": "39ec241c57c9",
-    "title": "Kremlin-backed fintech laundered $10bn using Tether",
-    "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T05:00:09+00:00",
-    "summary_raw": "Moscow\u2019s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
-    "summary_ai": {
-      "digest": "Kremlin-backed fintech laundered $10bn using Tether",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "cf0733e777e4",
     "title": "What I\u2019ve been reading",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300",
@@ -383,40 +128,6 @@
     "summary_raw": "Is this about giving ourselves time to compete, or are we simply fighting the future?",
     "summary_ai": {
       "digest": "What\u2019s the purpose of banning Chinese cars?",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "920923bea480",
-    "title": "Will markets deliver a \u2018Santa rally\u2019 this Christmas?",
-    "url": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T12:00:08+00:00",
-    "summary_raw": "Market Questions is the FT\u2019s guide to the week ahead",
-    "summary_ai": {
-      "digest": "Will markets deliver a \u2018Santa rally\u2019 this Christmas?",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "a477de513000",
-    "title": "Exxon to approve LNG plants in $45bn push to become global gas \u2018powerhouse\u2019",
-    "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
-    "source": "Financial Times Markets",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T12:00:08+00:00",
-    "summary_raw": "Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East",
-    "summary_ai": {
-      "digest": "Exxon to approve LNG plants in $45bn push to become global gas \u2018powerhouse\u2019",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -476,40 +187,6 @@
     }
   },
   {
-    "id": "a098a1fdbfba",
-    "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening.",
-    "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T14:00:00+00:00",
-    "summary_raw": "Financial markets are flashing several warning signs about the U.S. economy\u2019s resilience.",
-    "summary_ai": {
-      "digest": "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening.",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "c1279472b3d2",
-    "title": "Micron could bump Nvidia as the S&P 500\u2019s top profit grower this year. Its next big test is this week.",
-    "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T15:00:00+00:00",
-    "summary_raw": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
-    "summary_ai": {
-      "digest": "Micron could bump Nvidia as the S&P 500\u2019s top profit grower this year. Its next big test is this week.",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "1ae5fa224596",
     "title": "Is AI Sucking the Air out of the VC World? Not Exactly",
     "url": "https://www.thedailyupside.com/finance/private-equity/is-ai-sucking-the-air-out-of-the-vc-world-not-exactly/",
@@ -527,40 +204,6 @@
     }
   },
   {
-    "id": "2dafadb08d8d",
-    "title": "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
-    "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T15:56:00+00:00",
-    "summary_raw": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-    "summary_ai": {
-      "digest": "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "a08d5a3ff4b5",
-    "title": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
-    "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T16:25:00+00:00",
-    "summary_raw": "\u201cWe have been under a rate lock with a major car-insurance company for a couple of years.\u201d",
-    "summary_ai": {
-      "digest": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "8c399882d7d6",
     "title": "Sunday assorted links",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594",
@@ -570,91 +213,6 @@
     "summary_raw": "<p>1. Casey Handmer takes a look at Alzheimer&#8217;s research, ouch. A brief summary. 2. Dean Ball praises Astra 6.3 doing Bach. 3. Why is LeBron James not a better free throw shooter? (NYT) 4. Lee Majors, RIP.\u00a0 As a kid I quite liked that show, and surely it is on the verge of becoming more [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html\">Sunday assorted links</a> appeared first on <a href=\"https://marginalrevolution.c",
     "summary_ai": {
       "digest": "Sunday assorted links",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "be8d1d3d6574",
-    "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T17:00:00+00:00",
-    "summary_raw": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d",
-    "summary_ai": {
-      "digest": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "3c56bc3fb49b",
-    "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
-    "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T17:30:00+00:00",
-    "summary_raw": "\u201cI finally decided on two separate brokerage accounts.\u201d",
-    "summary_ai": {
-      "digest": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "6e6fdafdbf49",
-    "title": "Trump Signs Spending Bill to Avoid Shutdown; Extends Flood Insurance Program",
-    "url": "https://www.insurancejournal.com/news/national/2026/12/13/895622.htm",
-    "source": "Insurance Journal",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-12-13T17:57:07+00:00",
-    "summary_raw": "President Donald Trump on Saturday signed a last-minute spending bill to avert a government shutdown. On Dec. 11 the Senate overwhelmingly voted in favor of the bill, which was earlier passed in the House of Representatives. Now, most government agencies, &#8230;",
-    "summary_ai": {
-      "digest": "Trump Signs Spending Bill to Avoid Shutdown; Extends Flood Insurance Program",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "203e848b6220",
-    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-    "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T18:00:00+00:00",
-    "summary_raw": "\u201cMy wife loves it and calls it her happy place.\u201d",
-    "summary_ai": {
-      "digest": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "beca76c27eab",
-    "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-13T18:15:00+00:00",
-    "summary_raw": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d",
-    "summary_ai": {
-      "digest": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -731,15 +289,15 @@
     }
   },
   {
-    "id": "c5b3fb81c579",
-    "title": "Maryland Declares Emergency as Cyberattacks Target Government Agencies",
-    "url": "https://www.insurancejournal.com/news/east/2026/12/13/895642.htm",
-    "source": "Insurance Journal",
-    "section": "FIG \u2014 Insurance",
-    "date": "2026-12-14T00:27:44+00:00",
-    "summary_raw": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week. Attacks have impacted the unemployment or payment systems \u2014 and &#8230;",
+    "id": "1b56bfa47296",
+    "title": "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
+    "url": "https://www.ft.com/video/dcf4d992-11e3-4658-8f48-8bc3cb91934d?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T05:00:00+00:00",
+    "summary_raw": "The FT's Canada correspondent Ilya Gridneff travels to the heart of Canada's oil sands to investigate the divisive politics of pipelines amid the country's trade war with the US",
     "summary_ai": {
-      "digest": "Maryland Declares Emergency as Cyberattacks Target Government Agencies",
+      "digest": "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -748,20 +306,1278 @@
     }
   },
   {
-    "id": "351ed525c3c3",
-    "title": "MATCH Kings",
-    "url": "https://newsletter.doomberg.com/p/match-kings",
-    "source": "Doomberg",
+    "id": "beeed128be1f",
+    "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
+    "url": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
     "section": "Markets & Macro",
-    "date": "2026-12-12T10:01:54+00:00",
-    "summary_raw": "The US looks set to reignite the trade war with China.",
+    "date": "2026-12-14T05:00:10+00:00",
+    "summary_raw": "Big lenders bet that tech sell-off has run its course with bullish forecasts",
     "summary_ai": {
-      "digest": "MATCH Kings",
+      "digest": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
       "highlight": null,
-      "relevance": 3
+      "relevance": 5
+    }
+  },
+  {
+    "id": "1c5fcd46633d",
+    "title": "Pipeline politics weigh on Carney\u2019s plans for Canada\u2019s oil sands",
+    "url": "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T05:00:19+00:00",
+    "summary_raw": "Prime minister faces strong opposition to his push to turbocharge country\u2019s fossil fuel industry",
+    "summary_ai": {
+      "digest": "Pipeline politics weigh on Carney\u2019s plans for Canada\u2019s oil sands",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "16f278d635bf",
+    "title": "China keeps disappointing even the pessimists",
+    "url": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T05:00:19+00:00",
+    "summary_raw": "The world\u2019s worst-performing major stock market reveals a lot about the country\u2019s problems",
+    "summary_ai": {
+      "digest": "China keeps disappointing even the pessimists",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "07719eefbaf5",
+    "title": "Mercedes Labor Deal Highlights Vice Grip Pressure on Germany\u2019s Auto Industry",
+    "url": "https://www.thedailyupside.com/industries/autos/mercedes-labor-deal-highlights-vice-grip-pressure-on-germanys-auto-industry/",
+    "source": "The Daily Upside",
+    "section": "Newsletters",
+    "date": "2026-12-14T05:01:00+00:00",
+    "summary_raw": "<p>Employees agreed to work 2.5 more hours per week at no extra cost, breaking the sacrosanct 35-hour industry standard.</p>\n<p>The post <a href=\"https://www.thedailyupside.com/industries/autos/mercedes-labor-deal-highlights-vice-grip-pressure-on-germanys-auto-industry/\">Mercedes Labor Deal Highlights Vice Grip Pressure on Germany\u2019s Auto Industry</a> appeared first on <a href=\"https://www.thedailyupside.com\">The Daily Upside</a>.</p>",
+    "summary_ai": {
+      "digest": "Mercedes Labor Deal Highlights Vice Grip Pressure on Germany\u2019s Auto Industry",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "c436b7f0a8be",
+    "title": "JPMorgan Builds an AI Lab of its Own",
+    "url": "https://www.thedailyupside.com/technology/artificial-intelligence/jpmorgan-builds-an-ai-lab-of-its-own/",
+    "source": "The Daily Upside",
+    "section": "Newsletters",
+    "date": "2026-12-14T05:01:00+00:00",
+    "summary_raw": "<p>Training artificial intelligence requires lots of data. And JPMorgan just so happens to be sitting on the mother lode of all data sets.</p>\n<p>The post <a href=\"https://www.thedailyupside.com/technology/artificial-intelligence/jpmorgan-builds-an-ai-lab-of-its-own/\">JPMorgan Builds an AI Lab of its Own</a> appeared first on <a href=\"https://www.thedailyupside.com\">The Daily Upside</a>.</p>",
+    "summary_ai": {
+      "digest": "JPMorgan Builds an AI Lab of its Own",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "eb9a81f08fbe",
+    "title": "What We Learned From Wall Street\u2019s First 23/5 Trading Week",
+    "url": "https://www.thedailyupside.com/finance/markets/what-we-learned-from-wall-streets-first-23-5-trading-week/",
+    "source": "The Daily Upside",
+    "section": "Newsletters",
+    "date": "2026-12-14T05:01:00+00:00",
+    "summary_raw": "<p>The 10 most active stocks accounted for roughly 43% of overnight share volume compared to 10% during regular hours in August, per SEC data.</p>\n<p>The post <a href=\"https://www.thedailyupside.com/finance/markets/what-we-learned-from-wall-streets-first-23-5-trading-week/\">What We Learned From Wall Street\u2019s First 23/5 Trading Week\u00a0</a> appeared first on <a href=\"https://www.thedailyupside.com\">The Daily Upside</a>.</p>",
+    "summary_ai": {
+      "digest": "What We Learned From Wall Street\u2019s First 23/5 Trading Week",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "f37b2c070739",
+    "title": "Bubble, Bubble, Not Much Trouble?",
+    "url": "https://www.thedailyupside.com/etf/investing-strategies-etf/bubble-bubble-not-much-trouble/",
+    "source": "The Daily Upside",
+    "section": "Newsletters",
+    "date": "2026-12-14T05:01:00+00:00",
+    "summary_raw": "<p>By one measure, the risk of an AI bubble is low, but the AI payoff could take years, leaving investors to manage their long-term exposure.\u00a0</p>\n<p>The post <a href=\"https://www.thedailyupside.com/etf/investing-strategies-etf/bubble-bubble-not-much-trouble/\">Bubble, Bubble, Not Much Trouble?\u00a0</a> appeared first on <a href=\"https://www.thedailyupside.com\">The Daily Upside</a>.</p>",
+    "summary_ai": {
+      "digest": "Bubble, Bubble, Not Much Trouble?",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "ec52ea1602c3",
+    "title": "By Default and Plan Design, 401(k) Investors Shrug Off Volatility",
+    "url": "https://www.thedailyupside.com/retirement/dc-plans/by-default-and-plan-design-401k-investors-shrug-off-volatility/",
+    "source": "The Daily Upside",
+    "section": "Newsletters",
+    "date": "2026-12-14T05:01:00+00:00",
+    "summary_raw": "<p>Retirement plan participants actually bought equities in November, despite a sharp sell-off in technology stocks.\u00a0</p>\n<p>The post <a href=\"https://www.thedailyupside.com/retirement/dc-plans/by-default-and-plan-design-401k-investors-shrug-off-volatility/\">By Default and Plan Design, 401(k) Investors Shrug Off Volatility\u00a0</a> appeared first on <a href=\"https://www.thedailyupside.com\">The Daily Upside</a>.</p>",
+    "summary_ai": {
+      "digest": "By Default and Plan Design, 401(k) Investors Shrug Off Volatility",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "aa6c6bcf5552",
+    "title": "Don\u2019t (Always) Knock the ROC",
+    "url": "https://www.thedailyupside.com/etf/investing-strategies-etf/dont-always-knock-the-roc/",
+    "source": "The Daily Upside",
+    "section": "Newsletters",
+    "date": "2026-12-14T05:02:00+00:00",
+    "summary_raw": "<p>Return of capital in income ETFs can cut investors\u2019 tax bills, but outsized payouts can make funds shrink over time.\u00a0</p>\n<p>The post <a href=\"https://www.thedailyupside.com/etf/investing-strategies-etf/dont-always-knock-the-roc/\">Don\u2019t (Always) Knock the ROC</a> appeared first on <a href=\"https://www.thedailyupside.com\">The Daily Upside</a>.</p>",
+    "summary_ai": {
+      "digest": "Don\u2019t (Always) Knock the ROC",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "2073726ac713",
+    "title": "The Curious Case of Declining Inheritance Expectations",
+    "url": "https://www.thedailyupside.com/retirement/tax-tips/the-curious-case-of-declining-inheritance-expectations/",
+    "source": "The Daily Upside",
+    "section": "Newsletters",
+    "date": "2026-12-14T05:02:00+00:00",
+    "summary_raw": "<p>Financial planning experts say clients should treat any expected inheritance as a bonus, never as a pillar.\u00a0</p>\n<p>The post <a href=\"https://www.thedailyupside.com/retirement/tax-tips/the-curious-case-of-declining-inheritance-expectations/\">The Curious Case of Declining Inheritance Expectations\u00a0</a> appeared first on <a href=\"https://www.thedailyupside.com\">The Daily Upside</a>.</p>",
+    "summary_ai": {
+      "digest": "The Curious Case of Declining Inheritance Expectations",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "1e871581920d",
+    "title": "A Social Worker\u2019s Lessons for Retirement Planners",
+    "url": "https://www.thedailyupside.com/retirement/health-and-long-term-care/a-social-workers-lessons-for-retirement-planners/",
+    "source": "The Daily Upside",
+    "section": "Newsletters",
+    "date": "2026-12-14T05:03:00+00:00",
+    "summary_raw": "<p>The dollars and cents matter when it comes to retirement planning, but they\u2019re only one part of the story.\u00a0</p>\n<p>The post <a href=\"https://www.thedailyupside.com/retirement/health-and-long-term-care/a-social-workers-lessons-for-retirement-planners/\">A Social Worker\u2019s Lessons for Retirement Planners</a> appeared first on <a href=\"https://www.thedailyupside.com\">The Daily Upside</a>.</p>",
+    "summary_ai": {
+      "digest": "A Social Worker\u2019s Lessons for Retirement Planners",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "bb254a2af9ab",
+    "title": "There is a teen mental health recovery in the UK as well",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html?utm_source=rss&utm_medium=rss&utm_campaign=there-is-a-teen-mental-health-recovery-in-the-uk-as-well",
+    "source": "Marginal Revolution (Tyler Cowen)",
+    "section": "Learn",
+    "date": "2026-12-14T05:25:13+00:00",
+    "summary_raw": "<p>So we\u2019d be primed to ignore the recent review in the British Journal of Clinical Psychology of studies tracking some 80,000 young people in 15 countries. The study asks how much of the (undoubted) rise in young people\u2019s anxiety and depression is down to social media use. It puts a number on it: 1 per [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html\">There is a teen mental health recovery ",
+    "summary_ai": {
+      "digest": "There is a teen mental health recovery in the UK as well",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "8a65290f79ed",
+    "title": "How rating agencies raised grades",
+    "url": "https://www.ft.com/content/bec17da3-9c66-4251-a1e6-48d1f7f8e517?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T06:00:10+00:00",
+    "summary_raw": "Plus, Hong Kong lures hedge funds, that vital number and Mozart at Covent Garden",
+    "summary_ai": {
+      "digest": "How rating agencies raised grades",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "48ecc84eaeb3",
+    "title": "Hyperscaler valuations are not OK",
+    "url": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T06:00:10+00:00",
+    "summary_raw": "The depreciation illusion that suppresses big-tech\u2019s PE ratios",
+    "summary_ai": {
+      "digest": "Hyperscaler valuations are not OK",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "30019e8aa2c0",
+    "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
+    "url": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T06:00:10+00:00",
+    "summary_raw": "Financial Stability Board presents plan to collect data on leveraged trades seen as key risk to financial system",
+    "summary_ai": {
+      "digest": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "db9be0823784",
+    "title": "Panelists Urge Lawmakers to Cap Damages in Med Mal Suits, Limit Litigation Funding",
+    "url": "https://www.insurancejournal.com/news/southeast/2026/12/14/895632.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T06:01:11+00:00",
+    "summary_raw": "By most measures, the 2022 Florida legislation that ended assignments of benefits and one-way attorney fees has made a remarkable difference in property insurance litigation costs. But those reforms did not apply to all types of liability litigation, and three &#8230;",
+    "summary_ai": {
+      "digest": "Panelists Urge Lawmakers to Cap Damages in Med Mal Suits, Limit Litigation Funding",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "99abbf8045f5",
+    "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/14/895627.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T06:10:49+00:00",
+    "summary_raw": "Deloitte was hacked in September and the attackers got access to the company&#8217;s US payroll records, including some staff&#8217;s personal information. On Thursday, company leaders emailed employees of Deloitte&#8217;s US arm, informing them of a Sept. 21 breach in which &#8230;",
+    "summary_ai": {
+      "digest": "Deloitte US Payroll Data Hacked in September Cyber Incident",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "f9e7353bbd3d",
+    "title": "SSA Cuts Off Some Computer Connections From States Amid Cyberattacks",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/14/895639.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T06:13:20+00:00",
+    "summary_raw": "The Social Security Administration has cut off computer connections from state unemployment insurance programs in an apparent attempt to protect its huge trove of data from also being affected by cyberattacks that have impacted state computer systems this month. The &#8230;",
+    "summary_ai": {
+      "digest": "SSA Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "f0f89e9f95b6",
+    "title": "Markets are not scared enough",
+    "url": "https://www.ft.com/content/3bac88d9-d504-4993-a8c6-8f86d4f58540?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T06:30:09+00:00",
+    "summary_raw": "Fear is spreading but capitulation is a ways off",
+    "summary_ai": {
+      "digest": "Markets are not scared enough",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a09d590881a8",
+    "title": "Watchdog warns private equity not to interfere in auditors\u2019 work",
+    "url": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T07:00:08+00:00",
+    "summary_raw": "Comments by securities regulatory group Iosco come as concerns rise over buyout firms\u2019 expansion into accountancy",
+    "summary_ai": {
+      "digest": "Watchdog warns private equity not to interfere in auditors\u2019 work",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a4fc32d57ae9",
+    "title": "Rio Tinto raises $7bn to turbocharge copper investment",
+    "url": "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T07:59:59+00:00",
+    "summary_raw": "Miner announces three asset sales in push to boost copper business and return cash to investors",
+    "summary_ai": {
+      "digest": "Rio Tinto raises $7bn to turbocharge copper investment",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "bbb928a56dac",
+    "title": "How AI can revolutionize historical research",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html?utm_source=rss&utm_medium=rss&utm_campaign=how-ai-can-revolutionize-historical-researc",
+    "source": "Marginal Revolution (Tyler Cowen)",
+    "section": "Learn",
+    "date": "2026-12-14T08:26:09+00:00",
+    "summary_raw": "<p>Now we can! AI gives us unprecedented powers: a single researcher can read across millions of words in Classical Chinese, Arabic and Sanskrit, tracking change over time. The raw material is already online: heroic epigraphers and philologists have spent decades digitizing papyri, letters, court records, plays and poems. To me, this constitutes a major advance [&#8230;]</p>\n<p>The post <a href=\"https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc",
+    "summary_ai": {
+      "digest": "How AI can revolutionize historical research",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "8fa61a2eb8e7",
+    "title": "A Housing Recession Takes Hold Across U.S., Hurting Buyers And Sellers",
+    "url": "https://www.fa-mag.com/news/a-housing-recession-takes-hold-across-u-s---hurting-buyers-and-sellers-89562.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-14T09:00:00+00:00",
+    "summary_raw": "High mortgage rates and economic strains threaten to last into next year, further chilling an already moribund market.",
+    "summary_ai": {
+      "digest": "A Housing Recession Takes Hold Across U.S., Hurting Buyers And Sellers",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a24ec6b0554b",
+    "title": "Anthropic Scores Wave Of Buy Ratings As Research Curbs End",
+    "url": "https://www.fa-mag.com/news/anthropic-scores-wave-of-buy-ratings-as-research-curbs-end-89563.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-14T09:15:00+00:00",
+    "summary_raw": "Shares of Anthropic have climbed 47% since the November IPO.",
+    "summary_ai": {
+      "digest": "Anthropic Scores Wave Of Buy Ratings As Research Curbs End",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "82155706d28c",
+    "title": "The Wall Street Strategists Who Called A Chaotic Year In Stocks",
+    "url": "https://www.fa-mag.com/news/the-wall-street-strategists-who-called-a-chaotic-year-in-stocks-89565.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-14T09:30:00+00:00",
+    "summary_raw": "Market optimism was tested early in the year, when the AI trade started to falter.",
+    "summary_ai": {
+      "digest": "The Wall Street Strategists Who Called A Chaotic Year In Stocks",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "986a8a882776",
+    "title": "Control, not another pilot: why banks should build their own AI agents",
+    "url": "https://www.bankingdive.com/spons/control-not-another-pilot-why-banks-should-build-their-own-ai-agents/876636/",
+    "source": "Banking Dive",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-12-14T10:00:00+00:00",
+    "summary_raw": "<p>Pilots abound. Production does not. Banks can build their own AI agents behind their firewall.</p>",
+    "summary_ai": {
+      "digest": "Control, not another pilot: why banks should build their own AI agents",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "8fd83e4391c9",
+    "title": "The next banking scandal won\u2019t start with a hacker",
+    "url": "https://www.bankingdive.com/spons/the-next-banking-scandal-wont-start-with-a-hacker/876862/",
+    "source": "Banking Dive",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-12-14T10:00:00+00:00",
+    "summary_raw": "<p>You have to own the platform the agent runs on, the data it touches and the record it leaves</p>",
+    "summary_ai": {
+      "digest": "The next banking scandal won\u2019t start with a hacker",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "80334440efd5",
+    "title": "The cost of running a retail bank branch network",
+    "url": "https://www.bankingdive.com/spons/the-cost-of-running-a-retail-bank-branch-network-1/876997/",
+    "source": "Banking Dive",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-12-14T10:00:00+00:00",
+    "summary_raw": "<p>JLL benchmarked 4,713 U.S. retail bank branches to separate the costs a market sets from the costs a portfolio team can still influence.</p>",
+    "summary_ai": {
+      "digest": "The cost of running a retail bank branch network",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "762241c01a48",
+    "title": "From wikis to curated context: How banks are rethinking knowledge management",
+    "url": "https://www.bankingdive.com/spons/from-wikis-to-curated-context-how-banks-are-rethinking-knowledge-managemen/877043/",
+    "source": "Banking Dive",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-12-14T10:00:00+00:00",
+    "summary_raw": "<figure><div><img src=\"https://imgproxy.divecdn.com/2MpBP2Cswg97bKIhzmq9Vofrm2tI2Mipsu0R35sdQ94/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTE0OTg0MzIwLmpwZw==.webp\" /></div></figure><p>Banks are replacing scattered wikis with curated knowledge every employee and AI tool can trust.</p>",
+    "summary_ai": {
+      "digest": "From wikis to curated context: How banks are rethinking knowledge management",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "4fb99efc4fac",
+    "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+    "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+    "source": "Dealbook (NYT)",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T10:01:39+00:00",
+    "summary_raw": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+    "summary_ai": {
+      "digest": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "8f7f9cd85f7a",
+    "title": "Allianz Commercial names Dorte Birkeb\u00e6k as new Nordic Regional Managing Director",
+    "url": "https://www.reinsurancene.ws/allianz-commercial-names-dorte-birkebaek-as-new-nordic-regional-managing-director/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T10:30:01+00:00",
+    "summary_raw": "<p>Allianz Commercial, the commercial insurance arm of Allianz Group, has announced the appointment of Dorte Birkeb\u00e6k as Regional Managing Director for the Nordics, with her new role taking effect on 1 January 2027, taking over from Margaretha Mo, who departed the company earlier this year. In her new position, Birkeb\u00e6k will be responsible for overseeing [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/allianz-commercial-names-dorte-birkebaek-as-new-nordic-regional-managing-direct",
+    "summary_ai": {
+      "digest": "Allianz Commercial names Dorte Birkeb\u00e6k as new Nordic Regional Managing Director",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "e328b47f1188",
+    "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/14/895659.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T10:48:05+00:00",
+    "summary_raw": "The world&#8217;s largest hedge-fund manager in insurance-linked securities is up more than 10% this year, as the strategy proves resilient to the broader market turmoil triggered by anxiety over investments in artificial intelligence. Fermat Capital Management, which oversees more than &#8230;",
+    "summary_ai": {
+      "digest": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "794c84404632",
+    "title": "Equity Services Inc. CEO Alex David Exits for Larry Roth\u2019s Consulting Business",
+    "url": "https://www.wealthmanagement.com/career-moves/esi-president-alex-david-exits-for-ascentix-partners",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-14T11:00:00+00:00",
+    "summary_raw": "Alex David departs Equity Services after a year atop the independent broker/dealer to join Larry Roth's consulting firm, Ascentix Partners, as its newest partner.",
+    "summary_ai": {
+      "digest": "Equity Services Inc. CEO Alex David Exits for Larry Roth\u2019s Consulting Business",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "77e8db073d37",
+    "title": "LMA launches climate scenario analysis playbook for insurers",
+    "url": "https://www.reinsurancene.ws/lma-launches-climate-scenario-analysis-playbook-for-insurers/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T11:00:15+00:00",
+    "summary_raw": "<p>The Lloyd\u2019s Market Association (LMA) has launched a new climate scenario analysis playbook to help insurers with translating longer-term climate scenarios into short-term underwriting decisions and annual strategic planning. Created through a collaboration between the LMA Climate Risk Working Group and D.A. Carlin &#38; Company, the resource offers actionable insights into evaluating how litigation and [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/lma-launches-climate-scenar",
+    "summary_ai": {
+      "digest": "LMA launches climate scenario analysis playbook for insurers",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "45fcdd2cea98",
+    "title": "My mother left me her jewelry 10 years ago. My sister now wants proof it\u2019s mine. How can I fight back?",
+    "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T11:15:00+00:00",
+    "summary_raw": "\u2018I left the jewelry box at my father\u2019s house for personal reasons\u2019",
+    "summary_ai": {
+      "digest": "My mother left me her jewelry 10 years ago. My sister now wants proof it\u2019s mine. How can I fight back?",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "2842769cc5dc",
+    "title": "Bill Ackman is steering clear of Nvidia\u2019s stock \u2014 and says these three tech giants are easier to bet on",
+    "url": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T11:15:00+00:00",
+    "summary_raw": "The billionaire hedge-fund manager said predicting Nvidia\u2019s gross margin over the next five years is likely to become challenging.",
+    "summary_ai": {
+      "digest": "Bill Ackman is steering clear of Nvidia\u2019s stock \u2014 and says these three tech giants are easier to bet on",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "3fc402e009ee",
+    "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+    "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T11:22:00+00:00",
+    "summary_raw": "Citadel Securities is watching out for a major options event as strategist Scott Redler points to weakening market internals and one group of buyers that is stalling out.",
+    "summary_ai": {
+      "digest": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "aa657176300b",
+    "title": "Deadly Blast at TNT Producer Exposes Serbia\u2019s Vulnerability",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/14/895664.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T11:28:28+00:00",
+    "summary_raw": "Serbia&#8217;s new leadership faces a key test as it probes a deadly blast at a producer of explosives including TNT that killed 14 people, injured at least 1,700 and impaired the nation&#8217;s defense industry. A series of blasts on Saturday &#8230;",
+    "summary_ai": {
+      "digest": "Deadly Blast at TNT Producer Exposes Serbia\u2019s Vulnerability",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "43e18bab415b",
+    "title": "Rokstone strengthens international aviation offering with expanded UK and European capacity",
+    "url": "https://www.reinsurancene.ws/rokstone-strengthens-international-aviation-offering-with-expanded-uk-and-european-capacity/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T11:30:05+00:00",
+    "summary_raw": "<p>International specialty re/insurance managing general agent (MGA) Rokstone has expanded the capabilities of its aviation division, Rokstone Aviation, after securing a new international aviation binding authority offering up to USD $5 MILLION in hull and USD $40 million in liability capacity, with the agreement enabling Rokstone to support both direct insurance and facultative reinsurance placements. [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/rokstone-strengthens-internati",
+    "summary_ai": {
+      "digest": "Rokstone strengthens international aviation offering with expanded UK and European capacity",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "c02d6f2d1564",
+    "title": "AXA Identifies Unauthorized Access to Some Hong Kong, Macau Client Data",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/14/895672.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T11:40:40+00:00",
+    "summary_raw": "AXA SA&#8217;s Hong Kong and Macau unit discovered unauthorized access to personal information belonging to some clients and their financial consultants, it said in a notice on its website. The cybersecurity issue in the two cities was identified on Tuesday &#8230;",
+    "summary_ai": {
+      "digest": "AXA Identifies Unauthorized Access to Some Hong Kong, Macau Client Data",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "28552df1401d",
+    "title": "The Triple-A slice of a bond is supposed to be Wall Street\u2019s safest bet. A struggling Syracuse mall proves otherwise.",
+    "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T11:57:00+00:00",
+    "summary_raw": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
+    "summary_ai": {
+      "digest": "The Triple-A slice of a bond is supposed to be Wall Street\u2019s safest bet. A struggling Syracuse mall proves otherwise.",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "9cce8313def8",
+    "title": "Cat reinsurance rate declines set to continue in 2027: KBW",
+    "url": "https://www.reinsurancene.ws/cat-reinsurance-rate-declines-set-to-continue-in-2027-kbw/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T12:00:21+00:00",
+    "summary_raw": "<p>KBW expects catastrophe reinsurance rate reductions to continue in 2027, with reinsurers likely to describe January 1 pricing as broadly adequate, while emphasising the need for greater selectivity than in previous years. The investment bank has attributed this outlook in part to 2026\u2019s \u201cvery limited\u201d hurricane losses, with only one meaningful hurricane landfall on the [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/cat-reinsurance-rate-declines-set-to-continue-in-2027-kbw/\">C",
+    "summary_ai": {
+      "digest": "Cat reinsurance rate declines set to continue in 2027: KBW",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "37bffb39fe46",
+    "title": "The Anthropic post-IPO quiet period is over. Here\u2019s how Wall Street banks are valuing the AI giant.",
+    "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T12:07:00+00:00",
+    "summary_raw": "The Wall Street banks that underwrote Anthropic\u2019s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy.",
+    "summary_ai": {
+      "digest": "The Anthropic post-IPO quiet period is over. Here\u2019s how Wall Street banks are valuing the AI giant.",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "60c31e720685",
+    "title": "Australia Cyber Assault Escalates With Origin Energy Hack, Leaks",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/14/895676.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T12:14:19+00:00",
+    "summary_raw": "The wave of cyberattacks engulfing Australia escalated Monday, as Woolworths Group Ltd. said it&#8217;s unable to provide a timeline for online shopping to resume, private details of patients at fertility clinic Monash IVF Group Ltd. were published online, and Origin &#8230;",
+    "summary_ai": {
+      "digest": "Australia Cyber Assault Escalates With Origin Energy Hack, Leaks",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "e6ddf4aef496",
+    "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+    "url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T12:15:00+00:00",
+    "summary_raw": "Plus, Micron could take Nvidia\u2019s profit-growth crown, and Wall Street wonders whether Netflix\u2019s World Cup bet will pay off.",
+    "summary_ai": {
+      "digest": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "4bfbf2c70fa5",
+    "title": "Marco Capital completes Pro Global acquisition as business transitions to PoloWorks brand",
+    "url": "https://www.reinsurancene.ws/marco-capital-completes-pro-global-acquisition-as-business-transitions-to-poloworks-brand/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T12:30:13+00:00",
+    "summary_raw": "<p>Marco Capital, the P&#38;C legacy consolidator and parent of PoloWorks, has completed its previously announced acquisition of Pro Global, bringing together two complementary businesses to create one of the insurance industry\u2019s largest specialist insurance services platforms. Marco Capital explained that the combination significantly expands PoloWorks\u2019 scale, expertise and international reach, bringing together regulated platforms, broad [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsuran",
+    "summary_ai": {
+      "digest": "Marco Capital completes Pro Global acquisition as business transitions to PoloWorks brand",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "e08118d703f5",
+    "title": "US DFC Approves $500 Million in Risk Insurance to Help Ukraine\u2019s ERU Buy More LNG",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/14/895684.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T12:39:01+00:00",
+    "summary_raw": "The US International Development Finance Corp on Friday said it would provide $500 million in political risk insurance to Energy Resources of Ukraine, a US-Ukrainian firm, to help expand its natural gas trading activities in the war-torn country as early &#8230;",
+    "summary_ai": {
+      "digest": "US DFC Approves $500 Million in Risk Insurance to Help Ukraine\u2019s ERU Buy More LNG",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "60c7123b22d3",
+    "title": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+    "url": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T13:00:05+00:00",
+    "summary_raw": "Saudi Arabia, UAE and Iraq have raised production despite continued attacks on shipping",
+    "summary_ai": {
+      "digest": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "2861b56405f3",
+    "title": "Tearfund expands parametric drought programme to Mozambique and Zimbabwe",
+    "url": "https://www.reinsurancene.ws/tearfund-expands-parametric-drought-programme-to-mozambique-and-zimbabwe/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T13:00:37+00:00",
+    "summary_raw": "<p>Tearfund, a UK-based international humanitarian and development organisation, has expanded its multi-country parametric drought insurance programme into Mozambique and Zimbabwe, backed by new funding from the InsuResilience Solutions Fund (ISF), and managed by Frankfurt School of Finance and Management. The expansion scales an existing risk-transfer facility already active in Malawi, Ethiopia, Pakistan and Nepal. Designed [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/tearfun",
+    "summary_ai": {
+      "digest": "Tearfund expands parametric drought programme to Mozambique and Zimbabwe",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "44695007a031",
+    "title": "UK Atomic Energy Authority Hit by Cyber Incident",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/14/895688.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T13:07:24+00:00",
+    "summary_raw": "The UK Atomic Energy Authority has been hit by a cyber incident and has closed some of its Microsoft services as a precautionary measure, it said in a notice on its website. All of its operational sites and activity remain &#8230;",
+    "summary_ai": {
+      "digest": "UK Atomic Energy Authority Hit by Cyber Incident",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "cc01307f77ae",
+    "title": "The S&P 500 will rise 21% next year, according to these strategists. Here\u2019s what investors are getting wrong about tech stocks.",
+    "url": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T13:11:00+00:00",
+    "summary_raw": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.",
+    "summary_ai": {
+      "digest": "The S&P 500 will rise 21% next year, according to these strategists. Here\u2019s what investors are getting wrong about tech stocks.",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "36c0d3af8275",
+    "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+    "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T13:20:58+00:00",
+    "summary_raw": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises",
+    "summary_ai": {
+      "digest": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a859827e5dea",
+    "title": "What to Expect From Trump and Xi\u2019s Next Meeting",
+    "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+    "source": "Dealbook (NYT)",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T13:29:57+00:00",
+    "summary_raw": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
+    "summary_ai": {
+      "digest": "What to Expect From Trump and Xi\u2019s Next Meeting",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "59b312c01a94",
+    "title": "VIG becomes member of ICMIF, represented by VIG Re",
+    "url": "https://www.reinsurancene.ws/vig-becomes-member-of-icmif-represented-by-vig-re/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T13:30:07+00:00",
+    "summary_raw": "<p>Vienna Insurance Group (VIG), an Austria-based insurance group operating across Central and Eastern Europe (CEE), will become a member of the International Cooperative and Mutual Insurance Federation (ICMIF), effective 1 January 2027. VIG Re, the reinsurance arm of VIG, will represent the Group within ICMIF and lead its engagement with the Federation and its global [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/vig-becomes-member-of-icmif-represented-by-vig-re/\">VIG becomes m",
+    "summary_ai": {
+      "digest": "VIG becomes member of ICMIF, represented by VIG Re",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "027d90924291",
+    "title": "Play Connections: DealBook Edition",
+    "url": "https://www.nytimes.com/section/business/dealbook/connections",
+    "source": "Dealbook (NYT)",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T13:30:57+00:00",
+    "summary_raw": "Group business terms that share a common thread. A new puzzle is available each week.",
+    "summary_ai": {
+      "digest": "Play Connections: DealBook Edition",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "7266ab567f47",
+    "title": "Sign up for DealBook",
+    "url": "https://www.nytimes.com/newsletters/dealbook",
+    "source": "Dealbook (NYT)",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T13:30:57+00:00",
+    "summary_raw": "The most crucial business and policy news you need to know from Andrew Ross Sorkin and team.",
+    "summary_ai": {
+      "digest": "Sign up for DealBook",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "1dec4ff297aa",
+    "title": "Environmental Protection Agency Stalls Release of Toxic Pollution Analysis",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/14/895696.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T13:34:47+00:00",
+    "summary_raw": "The U.S. Environmental Protection Agency is pulling back from a decades-long effort to assess the health risks posed to communities located near the country&#8217;s biggest industrial polluters, according to people familiar with the matter. The agency has maintained a public &#8230;",
+    "summary_ai": {
+      "digest": "Environmental Protection Agency Stalls Release of Toxic Pollution Analysis",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a7c7a41840f5",
+    "title": "NY Orders Utilities to Upgrade, Urges Trump to Bolster Cyber Defenses",
+    "url": "https://www.insurancejournal.com/news/east/2026/12/14/895692.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T13:38:21+00:00",
+    "summary_raw": "New York Governor Kathy Hochul ordered the state&#8217;s largest energy utilities to strengthen encryption defenses and called on President Donald Trump to increase federal cybersecurity funding, as worries grow over the threat posed by artificial intelligence to critical infrastructure. The &#8230;",
+    "summary_ai": {
+      "digest": "NY Orders Utilities to Upgrade, Urges Trump to Bolster Cyber Defenses",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "1a07f89b5774",
+    "title": "The \u2018stunning\u2019 failure of a stroke-prevention drug is rippling across several biopharma stocks",
+    "url": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T13:42:00+00:00",
+    "summary_raw": "Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade.",
+    "summary_ai": {
+      "digest": "The \u2018stunning\u2019 failure of a stroke-prevention drug is rippling across several biopharma stocks",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "16a7b3501055",
+    "title": "AJ Bell reports customer data breach",
+    "url": "https://www.finextra.com/newsarticle/48892/aj-bell-reports-customer-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "section": "FIG \u2014 Specialty Finance",
+    "date": "2026-12-14T13:53:00+00:00",
+    "summary_raw": "UK investment platform AJ Bell says the personal information of a small number of customers has been compromised in a cyber-attack.",
+    "summary_ai": {
+      "digest": "AJ Bell reports customer data breach",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "399144217649",
+    "title": "Curi, Largest NC Med Mal Insurer for Doctors, to Shut Down Liability Underwriting",
+    "url": "https://www.insurancejournal.com/news/southeast/2026/12/14/895706.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T13:58:04+00:00",
+    "summary_raw": "The chief medical malpractice insurer for doctors in North Carolina, in service for more than 50 years, is getting out of the professional liability business, leaving at least some physicians searching for coverage. Curi, formerly known as Medical Mutual Insurance &#8230;",
+    "summary_ai": {
+      "digest": "Curi, Largest NC Med Mal Insurer for Doctors, to Shut Down Liability Underwriting",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "3b82cc43a5d2",
+    "title": "North American life insurance sector outlook remains stable for 2027: Moody\u2019s",
+    "url": "https://www.reinsurancene.ws/north-american-life-insurance-sector-outlook-remains-stable-for-2027-moodys/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T14:00:18+00:00",
+    "summary_raw": "<p>Moody\u2019s Ratings, the credit rating agency, expects the North American life insurance industry to retain stable credit conditions throughout 2027. In its latest sector outlook, the company identifies stronger investment returns, favourable market conditions and changes to insurers&#8217; liability portfolios as factors supporting the sector, helping to counterbalance emerging risks linked to investment strategies and [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/north-america",
+    "summary_ai": {
+      "digest": "North American life insurance sector outlook remains stable for 2027: Moody\u2019s",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "36b6cfedef2f",
+    "title": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/14/895711.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T14:07:16+00:00",
+    "summary_raw": "Insurers are weighing up issuing catastrophe bonds to offload data center risk in a bid to create capacity to cover more projects, with the first transaction possible by the middle of next year. About half a dozen brokers have been &#8230;",
+    "summary_ai": {
+      "digest": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "d968870af001",
+    "title": "Monzo hits $9.4bn valuation on $500m raise",
+    "url": "https://www.finextra.com/newsarticle/48893/monzo-hits-94bn-valuation-on-500m-raise?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "section": "FIG \u2014 Specialty Finance",
+    "date": "2026-12-14T14:08:00+00:00",
+    "summary_raw": "Monzo has raised $500 million in a funding round that sees the UK digital bank's valuation jump more than 60%, to $9.4 billion (\u00a37.2 billion), since a secondary share sale in late 2024.",
+    "summary_ai": {
+      "digest": "Monzo hits $9.4bn valuation on $500m raise",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "b3f7f92244a0",
+    "title": "Year-End Reviews Help Advisors Spot Hidden Client Risks",
+    "url": "https://www.wealthmanagement.com/high-net-worth/year-end-reviews-help-advisors-spot-hidden-client-risks",
+    "source": "Wealth Management",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-14T14:14:33+00:00",
+    "summary_raw": "Advisors can use year-end meetings to uncover concentrated stock exposure, update estate plans, confirm liquidity and prepare clients for the 2026 Opportunity Zone tax deadline.",
+    "summary_ai": {
+      "digest": "Year-End Reviews Help Advisors Spot Hidden Client Risks",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "8e722a7bef4c",
+    "title": "US Commercial Insurance Prices Rise 1.6% in Q3: WTW CLIPS",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/14/895719.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T14:22:00+00:00",
+    "summary_raw": "U.S. commercial insurance rates increased 1.6% in the third quarter 2026, according to the latest WTW Commercial Lines Insurance Pricing Survey (CLIPS). &#8220;Commercial insurance pricing continues to reflect varying conditions across lines of business and account sizes,&#8221; Yi Jing, managing &#8230;",
+    "summary_ai": {
+      "digest": "US Commercial Insurance Prices Rise 1.6% in Q3: WTW CLIPS",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "d226429c524f",
+    "title": "Hannover Re US appoints Justine Lee as Vice President, Medical Director",
+    "url": "https://www.reinsurancene.ws/hannover-re-us-appoints-justine-lee-as-vice-president-medical-director/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T14:30:28+00:00",
+    "summary_raw": "<p>Hannover Life Reassurance Company of America (Hannover Re US) has announced the appointment of Dr. Justine Lee as Vice President, Medical Director, effective 1 December 2026. In her new role, Lee will focus on advancing Hannover Re&#8217;s underwriting innovation and digital transformation initiatives, supporting efforts to modernise medical assessment practices and strengthening the company&#8217;s medical [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/hannover-re-us-appoint",
+    "summary_ai": {
+      "digest": "Hannover Re US appoints Justine Lee as Vice President, Medical Director",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "1bed55568692",
+    "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+    "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+    "source": "CNBC Finance",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-12-14T14:31:33+00:00",
+    "summary_raw": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+    "summary_ai": {
+      "digest": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "dc17cb55ad07",
+    "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+    "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+    "source": "CNBC Finance",
+    "section": "FIG \u2014 Banks",
+    "date": "2026-12-14T14:35:08+00:00",
+    "summary_raw": "JPMorgan global M&amp;A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+    "summary_ai": {
+      "digest": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "63a96060607a",
+    "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 \u2014 and now even Apple is showing signs of breakdown",
+    "url": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T14:38:00+00:00",
+    "summary_raw": "The Nasdaq-100 has done this before \u2014 and it meant a selloff each time.",
+    "summary_ai": {
+      "digest": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 \u2014 and now even Apple is showing signs of breakdown",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "6685857fafc7",
+    "title": "Central, NE Florida Braces for Tornadoes, Flash Floods as Another Storm Sweeps in",
+    "url": "https://www.insurancejournal.com/news/southeast/2026/12/14/895723.htm",
+    "source": "Insurance Journal",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T14:39:28+00:00",
+    "summary_raw": "Communities across central Florida and south Georgia braced for tornadoes and flooding as a new round of storms brought heavy rains and winds to the region. The National Weather Service on Monday, Dec. 14, issued a flood watch for northeast &#8230;",
+    "summary_ai": {
+      "digest": "Central, NE Florida Braces for Tornadoes, Flash Floods as Another Storm Sweeps in",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "af44ebb7b9f5",
+    "title": "North Sea oil is now in the hands of the B-team",
+    "url": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T14:45:07+00:00",
+    "summary_raw": "After BP\u2019s deal with Serica, the second line-up has a chance to outperform the big guns",
+    "summary_ai": {
+      "digest": "North Sea oil is now in the hands of the B-team",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "91300d760a45",
+    "title": "Stocks rise as traders hold out hope for \u2018Santa rally\u2019",
+    "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T14:49:54+00:00",
+    "summary_raw": "Wall Street rebounds at start of last full trading week of 2026",
+    "summary_ai": {
+      "digest": "Stocks rise as traders hold out hope for \u2018Santa rally\u2019",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "0fe816c822b2",
+    "title": "Inside Marc Benioff\u2019s race to save Salesforce from existential software doom",
+    "url": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-14T14:55:00+00:00",
+    "summary_raw": "\u2018We are bigger and better\u2019: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.",
+    "summary_ai": {
+      "digest": "Inside Marc Benioff\u2019s race to save Salesforce from existential software doom",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "cd2cf41616b4",
+    "title": "Miller launches Xcelerate facility to provide fast-follow London market capacity",
+    "url": "https://www.reinsurancene.ws/miller-launches-xcelerate-facility-to-provide-fast-follow-london-market-capacity/",
+    "source": "Reinsurance News",
+    "section": "FIG \u2014 Insurance",
+    "date": "2026-12-14T15:00:07+00:00",
+    "summary_raw": "<p>Independent specialist re/insurance broker Miller has launched Xcelerate, a new facility within the London market providing fast-follow capacity across a range of business lines. Miller explained that Xcelerate, backed by a panel of select insurers and supported by a dedicated in-house team, will help drive the firm\u2019s continued growth ambitions in the London specialty market [&#8230;]</p>\n<p>The post <a href=\"https://www.reinsurancene.ws/miller-launches-xcelerate-facility-to-provide-fast-foll",
+    "summary_ai": {
+      "digest": "Miller launches Xcelerate facility to provide fast-follow London market capacity",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
     }
   },
   {
@@ -774,6 +1590,23 @@
     "summary_raw": "When AI Financing Goes into Reverse",
     "summary_ai": {
       "digest": "Nvidia\u2019s Unwind",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 3
+    }
+  },
+  {
+    "id": "7b6a3b0eddb4",
+    "title": "AI Computers",
+    "url": "https://stratechery.com/2026/ai-computers/",
+    "source": "Stratechery (Ben Thompson)",
+    "section": "Learn",
+    "date": "2026-12-14T11:45:43+00:00",
+    "summary_raw": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+    "summary_ai": {
+      "digest": "AI Computers",
       "summary_long": "",
       "talking_points": [],
       "topics": [],

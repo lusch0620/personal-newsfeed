@@ -1,6 +1,6 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "2 stories in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
         "text": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
@@ -11,34 +11,70 @@
         "text": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
         "refId": "08ad22191cf4",
         "source": "CNBC Finance"
+      },
+      {
+        "text": "Control, not another pilot: why banks should build their own AI agents",
+        "refId": "986a8a882776",
+        "source": "Banking Dive"
       }
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
-  },
-  "FIG \u2014 Insurance": {
-    "lede": "2 stories in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Trump Signs Spending Bill to Avoid Shutdown; Extends Flood Insurance Program",
-        "refId": "6e6fdafdbf49",
+        "text": "A Housing Recession Takes Hold Across U.S., Hurting Buyers And Sellers",
+        "refId": "8fa61a2eb8e7",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "Anthropic Scores Wave Of Buy Ratings As Research Curbs End",
+        "refId": "a24ec6b0554b",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "The Wall Street Strategists Who Called A Chaotic Year In Stocks",
+        "refId": "82155706d28c",
+        "source": "Financial Advisor Magazine"
+      }
+    ]
+  },
+  "FIG \u2014 Insurance": {
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "Panelists Urge Lawmakers to Cap Damages in Med Mal Suits, Limit Litigation Funding",
+        "refId": "db9be0823784",
         "source": "Insurance Journal"
       },
       {
-        "text": "Maryland Declares Emergency as Cyberattacks Target Government Agencies",
-        "refId": "c5b3fb81c579",
+        "text": "Deloitte US Payroll Data Hacked in September Cyber Incident",
+        "refId": "99abbf8045f5",
+        "source": "Insurance Journal"
+      },
+      {
+        "text": "SSA Cuts Off Some Computer Connections From States Amid Cyberattacks",
+        "refId": "f9e7353bbd3d",
         "source": "Insurance Journal"
       }
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "1 story in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
       {
         "text": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
         "refId": "5ca87e76fbaf",
+        "source": "Finextra"
+      },
+      {
+        "text": "AJ Bell reports customer data breach",
+        "refId": "16a7b3501055",
+        "source": "Finextra"
+      },
+      {
+        "text": "Monzo hits $9.4bn valuation on $500m raise",
+        "refId": "d968870af001",
         "source": "Finextra"
       }
     ]
@@ -51,24 +87,24 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Zombie ETFs lurk in shadow of the boom",
-        "refId": "89c643768cff",
-        "source": "Financial Times Markets"
+        "text": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?",
+        "refId": "a0fc596ee606",
+        "source": "Dealbook (NYT)"
       },
       {
-        "text": "What investors need to look out for in 2027",
-        "refId": "095cce822069",
-        "source": "Financial Times Markets"
+        "text": "2026 Chart of the Year \ud83d\udcc8",
+        "refId": "5b88efd40c68",
+        "source": "TKer (Sam Ro)"
       },
       {
-        "text": "Market strategists should be bolder",
-        "refId": "d45d33756183",
+        "text": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale",
+        "refId": "c33913386ff7",
         "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
-    "lede": "3 stories in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
         "text": "Nvidia\u2019s Competitors Are Trying to Close the Chip Gap. Investors Want In",
@@ -81,9 +117,9 @@
         "source": "The Daily Upside"
       },
       {
-        "text": "Nvidia\u2019s Unwind",
-        "refId": "d458024e906b",
-        "source": "Net Interest (Marc Rubinstein)"
+        "text": "Mercedes Labor Deal Highlights Vice Grip Pressure on Germany\u2019s Auto Industry",
+        "refId": "07719eefbaf5",
+        "source": "The Daily Upside"
       }
     ]
   },
@@ -95,19 +131,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Are multi-agent systems excessively bureaucratic?",
-        "refId": "ad83d68c3607",
+        "text": "Saturday assorted links",
+        "refId": "e24c15742206",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "The internal OpenAI model has studied economics",
-        "refId": "e13b85c7312e",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "GPT-6.3 Astra Can Work 24 Hours on One Task. Here Is the Playbook.",
+        "refId": "1c2d7427df28",
+        "source": "The AI Corner (Ruben Dominguez)"
       },
       {
-        "text": "Reading List 12/12/26",
-        "refId": "ac7879f6c541",
-        "source": "Construction Physics (Brian Potter)"
+        "text": "Glumlot is really pretty good",
+        "refId": "fd719b14b8e2",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
@@ -115,57 +151,57 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Zombie ETFs lurk in shadow of the boom",
-        "refId": "89c643768cff",
-        "source": "Financial Times Markets"
+        "text": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+        "refId": "081ad8bba5df",
+        "source": "CNBC Finance"
       },
       {
-        "text": "What investors need to look out for in 2027",
-        "refId": "095cce822069",
-        "source": "Financial Times Markets"
+        "text": "Saturday assorted links",
+        "refId": "e24c15742206",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Market strategists should be bolder",
-        "refId": "d45d33756183",
-        "source": "Financial Times Markets"
+        "text": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+        "refId": "08ad22191cf4",
+        "source": "CNBC Finance"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7066.17,
-      "base": 7258.07,
+      "v": 7104.73,
+      "base": 7046.57,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 23587.96,
-      "base": 24063.38,
+      "v": 23821.281,
+      "base": 23334.34,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 48993.88,
-      "base": 50735.17,
+      "v": 49000.04,
+      "base": 49148.59,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 4.883,
-      "base": 4.929,
+      "v": 4.893,
+      "base": 4.883,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 23.25,
-      "base": 26.23,
+      "v": 22.42,
+      "base": 23.25,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 150.979,
-      "base": 157.63,
+      "v": 151.747,
+      "base": 152.9,
       "bp": false
     }
   ]
