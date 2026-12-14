@@ -1,80 +1,44 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "5 stories in this lane today.",
+    "lede": "2 stories in this lane today.",
     "bullets": [
       {
-        "text": "How JPMorgan, Wells Fargo and others prioritize cyber defenses",
-        "refId": "e0cc2b1554b0",
-        "source": "Banking Dive"
+        "text": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+        "refId": "081ad8bba5df",
+        "source": "CNBC Finance"
       },
       {
-        "text": "How Citi, Ally and Charles Schwab gain value from AI investments",
-        "refId": "428867904ad6",
-        "source": "Banking Dive"
-      },
-      {
-        "text": "Affirm\u2019s charter application gets FDIC approval",
-        "refId": "7c48a9545ca8",
-        "source": "Banking Dive"
+        "text": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+        "refId": "08ad22191cf4",
+        "source": "CNBC Finance"
       }
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "5 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "Goldman Eyes Junior Banker Hiring Cuts As AI Savings Take Hold",
-        "refId": "3afbc2f260b2",
-        "source": "Financial Advisor Magazine"
-      },
-      {
-        "text": "Wall Street Quant Tactics Get New Life In A Booming 24/7 Market",
-        "refId": "945072f04303",
-        "source": "Financial Advisor Magazine"
-      },
-      {
-        "text": "Wells Fargo Sees More Stock Selling Until S&P 500 Crosses 7,400",
-        "refId": "15e37ae036ec",
-        "source": "Financial Advisor Magazine"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "FIG \u2014 Insurance": {
-    "lede": "5 stories in this lane today.",
+    "lede": "2 stories in this lane today.",
     "bullets": [
       {
-        "text": "Thai Opposition Leader Targeted by Paragon Spyware, Watchdog Says",
-        "refId": "fa854850819e",
+        "text": "Trump Signs Spending Bill to Avoid Shutdown; Extends Flood Insurance Program",
+        "refId": "6e6fdafdbf49",
         "source": "Insurance Journal"
       },
       {
-        "text": "Dec severe storm outbreak in US to drive insured losses in single-digit billions: Aon",
-        "refId": "653432c94301",
-        "source": "Reinsurance News"
-      },
-      {
-        "text": "UK Bosses Bring Forward Lay-Off Plans Before New Employment Rules Start",
-        "refId": "7a6581237533",
+        "text": "Maryland Declares Emergency as Cyberattacks Target Government Agencies",
+        "refId": "c5b3fb81c579",
         "source": "Insurance Journal"
       }
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "5 stories in this lane today.",
+    "lede": "1 story in this lane today.",
     "bullets": [
       {
-        "text": "Reserve Bank of New Zealand takes site offline to fix potential vulnerabilities",
-        "refId": "a760591513e3",
-        "source": "Finextra"
-      },
-      {
-        "text": "Mesh buys Aurex to connect stablecoins and Pix in Brazil",
-        "refId": "ab75738ad26c",
-        "source": "Finextra"
-      },
-      {
-        "text": "Visa picks France for new European data centre",
-        "refId": "dc5ddd582e75",
+        "text": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
+        "refId": "5ca87e76fbaf",
         "source": "Finextra"
       }
     ]
@@ -87,25 +51,35 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Play Connections: DealBook Edition",
-        "refId": "027d90924291",
-        "source": "Dealbook (NYT)"
+        "text": "Zombie ETFs lurk in shadow of the boom",
+        "refId": "89c643768cff",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "Sign up for DealBook",
-        "refId": "7266ab567f47",
-        "source": "Dealbook (NYT)"
+        "text": "What investors need to look out for in 2027",
+        "refId": "095cce822069",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "Iran Attacks Gulf of Oman Ship-to-Ship Trade",
-        "refId": "39c8ce661a42",
-        "source": "Commodity Context"
+        "text": "Market strategists should be bolder",
+        "refId": "d45d33756183",
+        "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
-    "lede": "1 story in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
+      {
+        "text": "Nvidia\u2019s Competitors Are Trying to Close the Chip Gap. Investors Want In",
+        "refId": "ea3b5762ba7f",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "Is AI Sucking the Air out of the VC World? Not Exactly",
+        "refId": "1ae5fa224596",
+        "source": "The Daily Upside"
+      },
       {
         "text": "Nvidia\u2019s Unwind",
         "refId": "d458024e906b",
@@ -121,19 +95,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Types of AI-driven disempowerment, good and bad",
-        "refId": "91bba3a892d4",
+        "text": "Are multi-agent systems excessively bureaucratic?",
+        "refId": "ad83d68c3607",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Sharp Tech on Video: Apple\u2019s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-        "refId": "de1e2ea1810f",
-        "source": "Stratechery (Ben Thompson)"
+        "text": "The internal OpenAI model has studied economics",
+        "refId": "e13b85c7312e",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "What Do We Learn From the Thiel Fellows?",
-        "refId": "f51d2914a3b3",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "Reading List 12/12/26",
+        "refId": "ac7879f6c541",
+        "source": "Construction Physics (Brian Potter)"
       }
     ]
   },
@@ -141,19 +115,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Types of AI-driven disempowerment, good and bad",
-        "refId": "91bba3a892d4",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "Zombie ETFs lurk in shadow of the boom",
+        "refId": "89c643768cff",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "Goldman Eyes Junior Banker Hiring Cuts As AI Savings Take Hold",
-        "refId": "3afbc2f260b2",
-        "source": "Financial Advisor Magazine"
+        "text": "What investors need to look out for in 2027",
+        "refId": "095cce822069",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "Wall Street Quant Tactics Get New Life In A Booming 24/7 Market",
-        "refId": "945072f04303",
-        "source": "Financial Advisor Magazine"
+        "text": "Market strategists should be bolder",
+        "refId": "d45d33756183",
+        "source": "Financial Times Markets"
       }
     ]
   },
