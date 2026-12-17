@@ -3,11 +3,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Coalition of 24 states seek to halt federal regulator\u2019s prediction market rule",
-        "refId": "d7ebab3231ce",
-        "source": "CNBC Finance"
-      },
-      {
         "text": "China's economy shows continued weakness in November as key economic indicators disappoint",
         "refId": "0d3cccc432da",
         "source": "CNBC Finance"
@@ -16,6 +11,11 @@
         "text": "Fifth Third adds free tax filing to deepen customer ties",
         "refId": "0b883821167f",
         "source": "Banking Dive"
+      },
+      {
+        "text": "Fintech Atlanticus to buy small Orlando bank",
+        "refId": "7a970e7021ed",
+        "source": "Banking Dive"
       }
     ]
   },
@@ -23,18 +23,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Barnett Coon Group Takes $5.9B From Merrill Lynch To Morgan Stanley",
-        "refId": "d39add097781",
+        "text": "BlackRock Joins AQR In Offering Hedge Fund With Income-Tax Break",
+        "refId": "3a4fe9a10ebb",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Bond Funds Keep Losing Value. Do They Still Belong In Your Client's 401(k)?",
-        "refId": "181a788083ee",
+        "text": "JPMorgan Slashes 2027 S&P 500 Target To 7,700 On AI Risks",
+        "refId": "a14ce1b92489",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Better Benefits Could Keep Workers From Draining Retirement Accounts, Survey Says",
-        "refId": "3f89954a1037",
+        "text": "Profit-Starved CLO Managers Experiment With New Deal Structures",
+        "refId": "f3b8c098b9da",
         "source": "Financial Advisor Magazine"
       }
     ]
@@ -63,11 +63,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "UK fintech hiring growth slows in 2026",
-        "refId": "49a896850bd9",
-        "source": "Finextra"
-      },
-      {
         "text": "Circle applies for Brazilian license",
         "refId": "60facc4f6f3d",
         "source": "Finextra"
@@ -75,6 +70,11 @@
       {
         "text": "Lloyds and Ordnance Survey test AI to match property addresses",
         "refId": "4c36d24959a6",
+        "source": "Finextra"
+      },
+      {
+        "text": "Go.AI partners Microsoft to bring private AI infrastructure to financial institutions",
+        "refId": "97e64a7a78c7",
         "source": "Finextra"
       }
     ]
@@ -87,11 +87,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Is The Fed Blowing Up The Credit Markets?",
-        "refId": "5fa39db4913e",
-        "source": "Capital Flows Research"
-      },
-      {
         "text": "What to Expect From Trump and Xi\u2019s Next Meeting",
         "refId": "a859827e5dea",
         "source": "Dealbook (NYT)"
@@ -99,6 +94,11 @@
       {
         "text": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
         "refId": "4fb99efc4fac",
+        "source": "Dealbook (NYT)"
+      },
+      {
+        "text": "Is Oracle\u2019s Good News Enough to Bolster the A.I. Rally?",
+        "refId": "34c0a7a0b289",
         "source": "Dealbook (NYT)"
       }
     ]
@@ -131,11 +131,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Is there a serious cost-benefit study of recent sports gambling?",
-        "refId": "d01f4b0307e6",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
         "text": "How does time allocation change during Xmas season?",
         "refId": "f21eef432419",
         "source": "Marginal Revolution (Tyler Cowen)"
@@ -144,6 +139,11 @@
         "text": "Los Angeles in the late 1980s",
         "refId": "8fb45cbb98f5",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "How to Take Care of Rabbits",
+        "refId": "1f5468c63e89",
+        "source": "Noahpinion (Noah Smith)"
       }
     ]
   },
@@ -151,38 +151,38 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Is The Fed Blowing Up The Credit Markets?",
-        "refId": "5fa39db4913e",
-        "source": "Capital Flows Research"
-      },
-      {
-        "text": "UK fintech hiring growth slows in 2026",
-        "refId": "49a896850bd9",
-        "source": "Finextra"
-      },
-      {
-        "text": "Coalition of 24 states seek to halt federal regulator\u2019s prediction market rule",
-        "refId": "d7ebab3231ce",
+        "text": "China's economy shows continued weakness in November as key economic indicators disappoint",
+        "refId": "0d3cccc432da",
         "source": "CNBC Finance"
+      },
+      {
+        "text": "China Trade Takes Center State at G20 Summit in Miami",
+        "refId": "9f24208e485f",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "Oracle\u2019s Cloud Growth Floats Higher; Executives Chart Cash-Positive Course",
+        "refId": "65364b5c6eca",
+        "source": "The Daily Upside"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 6985.85,
+      "v": 6974.08,
       "base": 6984.58,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 23509.447,
+      "v": 23448.498,
       "base": 23308.75,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 48039.15,
+      "v": 47916.42,
       "base": 48499.55,
       "bp": false
     },
@@ -194,13 +194,13 @@
     },
     {
       "nm": "VIX",
-      "v": 23.49,
+      "v": 23.77,
       "base": 25.4,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 148.1717,
+      "v": 147.8895,
       "base": 148.5,
       "bp": false
     }
