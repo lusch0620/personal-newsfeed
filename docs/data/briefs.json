@@ -3,18 +3,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "HUD investigating SouthState over mortgage lending",
-        "refId": "adbb9f939284",
-        "source": "Banking Dive"
-      },
-      {
-        "text": "Citi\u2019s compliance chief is leaving next year",
-        "refId": "6d17fbbd8177",
-        "source": "Banking Dive"
-      },
-      {
         "text": "Charles Schwab's Thinkorswim trading platform experiencing outage",
         "refId": "3dccd2ff9dba",
+        "source": "CNBC Finance"
+      },
+      {
+        "text": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+        "refId": "31e389a05003",
+        "source": "CNBC Finance"
+      },
+      {
+        "text": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+        "refId": "e79d4ea36ef1",
         "source": "CNBC Finance"
       }
     ]
@@ -23,18 +23,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Nevis stays on its meteoric ascent with Molly Weiss 'whoa' hire that reframes the Schwab- and Sequoia-backed 'app' as an artificial intelligence 'disruptor'",
-        "refId": "24e336ce81bf",
-        "source": "RIABiz"
+        "text": "Americans Who Bail Out Relatives Add To Their Own Financial Risk",
+        "refId": "96a717124e64",
+        "source": "Financial Advisor Magazine"
       },
       {
-        "text": "JPMorgan Took In $18B From Rich Latin Americans This Year",
-        "refId": "8f9c57b4c4ee",
-        "source": "Wealth Management"
+        "text": "Finra Hits Two Morgan Stanley Units With $1.3 Million In Blue Sheet Fines",
+        "refId": "f92167186411",
+        "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Tax-The-Rich 'Failures' Haunt Chicago Mayor's Re-Election Bid",
-        "refId": "bad03790782a",
+        "text": "AI-Powered SEC Exams Will Put Every RIA Recommendation Under Microscope",
+        "refId": "b06add1766ba",
         "source": "Financial Advisor Magazine"
       }
     ]
@@ -42,11 +42,6 @@
   "FIG \u2014 Insurance": {
     "lede": "5 stories in this lane today.",
     "bullets": [
-      {
-        "text": "How One Obscure Hack Hit Long List of Australian Businesses",
-        "refId": "ddf52fe5ca1e",
-        "source": "Insurance Journal"
-      },
       {
         "text": "Supply Chain Fallout After Woolworths Hack Leaves Australian Farmers Shaken",
         "refId": "155f488d50bb",
@@ -56,6 +51,11 @@
         "text": "El Ni\u00f1o Fuels Surge in Australia Weather Derivatives Trading",
         "refId": "96b7e9e7f304",
         "source": "Insurance Journal"
+      },
+      {
+        "text": "AXA XL appoints Alonso Tello as Head of Alternative Risk Transfer",
+        "refId": "8610b9791419",
+        "source": "Reinsurance News"
       }
     ]
   },
@@ -68,13 +68,13 @@
         "source": "Finextra"
       },
       {
-        "text": "Bank of Ceylon goes live with open finance API gateway",
-        "refId": "1b68098c1b84",
+        "text": "Latvijas Banka issues payment institution license to Baltic Pay SIA",
+        "refId": "d1950441e346",
         "source": "Finextra"
       },
       {
-        "text": "Latvijas Banka issues payment institution license to Baltic Pay SIA",
-        "refId": "d1950441e346",
+        "text": "NatWest opens Nectar credit card to new customers",
+        "refId": "235489af198a",
         "source": "Finextra"
       }
     ]
@@ -131,18 +131,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Wednesday assorted links",
-        "refId": "b35e7c9c8ebc",
+        "text": "America, the adaptable nation",
+        "refId": "f6e77d8c327b",
+        "source": "Noahpinion (Noah Smith)"
+      },
+      {
+        "text": "My excellent Conversation with Walter Isaacson",
+        "refId": "c7bf75b8c207",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Ask Claude Code for the Whole App: Anthropic's Addy Osmani Shares His 10 Rules",
-        "refId": "68e2caeef868",
-        "source": "The AI Corner (Ruben Dominguez)"
-      },
-      {
-        "text": "AI in science: early insights",
-        "refId": "b2747284e251",
+        "text": "That was then, this is now (Cuba fact of the day)",
+        "refId": "9a0574b28e7c",
         "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
@@ -151,56 +151,56 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Wednesday assorted links",
-        "refId": "b35e7c9c8ebc",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+        "refId": "3dccd2ff9dba",
+        "source": "CNBC Finance"
       },
       {
-        "text": "HUD investigating SouthState over mortgage lending",
-        "refId": "adbb9f939284",
-        "source": "Banking Dive"
+        "text": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+        "refId": "31e389a05003",
+        "source": "CNBC Finance"
       },
       {
-        "text": "Nevis stays on its meteoric ascent with Molly Weiss 'whoa' hire that reframes the Schwab- and Sequoia-backed 'app' as an artificial intelligence 'disruptor'",
-        "refId": "24e336ce81bf",
-        "source": "RIABiz"
+        "text": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+        "refId": "e79d4ea36ef1",
+        "source": "CNBC Finance"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7296.95,
+      "v": 7298.63,
       "base": 6974.08,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24744.555,
+      "v": 24848.25,
       "base": 23448.5,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 49755.19,
+      "v": 49625.78,
       "base": 47916.42,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 4.981,
+      "v": 4.979,
       "base": 4.971,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 18.25,
+      "v": 17.48,
       "base": 20.38,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 154.167,
+      "v": 153.37,
       "base": 147.89,
       "bp": false
     }
