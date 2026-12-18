@@ -28,14 +28,14 @@
         "source": "RIABiz"
       },
       {
-        "text": "Corient Buys Fourth-Generation New Orleans RIA Managing $1.4B",
-        "refId": "ef6c254515d5",
-        "source": "Financial Advisor Magazine"
-      },
-      {
         "text": "True North Establishes Office In Houston With $770M RIA Acquisition",
         "refId": "d1cacaef8357",
         "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "Nevis stays on its meteoric ascent with Molly Weiss 'whoa' hire that reframes the Schwab- and Sequoia-backed 'app' as an artificial intelligence 'disruptor'",
+        "refId": "24e336ce81bf",
+        "source": "RIABiz"
       }
     ]
   },
@@ -63,11 +63,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Rewards challenger Yonder raises funds for European push",
-        "refId": "332e5b7a200d",
-        "source": "Finextra"
-      },
-      {
         "text": "Inside OakNorth: A conversation with chief product and technology officer Tom Harris",
         "refId": "e9dbe968eb50",
         "source": "Finextra"
@@ -75,6 +70,11 @@
       {
         "text": "Brits flock to withdraw cash as Burnham warns of AI-led attack on banks",
         "refId": "67291113f401",
+        "source": "Finextra"
+      },
+      {
+        "text": "Klarna pays $16m to settle FTC buyer protection case",
+        "refId": "63617bf0b831",
         "source": "Finextra"
       }
     ]
@@ -97,8 +97,8 @@
         "source": "Dealbook (NYT)"
       },
       {
-        "text": "US extends $5bn loan to geothermal group with ties to energy secretary",
-        "refId": "f85eca033207",
+        "text": "Top Fed official warns of threat to financial stability from AI boom",
+        "refId": "b59e51e0d238",
         "source": "Financial Times Markets"
       }
     ]
@@ -135,11 +135,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Rewards challenger Yonder raises funds for European push",
-        "refId": "332e5b7a200d",
-        "source": "Finextra"
-      },
-      {
         "text": "Fidelity strategic shift comes in bits and pieces with overhaul of wealth management, RIA custody and in-house 'RIA' comp -- with echoes of Schwab, Vanguard (and Merrill Lynch) -- in pursuit of HNW clients",
         "refId": "a9c756c14983",
         "source": "RIABiz"
@@ -148,25 +143,30 @@
         "text": "Where do the very talented women end up?",
         "refId": "ac3af57474ec",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "*Google on the Brink*",
+        "refId": "5395a873e3c5",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7189.17,
+      "v": 7196.6,
       "base": 6893.46,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24398.803,
+      "v": 24420.176,
       "base": 23106.43,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 48930.79,
+      "v": 48973.79,
       "base": 47713.51,
       "bp": false
     },
@@ -178,13 +178,13 @@
     },
     {
       "nm": "VIX",
-      "v": 20.28,
+      "v": 20.38,
       "base": 23.77,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 151.7285,
+      "v": 151.848,
       "base": 146.16,
       "bp": false
     }
