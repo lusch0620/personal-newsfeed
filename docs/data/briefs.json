@@ -3,18 +3,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-        "refId": "3dccd2ff9dba",
+        "text": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
+        "refId": "b8ecadf4bd6a",
         "source": "CNBC Finance"
       },
       {
-        "text": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-        "refId": "31e389a05003",
-        "source": "CNBC Finance"
+        "text": "Senators press regulators on banks\u2019 cyber preparedness",
+        "refId": "38bd596898ca",
+        "source": "Banking Dive"
       },
       {
-        "text": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-        "refId": "e79d4ea36ef1",
+        "text": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+        "refId": "a05bc71e4e55",
         "source": "CNBC Finance"
       }
     ]
@@ -151,38 +151,38 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-        "refId": "3dccd2ff9dba",
-        "source": "CNBC Finance"
+        "text": "Coinflow raises $42m",
+        "refId": "f51c79ada26e",
+        "source": "Finextra"
       },
       {
-        "text": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-        "refId": "31e389a05003",
-        "source": "CNBC Finance"
+        "text": "America, the adaptable nation",
+        "refId": "f6e77d8c327b",
+        "source": "Noahpinion (Noah Smith)"
       },
       {
-        "text": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-        "refId": "e79d4ea36ef1",
-        "source": "CNBC Finance"
+        "text": "UnitedHealth Shuffles Pharmacy Units as Political Pressure on Benefit Managers Mounts",
+        "refId": "6c01987a47a1",
+        "source": "The Daily Upside"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7298.63,
+      "v": 7301.33,
       "base": 6974.08,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24848.25,
+      "v": 24888.18,
       "base": 23448.5,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 49625.78,
+      "v": 49574.63,
       "base": 47916.42,
       "bp": false
     },
@@ -194,13 +194,13 @@
     },
     {
       "nm": "VIX",
-      "v": 17.48,
+      "v": 17.39,
       "base": 20.38,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 153.37,
+      "v": 153.278,
       "base": 147.89,
       "bp": false
     }
