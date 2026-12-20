@@ -1,20 +1,20 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "5 stories in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
       {
-        "text": "BofA\u2019s Moynihan: AI delivers, but defending against it costs",
-        "refId": "39d282df3517",
-        "source": "Banking Dive"
+        "text": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "refId": "2334406d78b0",
+        "source": "CNBC Finance"
       },
       {
-        "text": "Chicago\u2019s Byline Bank set to vault over $10B mark with 2 deals",
-        "refId": "353b138f9bd3",
-        "source": "Banking Dive"
+        "text": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "refId": "490c4b5bdd5b",
+        "source": "CNBC Finance"
       },
       {
-        "text": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-        "refId": "8a59c5f6ad86",
+        "text": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+        "refId": "12f4a34cee6f",
         "source": "CNBC Finance"
       }
     ]
@@ -23,58 +23,32 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Advisor Trio With $580M Joins RJF From Commonwealth",
-        "refId": "4e097ac989d8",
-        "source": "Financial Advisor Magazine"
+        "text": "FUSE: Advisors Tap Traditional Investments To Fund Alt Allocations",
+        "refId": "ac96fcc797b9",
+        "source": "Wealth Management"
       },
       {
-        "text": "Nuclear Stocks Go From AI Winner To Casualty After 90% Plunge",
-        "refId": "b81fded4723a",
-        "source": "Financial Advisor Magazine"
+        "text": "New Jersey Exempts Advisors from State Independent Contractor Rule",
+        "refId": "3e1a32565835",
+        "source": "Wealth Management"
       },
       {
-        "text": "Treasurys Trail Cash In Worst Stretch In More Than Four Decades",
-        "refId": "f4440f4fd685",
-        "source": "Financial Advisor Magazine"
+        "text": "Talking to Retirement Plan Clients About the New DOL Regulation",
+        "refId": "a796c9114f4b",
+        "source": "Wealth Management"
       }
     ]
   },
   "FIG \u2014 Insurance": {
-    "lede": "5 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "Supply Chain Fallout After Woolworths Hack Leaves Australian Farmers Shaken",
-        "refId": "155f488d50bb",
-        "source": "Insurance Journal"
-      },
-      {
-        "text": "El Ni\u00f1o Fuels Surge in Australia Weather Derivatives Trading",
-        "refId": "96b7e9e7f304",
-        "source": "Insurance Journal"
-      },
-      {
-        "text": "AXA XL appoints Alonso Tello as Head of Alternative Risk Transfer",
-        "refId": "8610b9791419",
-        "source": "Reinsurance News"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "5 stories in this lane today.",
+    "lede": "1 story in this lane today.",
     "bullets": [
       {
-        "text": "Lloyds tackles data poverty with refurbished phones to help people access online services",
-        "refId": "c51fecc92a6e",
-        "source": "Finextra"
-      },
-      {
-        "text": "Finextra & Volante release the sixth edition of The Payments Modernisation Survey",
-        "refId": "9b0b65a22097",
-        "source": "Finextra"
-      },
-      {
-        "text": "Block agrees $964m settlement over Cash App AML failures",
-        "refId": "844461aef254",
+        "text": "Bunq wins regulatory green light in Canada",
+        "refId": "563026abaa4d",
         "source": "Finextra"
       }
     ]
@@ -87,38 +61,38 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Wealth managers fail to beat \u2018simple portfolio\u2019 despite high fees",
-        "refId": "5b3d40635f4d",
+        "text": "An important caveat about the S&P 500\u2019s slowing earnings growth *\ufe0f\u20e3",
+        "refId": "09620d0f413a",
+        "source": "TKer (Sam Ro)"
+      },
+      {
+        "text": "Germany\u2019s MTU considers counter-offer for UK aerospace group Melrose",
+        "refId": "7af2724eea64",
         "source": "Financial Times Markets"
       },
       {
-        "text": "The Costs of Lutnick\u2019s Blame-Game Defense",
-        "refId": "8ad4cac9e0d5",
-        "source": "Dealbook (NYT)"
-      },
-      {
-        "text": "Play Connections: DealBook Edition",
-        "refId": "027d90924291",
-        "source": "Dealbook (NYT)"
+        "text": "It is back to basics for investors",
+        "refId": "d269103e70df",
+        "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
-    "lede": "5 stories in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
       {
-        "text": "Moderna and Merck Take Another Shot at Cancer",
-        "refId": "724369c007c6",
+        "text": "2027: Some Things That Could Happen",
+        "refId": "a64ab10fee80",
+        "source": "Net Interest (Marc Rubinstein)"
+      },
+      {
+        "text": "More Families Are Asking for 529 Funds This Holiday Season",
+        "refId": "a70e45b3078b",
         "source": "The Daily Upside"
       },
       {
-        "text": "Skydance and Disney Gear Up for \u2018Dunesday\u2019 Fight, Just Don\u2019t Expect a Draw",
-        "refId": "e3adbbd62335",
-        "source": "The Daily Upside"
-      },
-      {
-        "text": "Goldman Sachs Poised to Close Out 2026\u2019s M&A Boom on Top",
-        "refId": "36302a582d7d",
+        "text": "Where Real Estate Is at Home in a Portfolio",
+        "refId": "2600ce54afa4",
         "source": "The Daily Upside"
       }
     ]
@@ -131,19 +105,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Who becomes a founder?",
-        "refId": "3786799593ab",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "How does AI change talent spotting?",
-        "refId": "5e9eb3712712",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
-        "refId": "c978a6ccde4d",
+        "text": "2026.51: Widgets and Workbenches",
+        "refId": "a2f14519e294",
         "source": "Stratechery (Ben Thompson)"
+      },
+      {
+        "text": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
+        "refId": "8db471f4df73",
+        "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "John Burn-Murdoch on improvements in teen mental health",
+        "refId": "21ca6e113ff1",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
@@ -151,19 +125,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Lloyds tackles data poverty with refurbished phones to help people access online services",
-        "refId": "c51fecc92a6e",
-        "source": "Finextra"
+        "text": "An important caveat about the S&P 500\u2019s slowing earnings growth *\ufe0f\u20e3",
+        "refId": "09620d0f413a",
+        "source": "TKer (Sam Ro)"
       },
       {
-        "text": "Moderna and Merck Take Another Shot at Cancer",
-        "refId": "724369c007c6",
-        "source": "The Daily Upside"
+        "text": "Germany\u2019s MTU considers counter-offer for UK aerospace group Melrose",
+        "refId": "7af2724eea64",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "Skydance and Disney Gear Up for \u2018Dunesday\u2019 Fight, Just Don\u2019t Expect a Draw",
-        "refId": "e3adbbd62335",
-        "source": "The Daily Upside"
+        "text": "FUSE: Advisors Tap Traditional Investments To Fund Alt Allocations",
+        "refId": "ac96fcc797b9",
+        "source": "Wealth Management"
       }
     ]
   },
