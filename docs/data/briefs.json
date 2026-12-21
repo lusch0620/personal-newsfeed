@@ -1,47 +1,35 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "1 story in this lane today.",
-    "bullets": [
-      {
-        "text": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-        "refId": "12f4a34cee6f",
-        "source": "CNBC Finance"
-      }
-    ]
-  },
-  "FIG \u2014 Asset & Wealth Management": {
-    "lede": "1 story in this lane today.",
-    "bullets": [
-      {
-        "text": "Michael Kitces once sued the SEC in federal court over Reg BI; now XY Planning Network is hiring from inside the Commission to give 2,400 mostly state-registered advisors a seat at the table",
-        "refId": "d9bb9159a6be",
-        "source": "RIABiz"
-      }
-    ]
-  },
-  "FIG \u2014 Insurance": {
     "lede": "No stories in this lane today.",
     "bullets": []
   },
-  "FIG \u2014 Specialty Finance": {
-    "lede": "3 stories in this lane today.",
+  "FIG \u2014 Asset & Wealth Management": {
+    "lede": "No stories in this lane today.",
+    "bullets": []
+  },
+  "FIG \u2014 Insurance": {
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Perspective on Risk - Dec 20, 2027 (It\u2019s a Wonderful Life)",
-        "refId": "678166698902",
-        "source": "Perspective on Risk (private credit)"
+        "text": "California Sushi Restaurant Owners Plead Guilty to $14M in Tax and Workers\u2019 Comp Fraud",
+        "refId": "0c6b24b7b404",
+        "source": "Insurance Journal"
       },
       {
-        "text": "\u201cDebanking\u201d Circus Continues with New Department of Justice Report",
-        "refId": "d6528be3ed51",
-        "source": "Fintech Business Weekly (Jason Mikula)"
+        "text": "Tokio Marine HCC secures higher financial strength and credit ratings from S&P",
+        "refId": "8e544e4547fe",
+        "source": "Reinsurance News"
       },
       {
-        "text": "\ud83d\udd25Turning Purple\ud83d\udd25",
-        "refId": "7fc2f042c3cb",
-        "source": "PETITION (distressed/restructuring)"
+        "text": "People Moves: The Hanover Announces Executive Leadership",
+        "refId": "7640541b72fb",
+        "source": "Insurance Journal"
       }
     ]
+  },
+  "FIG \u2014 Specialty Finance": {
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "PE & Deals": {
     "lede": "No stories in this lane today.",
@@ -51,24 +39,24 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The FT stock picking game reaches a thrilling conclusion",
-        "refId": "35c85e0abfba",
+        "text": "Germany\u2019s Diehl family enters race for TK Elevator business",
+        "refId": "8d3874273cce",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Anthropic analysts take many paths to non-enlightenment",
-        "refId": "27f27001d54b",
+        "text": "Chart of the Week: Lacklustre market returns in a volatile year",
+        "refId": "4516ff2ffe54",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Car finance fiasco gives banks an unwanted Christmas gift",
-        "refId": "00428e2f83f8",
-        "source": "Financial Times Markets"
+        "text": "A Record El Ni\u00f1o Is Here, and It\u2019s Disrupting Global Markets",
+        "refId": "52ffdf232488",
+        "source": "Dealbook (NYT)"
       }
     ]
   },
   "Newsletters": {
-    "lede": "3 stories in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
         "text": "2027: Some Things That Could Happen",
@@ -95,18 +83,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The internet failed as a social technology",
-        "refId": "df7b852e14d2",
-        "source": "Noahpinion (Noah Smith)"
-      },
-      {
-        "text": "One big reason why crime rates are falling",
-        "refId": "8d6dd6fd27c9",
+        "text": "The Great Recession and fertility",
+        "refId": "9ce2e13d5e03",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "The Great Recession and fertility",
-        "refId": "9ce2e13d5e03",
+        "text": "Reading List 12/19/26",
+        "refId": "a3314cfddd9d",
+        "source": "Construction Physics (Brian Potter)"
+      },
+      {
+        "text": "Saturday assorted links",
+        "refId": "5af53bffbc4b",
         "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
@@ -115,19 +103,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The internet failed as a social technology",
-        "refId": "df7b852e14d2",
-        "source": "Noahpinion (Noah Smith)"
+        "text": "The Great Recession and fertility",
+        "refId": "9ce2e13d5e03",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Michael Kitces once sued the SEC in federal court over Reg BI; now XY Planning Network is hiring from inside the Commission to give 2,400 mostly state-registered advisors a seat at the table",
-        "refId": "d9bb9159a6be",
-        "source": "RIABiz"
+        "text": "Germany\u2019s Diehl family enters race for TK Elevator business",
+        "refId": "8d3874273cce",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-        "refId": "12f4a34cee6f",
-        "source": "CNBC Finance"
+        "text": "Chart of the Week: Lacklustre market returns in a volatile year",
+        "refId": "4516ff2ffe54",
+        "source": "Financial Times Markets"
       }
     ]
   },
