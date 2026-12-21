@@ -1,35 +1,78 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "Capital One to buy Cars.com for $993M",
+        "refId": "26afb1b1e27d",
+        "source": "Banking Dive"
+      },
+      {
+        "text": "Senate confirms next CFPB director",
+        "refId": "603cca4f6f28",
+        "source": "Banking Dive"
+      },
+      {
+        "text": "Capital One to buy Cars.com for about $993 million",
+        "refId": "3325737b46a0",
+        "source": "CNBC Finance"
+      }
+    ]
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "Oaktree Private Credit Fund Bucks Trend Of Capping Redemptions",
+        "refId": "f11154d8fed7",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "Apollo Glory Days Provide Blueprint For Josh Harris' Burgeoning Investing Empire",
+        "refId": "c29876edd870",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "Bond Buyers Fear A Hangover As Sweetened Deals Spread Beyond AI",
+        "refId": "79620769cb89",
+        "source": "Financial Advisor Magazine"
+      }
+    ]
   },
   "FIG \u2014 Insurance": {
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "California Sushi Restaurant Owners Plead Guilty to $14M in Tax and Workers\u2019 Comp Fraud",
-        "refId": "0c6b24b7b404",
-        "source": "Insurance Journal"
-      },
-      {
-        "text": "Tokio Marine HCC secures higher financial strength and credit ratings from S&P",
-        "refId": "8e544e4547fe",
+        "text": "Markel and Enstar complete $4.8bn ADC reinsurance agreement",
+        "refId": "cf2d1bdadea9",
         "source": "Reinsurance News"
       },
       {
-        "text": "People Moves: The Hanover Announces Executive Leadership",
-        "refId": "7640541b72fb",
+        "text": "Allianz to establish Syndicate 1891 at Lloyd\u2019s",
+        "refId": "c7dc352b467f",
+        "source": "Reinsurance News"
+      },
+      {
+        "text": "French Prosecutors Say \u20ac220M Estimate for Credit Mutuel Arkea Cyber Heist Not Final",
+        "refId": "0ca2040b1a3b",
         "source": "Insurance Journal"
       }
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "2 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "Raiffeisen Bank International pilots cross-border stablecoin payments",
+        "refId": "ed4101a7f820",
+        "source": "Finextra"
+      },
+      {
+        "text": "A Festivus for the Rest of Us: The CMBS Property Types Nobody Decorates",
+        "refId": "1898be86032d",
+        "source": "Trepp Talk"
+      }
+    ]
   },
   "PE & Deals": {
     "lede": "No stories in this lane today.",
@@ -39,30 +82,25 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Germany\u2019s Diehl family enters race for TK Elevator business",
-        "refId": "8d3874273cce",
+        "text": "Is the tech sell-off over?",
+        "refId": "885b9e6478f3",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Chart of the Week: Lacklustre market returns in a volatile year",
-        "refId": "4516ff2ffe54",
-        "source": "Financial Times Markets"
+        "text": "7 lessons from an interesting 2026 \ud83d\uddd3\ufe0f",
+        "refId": "c762f420920d",
+        "source": "TKer (Sam Ro)"
       },
       {
-        "text": "A Record El Ni\u00f1o Is Here, and It\u2019s Disrupting Global Markets",
-        "refId": "52ffdf232488",
-        "source": "Dealbook (NYT)"
+        "text": "Asset Management: the year that was",
+        "refId": "c9241c7f2c41",
+        "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
     "lede": "5 stories in this lane today.",
     "bullets": [
-      {
-        "text": "2027: Some Things That Could Happen",
-        "refId": "a64ab10fee80",
-        "source": "Net Interest (Marc Rubinstein)"
-      },
       {
         "text": "More Families Are Asking for 529 Funds This Holiday Season",
         "refId": "a70e45b3078b",
@@ -71,6 +109,11 @@
       {
         "text": "Where Real Estate Is at Home in a Portfolio",
         "refId": "2600ce54afa4",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "Ikea\u2019s Big New Ambition Is to Go Small(er)",
+        "refId": "e5acd228d1cb",
         "source": "The Daily Upside"
       }
     ]
@@ -83,18 +126,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The Great Recession and fertility",
-        "refId": "9ce2e13d5e03",
+        "text": "The Effects of Teacher-Facing Generative AI",
+        "refId": "d5d838e0eca4",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Reading List 12/19/26",
-        "refId": "a3314cfddd9d",
-        "source": "Construction Physics (Brian Potter)"
+        "text": "The economics of restaurant evaluation",
+        "refId": "b4da43e20f3a",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Saturday assorted links",
-        "refId": "5af53bffbc4b",
+        "text": "Sunday assorted links",
+        "refId": "6e9d82c71da7",
         "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
@@ -103,57 +146,57 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The Great Recession and fertility",
-        "refId": "9ce2e13d5e03",
+        "text": "More Families Are Asking for 529 Funds This Holiday Season",
+        "refId": "a70e45b3078b",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "The Effects of Teacher-Facing Generative AI",
+        "refId": "d5d838e0eca4",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Germany\u2019s Diehl family enters race for TK Elevator business",
-        "refId": "8d3874273cce",
-        "source": "Financial Times Markets"
-      },
-      {
-        "text": "Chart of the Week: Lacklustre market returns in a volatile year",
-        "refId": "4516ff2ffe54",
-        "source": "Financial Times Markets"
+        "text": "The economics of restaurant evaluation",
+        "refId": "b4da43e20f3a",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7301.33,
-      "base": 6974.08,
+      "v": 7337.72,
+      "base": 7196.6,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24888.18,
-      "base": 23448.5,
+      "v": 24951.223,
+      "base": 24420.18,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 49574.63,
-      "base": 47916.42,
+      "v": 49778.95,
+      "base": 48973.79,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 4.979,
-      "base": 4.971,
+      "v": 5.01,
+      "base": 4.979,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 17.39,
-      "base": 20.38,
+      "v": 17.1,
+      "base": 17.39,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 153.278,
-      "base": 147.89,
+      "v": 153.6513,
+      "base": 151.85,
       "bp": false
     }
   ]
