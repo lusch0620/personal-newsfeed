@@ -1,17 +1,7 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "3 stories in this lane today.",
+    "lede": "1 story in this lane today.",
     "bullets": [
-      {
-        "text": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-        "refId": "2334406d78b0",
-        "source": "CNBC Finance"
-      },
-      {
-        "text": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-        "refId": "490c4b5bdd5b",
-        "source": "CNBC Finance"
-      },
       {
         "text": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
         "refId": "12f4a34cee6f",
@@ -20,22 +10,12 @@
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "5 stories in this lane today.",
+    "lede": "1 story in this lane today.",
     "bullets": [
       {
-        "text": "FUSE: Advisors Tap Traditional Investments To Fund Alt Allocations",
-        "refId": "ac96fcc797b9",
-        "source": "Wealth Management"
-      },
-      {
-        "text": "New Jersey Exempts Advisors from State Independent Contractor Rule",
-        "refId": "3e1a32565835",
-        "source": "Wealth Management"
-      },
-      {
-        "text": "Talking to Retirement Plan Clients About the New DOL Regulation",
-        "refId": "a796c9114f4b",
-        "source": "Wealth Management"
+        "text": "Michael Kitces once sued the SEC in federal court over Reg BI; now XY Planning Network is hiring from inside the Commission to give 2,400 mostly state-registered advisors a seat at the table",
+        "refId": "d9bb9159a6be",
+        "source": "RIABiz"
       }
     ]
   },
@@ -44,12 +24,22 @@
     "bullets": []
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "1 story in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
       {
-        "text": "Bunq wins regulatory green light in Canada",
-        "refId": "563026abaa4d",
-        "source": "Finextra"
+        "text": "Perspective on Risk - Dec 20, 2027 (It\u2019s a Wonderful Life)",
+        "refId": "678166698902",
+        "source": "Perspective on Risk (private credit)"
+      },
+      {
+        "text": "\u201cDebanking\u201d Circus Continues with New Department of Justice Report",
+        "refId": "d6528be3ed51",
+        "source": "Fintech Business Weekly (Jason Mikula)"
+      },
+      {
+        "text": "\ud83d\udd25Turning Purple\ud83d\udd25",
+        "refId": "7fc2f042c3cb",
+        "source": "PETITION (distressed/restructuring)"
       }
     ]
   },
@@ -61,18 +51,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "An important caveat about the S&P 500\u2019s slowing earnings growth *\ufe0f\u20e3",
-        "refId": "09620d0f413a",
-        "source": "TKer (Sam Ro)"
-      },
-      {
-        "text": "Germany\u2019s MTU considers counter-offer for UK aerospace group Melrose",
-        "refId": "7af2724eea64",
+        "text": "The FT stock picking game reaches a thrilling conclusion",
+        "refId": "35c85e0abfba",
         "source": "Financial Times Markets"
       },
       {
-        "text": "It is back to basics for investors",
-        "refId": "d269103e70df",
+        "text": "Anthropic analysts take many paths to non-enlightenment",
+        "refId": "27f27001d54b",
+        "source": "Financial Times Markets"
+      },
+      {
+        "text": "Car finance fiasco gives banks an unwanted Christmas gift",
+        "refId": "00428e2f83f8",
         "source": "Financial Times Markets"
       }
     ]
@@ -105,18 +95,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "2026.51: Widgets and Workbenches",
-        "refId": "a2f14519e294",
-        "source": "Stratechery (Ben Thompson)"
+        "text": "The internet failed as a social technology",
+        "refId": "df7b852e14d2",
+        "source": "Noahpinion (Noah Smith)"
       },
       {
-        "text": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
-        "refId": "8db471f4df73",
+        "text": "One big reason why crime rates are falling",
+        "refId": "8d6dd6fd27c9",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "John Burn-Murdoch on improvements in teen mental health",
-        "refId": "21ca6e113ff1",
+        "text": "The Great Recession and fertility",
+        "refId": "9ce2e13d5e03",
         "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
@@ -125,19 +115,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "An important caveat about the S&P 500\u2019s slowing earnings growth *\ufe0f\u20e3",
-        "refId": "09620d0f413a",
-        "source": "TKer (Sam Ro)"
+        "text": "The internet failed as a social technology",
+        "refId": "df7b852e14d2",
+        "source": "Noahpinion (Noah Smith)"
       },
       {
-        "text": "Germany\u2019s MTU considers counter-offer for UK aerospace group Melrose",
-        "refId": "7af2724eea64",
-        "source": "Financial Times Markets"
+        "text": "Michael Kitces once sued the SEC in federal court over Reg BI; now XY Planning Network is hiring from inside the Commission to give 2,400 mostly state-registered advisors a seat at the table",
+        "refId": "d9bb9159a6be",
+        "source": "RIABiz"
       },
       {
-        "text": "FUSE: Advisors Tap Traditional Investments To Fund Alt Allocations",
-        "refId": "ac96fcc797b9",
-        "source": "Wealth Management"
+        "text": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+        "refId": "12f4a34cee6f",
+        "source": "CNBC Finance"
       }
     ]
   },
