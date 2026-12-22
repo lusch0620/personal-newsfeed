@@ -13,9 +13,9 @@
         "source": "Banking Dive"
       },
       {
-        "text": "Capital One to buy Cars.com for about $993 million",
-        "refId": "3325737b46a0",
-        "source": "CNBC Finance"
+        "text": "Truist HR chief to exit",
+        "refId": "39fb9ed1edde",
+        "source": "Banking Dive"
       }
     ]
   },
@@ -165,19 +165,19 @@
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7337.72,
+      "v": 7349.16,
       "base": 7196.6,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24951.223,
+      "v": 25017.283,
       "base": 24420.18,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 49778.95,
+      "v": 49799.83,
       "base": 48973.79,
       "bp": false
     },
@@ -189,13 +189,13 @@
     },
     {
       "nm": "VIX",
-      "v": 17.1,
+      "v": 17.0,
       "base": 17.39,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 153.6513,
+      "v": 153.5075,
       "base": 151.85,
       "bp": false
     }
