@@ -43,24 +43,24 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Markel and Enstar complete $4.8bn ADC reinsurance agreement",
-        "refId": "cf2d1bdadea9",
+        "text": "New PRA rules set to curb life insurers\u2019 funded reinsurance use: Fitch",
+        "refId": "769d7ae21cbb",
         "source": "Reinsurance News"
       },
       {
-        "text": "Allianz to establish Syndicate 1891 at Lloyd\u2019s",
-        "refId": "c7dc352b467f",
-        "source": "Reinsurance News"
-      },
-      {
-        "text": "French Prosecutors Say \u20ac220M Estimate for Credit Mutuel Arkea Cyber Heist Not Final",
-        "refId": "0ca2040b1a3b",
+        "text": "Poland\u2019s Regulator Warns Cyberattacks Threaten Payment Fintechs",
+        "refId": "412e15074c03",
         "source": "Insurance Journal"
+      },
+      {
+        "text": "Markel names Grant Smith as new Asia Pacific CUO",
+        "refId": "9f0499efb78a",
+        "source": "Reinsurance News"
       }
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "2 stories in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
       {
         "text": "Raiffeisen Bank International pilots cross-border stablecoin payments",
@@ -71,6 +71,11 @@
         "text": "A Festivus for the Rest of Us: The CMBS Property Types Nobody Decorates",
         "refId": "1898be86032d",
         "source": "Trepp Talk"
+      },
+      {
+        "text": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
+        "refId": "0993851e883d",
+        "source": "Finextra"
       }
     ]
   },
@@ -82,19 +87,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Is the tech sell-off over?",
-        "refId": "885b9e6478f3",
-        "source": "Financial Times Markets"
-      },
-      {
-        "text": "7 lessons from an interesting 2026 \ud83d\uddd3\ufe0f",
-        "refId": "c762f420920d",
-        "source": "TKer (Sam Ro)"
-      },
-      {
         "text": "Asset Management: the year that was",
         "refId": "c9241c7f2c41",
         "source": "Financial Times Markets"
+      },
+      {
+        "text": "Dealing with the stronger dollar",
+        "refId": "4b3e327147ee",
+        "source": "Financial Times Markets"
+      },
+      {
+        "text": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+        "refId": "f176f6afeea3",
+        "source": "Dealbook (NYT)"
       }
     ]
   },
@@ -102,18 +107,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "More Families Are Asking for 529 Funds This Holiday Season",
-        "refId": "a70e45b3078b",
-        "source": "The Daily Upside"
-      },
-      {
-        "text": "Where Real Estate Is at Home in a Portfolio",
-        "refId": "2600ce54afa4",
-        "source": "The Daily Upside"
-      },
-      {
         "text": "Ikea\u2019s Big New Ambition Is to Go Small(er)",
         "refId": "e5acd228d1cb",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "Investors Give Agility\u2019s Humanoid Robots 2 Opposable Thumbs Up",
+        "refId": "ac41153a94eb",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "Put Away the Red Flags, Grab the Red Hats: A Santa Rally Is Suddenly in Sight",
+        "refId": "b1d0dfa23851",
         "source": "The Daily Upside"
       }
     ]
@@ -126,18 +131,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The Effects of Teacher-Facing Generative AI",
-        "refId": "d5d838e0eca4",
+        "text": "Toward a theory of which countries have good food",
+        "refId": "84d1e83eec2e",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "The economics of restaurant evaluation",
-        "refId": "b4da43e20f3a",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "The Universe has memory now",
+        "refId": "b49f5ba253ad",
+        "source": "Noahpinion (Noah Smith)"
       },
       {
-        "text": "Sunday assorted links",
-        "refId": "6e9d82c71da7",
+        "text": "The Lucas Museum of Narrative Art, Los Angeles",
+        "refId": "7d34157b2677",
         "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
@@ -146,57 +151,57 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "More Families Are Asking for 529 Funds This Holiday Season",
-        "refId": "a70e45b3078b",
+        "text": "Toward a theory of which countries have good food",
+        "refId": "84d1e83eec2e",
+        "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Ikea\u2019s Big New Ambition Is to Go Small(er)",
+        "refId": "e5acd228d1cb",
         "source": "The Daily Upside"
       },
       {
-        "text": "The Effects of Teacher-Facing Generative AI",
-        "refId": "d5d838e0eca4",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "The economics of restaurant evaluation",
-        "refId": "b4da43e20f3a",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "Investors Give Agility\u2019s Humanoid Robots 2 Opposable Thumbs Up",
+        "refId": "ac41153a94eb",
+        "source": "The Daily Upside"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7349.16,
-      "base": 7196.6,
+      "v": 7291.97,
+      "base": 7301.33,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 25017.283,
-      "base": 24420.18,
+      "v": 24623.164,
+      "base": 24888.18,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 49799.83,
-      "base": 48973.79,
+      "v": 49665.27,
+      "base": 49574.63,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 5.01,
-      "base": 4.979,
+      "v": 5.009,
+      "base": 5.01,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 17.0,
-      "base": 17.39,
+      "v": 18.13,
+      "base": 17.0,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 153.5075,
-      "base": 151.85,
+      "v": 152.4658,
+      "base": 153.28,
       "bp": false
     }
   ]
