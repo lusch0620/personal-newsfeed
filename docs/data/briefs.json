@@ -23,18 +23,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Oaktree Private Credit Fund Bucks Trend Of Capping Redemptions",
-        "refId": "f11154d8fed7",
+        "text": "PGIM Ups Recession Risk In U.S. To 25%, Citing AI Build-Out Concerns",
+        "refId": "65118ce22bc1",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Apollo Glory Days Provide Blueprint For Josh Harris' Burgeoning Investing Empire",
-        "refId": "c29876edd870",
+        "text": "Walmart-Owned Robo-Advisor Registers With The SEC",
+        "refId": "913fffa6309b",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Bond Buyers Fear A Hangover As Sweetened Deals Spread Beyond AI",
-        "refId": "79620769cb89",
+        "text": "Insurers Fight To Keep Annuity Sales Guidance From Becoming New Rule",
+        "refId": "c13e7c509bb0",
         "source": "Financial Advisor Magazine"
       }
     ]
@@ -60,7 +60,7 @@
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "3 stories in this lane today.",
+    "lede": "4 stories in this lane today.",
     "bullets": [
       {
         "text": "Raiffeisen Bank International pilots cross-border stablecoin payments",
@@ -131,11 +131,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Toward a theory of which countries have good food",
-        "refId": "84d1e83eec2e",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
         "text": "The Universe has memory now",
         "refId": "b49f5ba253ad",
         "source": "Noahpinion (Noah Smith)"
@@ -144,17 +139,17 @@
         "text": "The Lucas Museum of Narrative Art, Los Angeles",
         "refId": "7d34157b2677",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Germany fact of the day",
+        "refId": "2fef1f77a496",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
   "all": {
     "lede": "5 stories in this lane today.",
     "bullets": [
-      {
-        "text": "Toward a theory of which countries have good food",
-        "refId": "84d1e83eec2e",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
       {
         "text": "Ikea\u2019s Big New Ambition Is to Go Small(er)",
         "refId": "e5acd228d1cb",
@@ -164,43 +159,48 @@
         "text": "Investors Give Agility\u2019s Humanoid Robots 2 Opposable Thumbs Up",
         "refId": "ac41153a94eb",
         "source": "The Daily Upside"
+      },
+      {
+        "text": "Put Away the Red Flags, Grab the Red Hats: A Santa Rally Is Suddenly in Sight",
+        "refId": "b1d0dfa23851",
+        "source": "The Daily Upside"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7291.97,
+      "v": 7318.07,
       "base": 7301.33,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24623.164,
+      "v": 24745.98,
       "base": 24888.18,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 49665.27,
+      "v": 49781.23,
       "base": 49574.63,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 5.009,
+      "v": 5.011,
       "base": 5.01,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 18.13,
+      "v": 17.35,
       "base": 17.0,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 152.4658,
+      "v": 153.2901,
       "base": 153.28,
       "bp": false
     }
