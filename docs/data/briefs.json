@@ -3,19 +3,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-        "refId": "8ac1f878cb0d",
-        "source": "Federal Reserve Press Releases"
-      },
-      {
-        "text": "Capital One to buy Cars.com for about $993 million",
-        "refId": "3325737b46a0",
-        "source": "CNBC Finance"
-      },
-      {
         "text": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
         "refId": "b8ecadf4bd6a",
         "source": "CNBC Finance"
+      },
+      {
+        "text": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+        "refId": "0ae20d731e48",
+        "source": "CNBC Finance"
+      },
+      {
+        "text": "BofA sharpens scam-fighting strategy",
+        "refId": "4ee7aac7dbb4",
+        "source": "Banking Dive"
       }
     ]
   },
@@ -23,18 +23,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "ETF Head Took $2.1M In Kickbacks For Diverting Clients' Trades To Broker, Finra Alleges",
-        "refId": "b36aeb006416",
+        "text": "There's A $2.1 Trillion Squeeze Coming For The Weakest Borrowers",
+        "refId": "7cf08f7a9b01",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Investors See AI Capex Peaking By 2028, Barclays Survey Shows",
-        "refId": "b7687e57e02e",
+        "text": "Muted Private Equity Deal Volume Makes Secondaries Critical For Exits, Report Says",
+        "refId": "ca885e2b9386",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Amazon, Walmart Deliveries Help Cash-Strapped Workers Cover Holiday Bills",
-        "refId": "0c9bd834ea25",
+        "text": "SEC Takes Aim At How Advisors Advertise Investment Returns",
+        "refId": "a701937c50de",
         "source": "Financial Advisor Magazine"
       }
     ]
@@ -60,22 +60,22 @@
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "5 stories in this lane today.",
+    "lede": "4 stories in this lane today.",
     "bullets": [
-      {
-        "text": "A Festivus for the Rest of Us: The CMBS Property Types Nobody Decorates",
-        "refId": "1898be86032d",
-        "source": "Trepp Talk"
-      },
-      {
-        "text": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
-        "refId": "0993851e883d",
-        "source": "Finextra"
-      },
       {
         "text": "Festivus Dinner: Who\u2019s at the Table for CRE Lending in 2026",
         "refId": "26f1dba34038",
         "source": "Trepp Talk"
+      },
+      {
+        "text": "\ud83d\udca5Now Lawyers Want Transaction Fees?\ud83d\udca5",
+        "refId": "fca26bbbde2e",
+        "source": "PETITION (distressed/restructuring)"
+      },
+      {
+        "text": "Perspective on Risk - Dec. 23, 2026 (Some Facts About 2027)",
+        "refId": "e820a2be2afc",
+        "source": "Perspective on Risk (private credit)"
       }
     ]
   },
@@ -92,13 +92,13 @@
         "source": "Concoda (funding markets/plumbing)"
       },
       {
-        "text": "Cyber attacks in UK finance hit record as AI fuels \u2018relentless\u2019 hacks",
-        "refId": "f7ddf7b20113",
+        "text": "Italian agribusiness group explores London IPO of international division",
+        "refId": "e86d365b4da1",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Italian agribusiness group explores London IPO of international division",
-        "refId": "e86d365b4da1",
+        "text": "Lion Finance proves London\u2019s deal traffic runs both ways",
+        "refId": "f2183b2e1c55",
         "source": "Financial Times Markets"
       }
     ]
@@ -131,11 +131,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Who Benefits from U.S. Permitting Reform?",
-        "refId": "a47b7156c71e",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
         "text": "*The Race for Rare Earths*",
         "refId": "951969163996",
         "source": "Marginal Revolution (Tyler Cowen)"
@@ -144,6 +139,11 @@
         "text": "The Rise of Non-Employment Among Prime-Aged Men",
         "refId": "d0168d5842a4",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Winter Break: December 22nd to January 4th",
+        "refId": "2e3100008182",
+        "source": "Stratechery (Ben Thompson)"
       }
     ]
   },
@@ -151,38 +151,38 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "ETF Head Took $2.1M In Kickbacks For Diverting Clients' Trades To Broker, Finra Alleges",
-        "refId": "b36aeb006416",
-        "source": "Financial Advisor Magazine"
+        "text": "Plumbing Feed: Year-End Pressures & Expected Bank Window Dressing",
+        "refId": "2ab361a8aee2",
+        "source": "Concoda (funding markets/plumbing)"
       },
       {
-        "text": "A Festivus for the Rest of Us: The CMBS Property Types Nobody Decorates",
-        "refId": "1898be86032d",
-        "source": "Trepp Talk"
+        "text": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
+        "refId": "b8ecadf4bd6a",
+        "source": "CNBC Finance"
       },
       {
-        "text": "Who Benefits from U.S. Permitting Reform?",
-        "refId": "a47b7156c71e",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "Italian agribusiness group explores London IPO of international division",
+        "refId": "e86d365b4da1",
+        "source": "Financial Times Markets"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7343.98,
+      "v": 7378.44,
       "base": 7349.16,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24880.531,
+      "v": 25028.963,
       "base": 25017.28,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 49919.18,
+      "v": 50106.46,
       "base": 49799.83,
       "bp": false
     },
@@ -194,13 +194,13 @@
     },
     {
       "nm": "VIX",
-      "v": 16.25,
+      "v": 15.68,
       "base": 17.35,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 153.5683,
+      "v": 154.3493,
       "base": 153.51,
       "bp": false
     }
