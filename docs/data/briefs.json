@@ -1,12 +1,7 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "2 stories in this lane today.",
+    "lede": "1 story in this lane today.",
     "bullets": [
-      {
-        "text": "FIS, PayPal make C-suite hires",
-        "refId": "812a5f9b5744",
-        "source": "Banking Dive"
-      },
       {
         "text": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
         "refId": "59c88db7c7a0",
@@ -18,18 +13,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Ex-Citi, Ameriprise Advisor Settles $3.5M Fraud Charges with SEC",
-        "refId": "fea2d0061a6f",
-        "source": "Wealth Management"
-      },
-      {
-        "text": "Deals &amp; Moves: RIA Platform Claro Snags Savvy Wealth Duo",
-        "refId": "eb616112fafd",
-        "source": "Wealth Management"
-      },
-      {
         "text": "Deep-Junk Bond Spreads At Recession Levels Seen As A False Alarm",
         "refId": "4d7e49c516c4",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "BofA Says The Resurgence Of Low-Income Spenders Could Propel Growth",
+        "refId": "9b327c27dc89",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "Pentagon Enlists Private Sector In New Cyber Strategy",
+        "refId": "6f1a6d314cba",
         "source": "Financial Advisor Magazine"
       }
     ]
@@ -55,13 +50,8 @@
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "4 stories in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
-      {
-        "text": "I Got a Lot of Problems With You People: Airing CRE's 2026 Grievances",
-        "refId": "b5252d8dbdb2",
-        "source": "Trepp Talk"
-      },
       {
         "text": "Finextra's year in review",
         "refId": "61b382201ab5",
@@ -71,6 +61,11 @@
         "text": "What's Under the Tree for 2027: A Short CRE Wish List",
         "refId": "8a8295242b63",
         "source": "Trepp Talk"
+      },
+      {
+        "text": "Majority of Cloudflare connections are now post-quantum encrypted",
+        "refId": "d48e6afc71ba",
+        "source": "Finextra"
       }
     ]
   },
@@ -82,11 +77,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-        "refId": "3a1148db1ec3",
-        "source": "Financial Times Markets"
-      },
-      {
         "text": "The SpaceX moonshot | FT Film",
         "refId": "253acb5d6840",
         "source": "Financial Times Markets"
@@ -94,6 +84,11 @@
       {
         "text": "This year\u2019s stock market winners are\u2026",
         "refId": "a1f6119fe8cf",
+        "source": "Financial Times Markets"
+      },
+      {
+        "text": "An FT podcast pick: Try Unhedged",
+        "refId": "2a9bf91565f6",
         "source": "Financial Times Markets"
       }
     ]
@@ -126,18 +121,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Anthropic Runs 43,000 AI Agents Internally. One Team Asked Permission 61,435 Times in a Day.",
-        "refId": "be7a396d516e",
-        "source": "The AI Corner (Ruben Dominguez)"
-      },
-      {
-        "text": "The market is pricing AI for drug discovery",
-        "refId": "ecd29b411980",
+        "text": "Conduct in U.S. Labor Markets",
+        "refId": "a6982bef409e",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Conduct in U.S. Labor Markets",
-        "refId": "a6982bef409e",
+        "text": "Noah and Arvind Subramanian talk about India",
+        "refId": "3d6fcdc25745",
+        "source": "Noahpinion (Noah Smith)"
+      },
+      {
+        "text": "Economic Development and the Production of Eminent Individuals",
+        "refId": "9572fdf81856",
         "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
@@ -146,19 +141,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Anthropic Runs 43,000 AI Agents Internally. One Team Asked Permission 61,435 Times in a Day.",
-        "refId": "be7a396d516e",
-        "source": "The AI Corner (Ruben Dominguez)"
+        "text": "Finextra's year in review",
+        "refId": "61b382201ab5",
+        "source": "Finextra"
       },
       {
-        "text": "Ex-Citi, Ameriprise Advisor Settles $3.5M Fraud Charges with SEC",
-        "refId": "fea2d0061a6f",
-        "source": "Wealth Management"
+        "text": "The SpaceX moonshot | FT Film",
+        "refId": "253acb5d6840",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "FIS, PayPal make C-suite hires",
-        "refId": "812a5f9b5744",
-        "source": "Banking Dive"
+        "text": "This year\u2019s stock market winners are\u2026",
+        "refId": "a1f6119fe8cf",
+        "source": "Financial Times Markets"
       }
     ]
   },
