@@ -4,14 +4,8 @@
     "bullets": []
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "1 story in this lane today.",
-    "bullets": [
-      {
-        "text": "S&P 500 Edges Higher As Tech Recovery Rolls On: Markets Wrap",
-        "refId": "4f8beb03a499",
-        "source": "Financial Advisor Magazine"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "FIG \u2014 Insurance": {
     "lede": "No stories in this lane today.",
@@ -29,11 +23,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Oil Context Weekly (W52)",
-        "refId": "3c18885594ae",
-        "source": "Commodity Context"
-      },
-      {
         "text": "Wine investors toast gains after three years in the red",
         "refId": "bc9f0b22faf6",
         "source": "Financial Times Markets"
@@ -41,6 +30,11 @@
       {
         "text": "Energy-importing countries paid $680bn extra for fuel in 2026",
         "refId": "fc3dc112a873",
+        "source": "Financial Times Markets"
+      },
+      {
+        "text": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+        "refId": "1bfef9a6d02f",
         "source": "Financial Times Markets"
       }
     ]
@@ -83,19 +77,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Oil Context Weekly (W52)",
-        "refId": "3c18885594ae",
-        "source": "Commodity Context"
-      },
-      {
-        "text": "S&P 500 Edges Higher As Tech Recovery Rolls On: Markets Wrap",
-        "refId": "4f8beb03a499",
-        "source": "Financial Advisor Magazine"
-      },
-      {
         "text": "Wine investors toast gains after three years in the red",
         "refId": "bc9f0b22faf6",
         "source": "Financial Times Markets"
+      },
+      {
+        "text": "Energy-importing countries paid $680bn extra for fuel in 2026",
+        "refId": "fc3dc112a873",
+        "source": "Financial Times Markets"
+      },
+      {
+        "text": "Merry Puzzle Christmas!",
+        "refId": "83de6a4da3df",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
