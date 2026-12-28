@@ -1,41 +1,63 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "1 story in this lane today.",
+    "lede": "2 stories in this lane today.",
     "bullets": [
       {
         "text": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
         "refId": "e8bfb6307dac",
         "source": "CNBC Finance"
+      },
+      {
+        "text": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+        "refId": "74b5defc6dac",
+        "source": "CNBC Finance"
       }
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "2 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "Harold Evensky, Trailblazer Of Advisory Profession, Passes Away At 84",
+        "refId": "79a710180395",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "Trusts &amp; Estates: January 2027 Digital Edition",
+        "refId": "df849d193eaf",
+        "source": "Wealth Management"
+      }
+    ]
   },
   "FIG \u2014 Insurance": {
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Tesla Delivers First Cybercab to Private Customer Amid US Scrutiny",
-        "refId": "ab6dc7c928b2",
+        "text": "Cedents benefit from softer conditions and broader coverage at Jan 1 as abundant capacity drives competition: Marsh",
+        "refId": "59c2b5fc690e",
+        "source": "Reinsurance News"
+      },
+      {
+        "text": "Maybank Singapore Cyberhack Triggers Unauthorized Transfers",
+        "refId": "7f90956afa35",
         "source": "Insurance Journal"
       },
       {
-        "text": "Delaware Eliminates $33.7 Million in Medical Debt for Citizens",
-        "refId": "2200ae1d60a9",
-        "source": "Insurance Journal"
-      },
-      {
-        "text": "As Jay Data Center Project Restarts, Maine Advisory Council Recommends 50 New Regulations",
-        "refId": "fbd21d509524",
+        "text": "Standard Chartered Online Banking Hit by Outages Across Asia",
+        "refId": "7f975c461b1a",
         "source": "Insurance Journal"
       }
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "1 story in this lane today.",
+    "bullets": [
+      {
+        "text": "98 CMBS Loans Left Special Servicing and Came Back, Nearly Half Office",
+        "refId": "1f83066d7a75",
+        "source": "Trepp Talk"
+      }
+    ]
   },
   "PE & Deals": {
     "lede": "No stories in this lane today.",
@@ -45,11 +67,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-        "refId": "2a67ad0a9cda",
-        "source": "Dealbook (NYT)"
-      },
-      {
         "text": "Private equity deal with corporate climate data group causes investor disquiet",
         "refId": "e5c43162f879",
         "source": "Financial Times Markets"
@@ -57,6 +74,11 @@
       {
         "text": "Top trader raises alarm on \u2018Balkanisation\u2019 of food supply",
         "refId": "ef4e51dc1296",
+        "source": "Financial Times Markets"
+      },
+      {
+        "text": "Hormuz attacks cause \u2018catastrophic\u2019 oil spills",
+        "refId": "dd87b036f14e",
         "source": "Financial Times Markets"
       }
     ]
@@ -89,18 +111,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
-        "refId": "9dd1e10633e8",
-        "source": "Construction Physics (Brian Potter)"
+        "text": "It is the humans who need greater alignment",
+        "refId": "2b29ef063db9",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "The $409/Month AI GTM Engineer: How to Wire Claude, Clay, and MCP Into an Outbound Revenue Engine",
-        "refId": "8f99e172dc72",
-        "source": "The AI Corner (Ruben Dominguez)"
+        "text": "The Top MR Comments of 2026",
+        "refId": "3244e9efa743",
+        "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "Why Are We Conscious?",
-        "refId": "534b195b01b0",
+        "text": "The Top MR Posts of 2026",
+        "refId": "30f31d7806a5",
         "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
@@ -109,57 +131,57 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
-        "refId": "9dd1e10633e8",
-        "source": "Construction Physics (Brian Potter)"
+        "text": "Private equity deal with corporate climate data group causes investor disquiet",
+        "refId": "e5c43162f879",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "The $409/Month AI GTM Engineer: How to Wire Claude, Clay, and MCP Into an Outbound Revenue Engine",
-        "refId": "8f99e172dc72",
-        "source": "The AI Corner (Ruben Dominguez)"
+        "text": "Top trader raises alarm on \u2018Balkanisation\u2019 of food supply",
+        "refId": "ef4e51dc1296",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-        "refId": "2a67ad0a9cda",
-        "source": "Dealbook (NYT)"
+        "text": "Hormuz attacks cause \u2018catastrophic\u2019 oil spills",
+        "refId": "dd87b036f14e",
+        "source": "Financial Times Markets"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7430.93,
-      "base": 7318.07,
+      "v": 7418.97,
+      "base": 7378.44,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 25187.15,
-      "base": 24745.98,
+      "v": 25090.63,
+      "base": 25028.96,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 50539.15,
-      "base": 49781.23,
+      "v": 50481.92,
+      "base": 50106.46,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 5.028,
+      "v": 5.036,
       "base": 5.028,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 14.82,
+      "v": 15.46,
       "base": 14.82,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 155.586,
-      "base": 153.29,
+      "v": 155.2747,
+      "base": 154.35,
       "bp": false
     }
   ]
