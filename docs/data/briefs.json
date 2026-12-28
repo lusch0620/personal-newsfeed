@@ -4,8 +4,14 @@
     "bullets": []
   },
   "FIG \u2014 Asset & Wealth Management": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "1 story in this lane today.",
+    "bullets": [
+      {
+        "text": "Harold Evensky, Trailblazer Of Advisory Profession, Passes Away At 84",
+        "refId": "79a710180395",
+        "source": "Financial Advisor Magazine"
+      }
+    ]
   },
   "FIG \u2014 Insurance": {
     "lede": "No stories in this lane today.",
@@ -51,19 +57,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Christmas assorted links",
-        "refId": "d7f3c44eded1",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "Export controls can help prevent war in Asia",
-        "refId": "21a1fcbace6f",
-        "source": "Noahpinion (Noah Smith)"
-      },
-      {
         "text": "My Anglican church music podcast with Rick Rubin",
         "refId": "ef555ba5e71a",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Year-end CWT retrospective led by the excellent Jeff Holmes",
+        "refId": "e1d8c4ea00ab",
+        "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+        "refId": "9dd1e10633e8",
+        "source": "Construction Physics (Brian Potter)"
       }
     ]
   },
@@ -71,19 +77,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Christmas assorted links",
-        "refId": "d7f3c44eded1",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "Export controls can help prevent war in Asia",
-        "refId": "21a1fcbace6f",
-        "source": "Noahpinion (Noah Smith)"
-      },
-      {
         "text": "My Anglican church music podcast with Rick Rubin",
         "refId": "ef555ba5e71a",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "The wild year in the world\u2019s hottest stock market",
+        "refId": "ad4f5ee8c0d7",
+        "source": "Financial Times Markets"
+      },
+      {
+        "text": "China dominates DR Congo mining despite US drive for share of spoils",
+        "refId": "7360dc6bf7df",
+        "source": "Financial Times Markets"
       }
     ]
   },
