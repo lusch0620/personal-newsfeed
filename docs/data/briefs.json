@@ -1,21 +1,37 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
-  },
-  "FIG \u2014 Asset & Wealth Management": {
     "lede": "1 story in this lane today.",
     "bullets": [
       {
-        "text": "Harold Evensky, Trailblazer Of Advisory Profession, Passes Away At 84",
-        "refId": "79a710180395",
-        "source": "Financial Advisor Magazine"
+        "text": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+        "refId": "e8bfb6307dac",
+        "source": "CNBC Finance"
       }
     ]
   },
-  "FIG \u2014 Insurance": {
+  "FIG \u2014 Asset & Wealth Management": {
     "lede": "No stories in this lane today.",
     "bullets": []
+  },
+  "FIG \u2014 Insurance": {
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "Tesla Delivers First Cybercab to Private Customer Amid US Scrutiny",
+        "refId": "ab6dc7c928b2",
+        "source": "Insurance Journal"
+      },
+      {
+        "text": "Delaware Eliminates $33.7 Million in Medical Debt for Citizens",
+        "refId": "2200ae1d60a9",
+        "source": "Insurance Journal"
+      },
+      {
+        "text": "As Jay Data Center Project Restarts, Maine Advisory Council Recommends 50 New Regulations",
+        "refId": "fbd21d509524",
+        "source": "Insurance Journal"
+      }
+    ]
   },
   "FIG \u2014 Specialty Finance": {
     "lede": "No stories in this lane today.",
@@ -29,25 +45,41 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The wild year in the world\u2019s hottest stock market",
-        "refId": "ad4f5ee8c0d7",
+        "text": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+        "refId": "2a67ad0a9cda",
+        "source": "Dealbook (NYT)"
+      },
+      {
+        "text": "Private equity deal with corporate climate data group causes investor disquiet",
+        "refId": "e5c43162f879",
         "source": "Financial Times Markets"
       },
       {
-        "text": "China dominates DR Congo mining despite US drive for share of spoils",
-        "refId": "7360dc6bf7df",
-        "source": "Financial Times Markets"
-      },
-      {
-        "text": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
-        "refId": "589af91bde7e",
+        "text": "Top trader raises alarm on \u2018Balkanisation\u2019 of food supply",
+        "refId": "ef4e51dc1296",
         "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "5 stories in this lane today.",
+    "bullets": [
+      {
+        "text": "Companies Rush to Quantum-Proof Crypto",
+        "refId": "ef177094d0cc",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "The Quantum Industry\u2019s Scouring the Moon for Helium-3",
+        "refId": "55b655a349f4",
+        "source": "The Daily Upside"
+      },
+      {
+        "text": "Quantum Heads Into 2027 Hand in Hand With AI",
+        "refId": "f2cf3f3d7e5f",
+        "source": "The Daily Upside"
+      }
+    ]
   },
   "Career Intel": {
     "lede": "No stories in this lane today.",
@@ -57,19 +89,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "My Anglican church music podcast with Rick Rubin",
-        "refId": "ef555ba5e71a",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "Year-end CWT retrospective led by the excellent Jeff Holmes",
-        "refId": "e1d8c4ea00ab",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
         "text": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
         "refId": "9dd1e10633e8",
         "source": "Construction Physics (Brian Potter)"
+      },
+      {
+        "text": "The $409/Month AI GTM Engineer: How to Wire Claude, Clay, and MCP Into an Outbound Revenue Engine",
+        "refId": "8f99e172dc72",
+        "source": "The AI Corner (Ruben Dominguez)"
+      },
+      {
+        "text": "Why Are We Conscious?",
+        "refId": "534b195b01b0",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
@@ -77,19 +109,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "My Anglican church music podcast with Rick Rubin",
-        "refId": "ef555ba5e71a",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+        "refId": "9dd1e10633e8",
+        "source": "Construction Physics (Brian Potter)"
       },
       {
-        "text": "The wild year in the world\u2019s hottest stock market",
-        "refId": "ad4f5ee8c0d7",
-        "source": "Financial Times Markets"
+        "text": "The $409/Month AI GTM Engineer: How to Wire Claude, Clay, and MCP Into an Outbound Revenue Engine",
+        "refId": "8f99e172dc72",
+        "source": "The AI Corner (Ruben Dominguez)"
       },
       {
-        "text": "China dominates DR Congo mining despite US drive for share of spoils",
-        "refId": "7360dc6bf7df",
-        "source": "Financial Times Markets"
+        "text": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+        "refId": "2a67ad0a9cda",
+        "source": "Dealbook (NYT)"
       }
     ]
   },
