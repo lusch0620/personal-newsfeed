@@ -57,9 +57,26 @@
     "source": "Financial Times Markets",
     "section": "Markets & Macro",
     "date": "2026-12-27T05:00:20+00:00",
-    "summary_raw": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+    "summary_raw": "Stocks seen as protection against downturns have soared as the AI rally has unwound",
     "summary_ai": {
       "digest": "Wall Street\u2019s value stocks beat growth by widest margin in decades",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "99a41522bd1b",
+    "title": "As Trump\u2019s watchdogs step back, ambitious AGs step up",
+    "url": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-27T05:00:21+00:00",
+    "summary_raw": "The president promised to gut business regulation but has decentralised it and empowered a group often referred to as \u2018aspiring governors\u2019",
+    "summary_ai": {
+      "digest": "As Trump\u2019s watchdogs step back, ambitious AGs step up",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -425,6 +442,91 @@
     }
   },
   {
+    "id": "4979f12464d6",
+    "title": "Goldman CEO David Solomon Urges Private Equity Firms To Sell Assets",
+    "url": "https://www.fa-mag.com/news/goldman-ceo-david-solomon-urges-private-equity-firms-to-sell-assets-89707.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T09:00:00+00:00",
+    "summary_raw": "Solomon advised buyout managers to make their peace with current conditions and return investors' cash.",
+    "summary_ai": {
+      "digest": "Goldman CEO David Solomon Urges Private Equity Firms To Sell Assets",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "6528c07d2d4d",
+    "title": "12 Defining Market Trades Of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+    "url": "https://www.fa-mag.com/news/12-defining-market-trades-of-2026--iran-war-bets--ai-riches--polymarket-profit-89708.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T09:15:00+00:00",
+    "summary_raw": "The year offered extraordinary and sometimes unusual ways to make and lose money.",
+    "summary_ai": {
+      "digest": "12 Defining Market Trades Of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "99b9fb45a355",
+    "title": "CLO Market's 'Next Version' Fueled By Wall Street-Backed Startup",
+    "url": "https://www.fa-mag.com/news/clo-market-s--next-version--fueled-by-wall-street-backed-startup-89709.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T09:30:00+00:00",
+    "summary_raw": "The firm is using quantitative models to guide trading across 1,000 loans.",
+    "summary_ai": {
+      "digest": "CLO Market's 'Next Version' Fueled By Wall Street-Backed Startup",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a89b96f4fc77",
+    "title": "20 Forecasters On 2027: No Recession, More AI Layoffs, The 'Death' Of PR",
+    "url": "https://www.fa-mag.com/news/20-forecasters-on-2027--no-recession--more-ai-layoffs--the--death--of-pr-89711.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T10:45:00+00:00",
+    "summary_raw": "The thing everyone is quietly afraid of is how much of the economy now rests on one industry.",
+    "summary_ai": {
+      "digest": "20 Forecasters On 2027: No Recession, More AI Layoffs, The 'Death' Of PR",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "2d652f28eb5b",
+    "title": "How Advisors Are Turning Stock Windfalls Into Generational Wealth",
+    "url": "https://www.fa-mag.com/news/how-advisors-are-turning-stock-windfalls-into-generational-wealth-89712.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T11:15:00+00:00",
+    "summary_raw": "GRATs offer a powerful strategy to save millions in estate taxes without tapping lifetime gift tax exemptions.",
+    "summary_ai": {
+      "digest": "How Advisors Are Turning Stock Windfalls Into Generational Wealth",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
     "id": "7f90956afa35",
     "title": "Maybank Singapore Cyberhack Triggers Unauthorized Transfers",
     "url": "https://www.insurancejournal.com/news/international/2026/12/28/897139.htm",
@@ -434,6 +536,23 @@
     "summary_raw": "Malayan Banking Bhd&#8217;s web banking platform in Singapore suffered a cybersecurity incident that saw unauthorized transfers from customer accounts, the latest in a wave of cyberattacks targeting Asian lenders. Among 1,160 customers affected in the Maybank2u SG breach, 138 experienced &#8230;",
     "summary_ai": {
       "digest": "Maybank Singapore Cyberhack Triggers Unauthorized Transfers",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "a09685c4452c",
+    "title": "Americans Over 45 Care More About Asset Protection Than Growth, Survey Says",
+    "url": "https://www.fa-mag.com/news/americans-over-45-care-more-about-asset-protection-than-growth--survey-says-89713.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T12:00:00+00:00",
+    "summary_raw": "The cost of living and inflation have older citizens thinking defensively about their retirement savings.",
+    "summary_ai": {
+      "digest": "Americans Over 45 Care More About Asset Protection Than Growth, Survey Says",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -510,6 +629,23 @@
     }
   },
   {
+    "id": "fe97b0bd551b",
+    "title": "Seniors Can Unlock Bigger Tax Savings Before Year's End",
+    "url": "https://www.fa-mag.com/news/seniors-can-unlock-bigger-tax-savings-before-year-s-end-89716.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T12:15:00+00:00",
+    "summary_raw": "Seniors have just days left to make certain financial moves that could put more money in their pockets.",
+    "summary_ai": {
+      "digest": "Seniors Can Unlock Bigger Tax Savings Before Year's End",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
     "id": "15268f17e0e1",
     "title": "Why AI Permitting Isn\u2019t Speeding Up Construction (Yet)",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html?utm_source=rss&utm_medium=rss&utm_campaign=why-ai-permitting-isnt-speeding-up-construction-yet",
@@ -561,6 +697,23 @@
     }
   },
   {
+    "id": "87341ece9428",
+    "title": "Ares Curbs Private Credit Fund Redemptions As 11.9% Request Exit",
+    "url": "https://www.fa-mag.com/news/ares-curbs-private-credit-fund-redemptions-as-11-9--request-exit-89721.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T13:30:00+00:00",
+    "summary_raw": "Repurchase requests were mostly from investors that had previously sought to pull money.",
+    "summary_ai": {
+      "digest": "Ares Curbs Private Credit Fund Redemptions As 11.9% Request Exit",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
     "id": "45518d57e43e",
     "title": "Storm Batters US Northeast, Canceling Hundreds of Flights",
     "url": "https://www.insurancejournal.com/news/east/2026/12/28/897157.htm",
@@ -595,6 +748,23 @@
     }
   },
   {
+    "id": "5b1a96d4c11f",
+    "title": "$700M New Jersey Team Leaves LPL For Perigon",
+    "url": "https://www.fa-mag.com/news/-700m-new-jersey-team-leaves-lpl-for-perigon-89718.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T14:30:00+00:00",
+    "summary_raw": "River's Edge was an early recruit to LPL's wirehouse breakaway program.",
+    "summary_ai": {
+      "digest": "$700M New Jersey Team Leaves LPL For Perigon",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
     "id": "e8bfb6307dac",
     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
@@ -621,6 +791,40 @@
     "summary_raw": "A top FIFA executive&#8217;s wife who works for Visa Inc. has sued a hotel chain, saying it refused to return $100,000 in family heirlooms she left in a Manhattan hotel&#8217;s room safe after claiming the jewelry was lost during hotel &#8230;",
     "summary_ai": {
       "digest": "Florida Visa Exec Sues After NY Hotel Won\u2019t Pay for $100,000 in Lost Jewelry",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "6655c5f7630a",
+    "title": "SEC Defends Ending Decades-Old Rule Backed By Citadel Securities",
+    "url": "https://www.fa-mag.com/news/sec-defends-ending-decades-old-rule-backed-by-citadel-securities-89722.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T15:00:00+00:00",
+    "summary_raw": "The rule was meant to ensure trades were executed at the best displayed price on an exchange.",
+    "summary_ai": {
+      "digest": "SEC Defends Ending Decades-Old Rule Backed By Citadel Securities",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "608218adfac0",
+    "title": "Muni Losses Mark Worst December Since \u201881 As Investors Yank Cash",
+    "url": "https://www.fa-mag.com/news/muni-losses-mark-worst-december-since--81-as-investors-yank-cash-89720.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T15:30:00+00:00",
+    "summary_raw": "The record pace of issuance in the municipal market has also hurt performance.",
+    "summary_ai": {
+      "digest": "Muni Losses Mark Worst December Since \u201881 As Investors Yank Cash",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -680,15 +884,15 @@
     }
   },
   {
-    "id": "9cadc4618290",
-    "title": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year",
-    "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-28T15:58:00+00:00",
-    "summary_raw": "One woman\u2019s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+    "id": "eb15f9563562",
+    "title": "Here's What The Cuba Strike Means For Your 401(k)",
+    "url": "https://www.fa-mag.com/news/here-s-what-the-cuba-strike-means-for-your-401-k-89723.html",
+    "source": "Financial Advisor Magazine",
+    "section": "FIG \u2014 Asset & Wealth Management",
+    "date": "2026-12-28T16:00:00+00:00",
+    "summary_raw": "Economists say consumers can expect the Cuba attack to feel less like Iran and more like Venezuela.",
     "summary_ai": {
-      "digest": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year",
+      "digest": "Here's What The Cuba Strike Means For Your 401(k)",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -782,23 +986,6 @@
     }
   },
   {
-    "id": "ee9110610bae",
-    "title": "The retirement cost families aren\u2019t talking about",
-    "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-28T16:55:00+00:00",
-    "summary_raw": "The difference between healthcare and long-term care may not become clear until you\u2019re living through it.",
-    "summary_ai": {
-      "digest": "The retirement cost families aren\u2019t talking about",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "73d1df760529",
     "title": "The AI Services Arbitrage Playbook (2027): 7 High-Margin Businesses You Can Launch With Zero Audience",
     "url": "https://www.the-ai-corner.com/p/ai-services-arbitrage-playbook-7-businesses-2027",
@@ -833,23 +1020,6 @@
     }
   },
   {
-    "id": "989fb336e4fa",
-    "title": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
-    "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-28T17:06:00+00:00",
-    "summary_raw": "The new names are honest. The trust fund is not: the \u201cstandard\u201d benefit is scheduled to pay 78% in late 2032.",
-    "summary_ai": {
-      "digest": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "74b5defc6dac",
     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
     "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
@@ -859,23 +1029,6 @@
     "summary_raw": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
     "summary_ai": {
       "digest": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
-    "id": "5700cada7920",
-    "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
-    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-28T17:45:00+00:00",
-    "summary_raw": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-    "summary_ai": {
-      "digest": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
@@ -952,23 +1105,6 @@
     }
   },
   {
-    "id": "d3cc97231a67",
-    "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
-    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "section": "Markets & Macro",
-    "date": "2026-12-28T19:00:00+00:00",
-    "summary_raw": "\u201cHe has given them until March 2027 to move out.\u201d",
-    "summary_ai": {
-      "digest": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
-      "summary_long": "",
-      "talking_points": [],
-      "topics": [],
-      "highlight": null,
-      "relevance": 5
-    }
-  },
-  {
     "id": "8da4c7f168a9",
     "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
     "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
@@ -1029,6 +1165,142 @@
     "summary_raw": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president\u2019s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
     "summary_ai": {
       "digest": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "e33bee073902",
+    "title": "How an Aussie digger became a test case down under",
+    "url": "https://www.ft.com/content/9a76f9fb-48b5-483c-b9ee-180e1e4322c1?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-29T00:01:01+00:00",
+    "summary_raw": "A geopolitical wrangle over a rare earths miner might now be heading for a precedent-setting resolution",
+    "summary_ai": {
+      "digest": "How an Aussie digger became a test case down under",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "c4707598ab37",
+    "title": "\u201cMedicare for All\u201d is still just a slogan, not a plan",
+    "url": "https://www.noahpinion.blog/p/medicare-for-all-is-still-just-a",
+    "source": "Noahpinion (Noah Smith)",
+    "section": "Learn",
+    "date": "2026-12-29T00:39:25+00:00",
+    "summary_raw": "A guest post by Jessica Riedl.",
+    "summary_ai": {
+      "digest": "\u201cMedicare for All\u201d is still just a slogan, not a plan",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "91cbcf7f2110",
+    "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+    "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-29T00:50:00+00:00",
+    "summary_raw": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+    "summary_ai": {
+      "digest": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "44f8ce019b20",
+    "title": "Chinese stock markets hit by \u2018absolutely brutal\u2019 tech sell-off in 2026",
+    "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+    "source": "Financial Times Markets",
+    "section": "Markets & Macro",
+    "date": "2026-12-29T01:00:01+00:00",
+    "summary_raw": "CSI 300 index on track for its biggest annual slide since the pandemic",
+    "summary_ai": {
+      "digest": "Chinese stock markets hit by \u2018absolutely brutal\u2019 tech sell-off in 2026",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "d3cc97231a67",
+    "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
+    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-29T01:15:00+00:00",
+    "summary_raw": "\u201cHe has given them until March 2027 to move out.\u201d",
+    "summary_ai": {
+      "digest": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "25d6f6fc4f8c",
+    "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-29T01:30:00+00:00",
+    "summary_raw": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "summary_ai": {
+      "digest": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "fae710a39592",
+    "title": "We fear our 401(k) will run out \u2014 so why do we treat our paychecks as infinite?",
+    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-29T02:39:00+00:00",
+    "summary_raw": "\u201cIt\u2019s far easier to live off a pile of money than to wonder if you will even earn that pile.\u201d",
+    "summary_ai": {
+      "digest": "We fear our 401(k) will run out \u2014 so why do we treat our paychecks as infinite?",
+      "summary_long": "",
+      "talking_points": [],
+      "topics": [],
+      "highlight": null,
+      "relevance": 5
+    }
+  },
+  {
+    "id": "5f6db799b831",
+    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "section": "Markets & Macro",
+    "date": "2026-12-29T04:25:00+00:00",
+    "summary_raw": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
+    "summary_ai": {
+      "digest": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
       "summary_long": "",
       "talking_points": [],
       "topics": [],
