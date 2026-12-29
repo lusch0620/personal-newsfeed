@@ -1,6 +1,6 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "2 stories in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
       {
         "text": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -11,17 +11,17 @@
         "text": "From AI bets to oil shocks: Turbulent 2026 in six charts",
         "refId": "74b5defc6dac",
         "source": "CNBC Finance"
+      },
+      {
+        "text": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+        "refId": "78c1c1356795",
+        "source": "CNBC Finance"
       }
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
     "lede": "5 stories in this lane today.",
     "bullets": [
-      {
-        "text": "Harold Evensky, Trailblazer Of Advisory Profession, Passes Away At 84",
-        "refId": "79a710180395",
-        "source": "Financial Advisor Magazine"
-      },
       {
         "text": "Goldman CEO David Solomon Urges Private Equity Firms To Sell Assets",
         "refId": "4979f12464d6",
@@ -31,6 +31,11 @@
         "text": "12 Defining Market Trades Of 2026: Iran War Bets, AI Riches, Polymarket Profit",
         "refId": "6528c07d2d4d",
         "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "CLO Market's 'Next Version' Fueled By Wall Street-Backed Startup",
+        "refId": "99b9fb45a355",
+        "source": "Financial Advisor Magazine"
       }
     ]
   },
@@ -38,28 +43,38 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Cedents benefit from softer conditions and broader coverage at Jan 1 as abundant capacity drives competition: Marsh",
-        "refId": "59c2b5fc690e",
+        "text": "RBC Capital Markets establishes new division to connect businesses with insurance-backed investment capital",
+        "refId": "b50659ce5158",
         "source": "Reinsurance News"
       },
       {
-        "text": "Maybank Singapore Cyberhack Triggers Unauthorized Transfers",
-        "refId": "7f90956afa35",
-        "source": "Insurance Journal"
+        "text": "Global property cat reinsurance rates fall 15% as cedents strengthen risk protection: Marsh Re",
+        "refId": "64ad745d8ad2",
+        "source": "Reinsurance News"
       },
       {
-        "text": "Standard Chartered Online Banking Hit by Outages Across Asia",
-        "refId": "7f975c461b1a",
-        "source": "Insurance Journal"
+        "text": "Cuba strikes could trigger wider insurance market disruption across Caribbean: Morningstar DBRS",
+        "refId": "85d826d2c6cc",
+        "source": "Reinsurance News"
       }
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "1 story in this lane today.",
+    "lede": "3 stories in this lane today.",
     "bullets": [
       {
         "text": "98 CMBS Loans Left Special Servicing and Came Back, Nearly Half Office",
         "refId": "1f83066d7a75",
+        "source": "Trepp Talk"
+      },
+      {
+        "text": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
+        "refId": "d96299227b42",
+        "source": "Finextra"
+      },
+      {
+        "text": "Las Vegas Is the Healthiest CMBS Hotel Market; Los Angeles Struggles",
+        "refId": "a43ee4e6f779",
         "source": "Trepp Talk"
       }
     ]
@@ -72,18 +87,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Private equity deal with corporate climate data group causes investor disquiet",
-        "refId": "e5c43162f879",
+        "text": "Gold\u2019s volatile year wreaks havoc on India\u2019s $100bn bullion loan market",
+        "refId": "883e57aa3757",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Top trader raises alarm on \u2018Balkanisation\u2019 of food supply",
-        "refId": "ef4e51dc1296",
+        "text": "Year in a word: The house",
+        "refId": "797ce92e385c",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Hormuz attacks cause \u2018catastrophic\u2019 oil spills",
-        "refId": "dd87b036f14e",
+        "text": "Liquidity is not everything in markets",
+        "refId": "0f44e0f88370",
         "source": "Financial Times Markets"
       }
     ]
@@ -116,18 +131,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "It is the humans who need greater alignment",
-        "refId": "2b29ef063db9",
+        "text": "Japan, Inc. can thrive in the age of AI",
+        "refId": "9bb81c486fe2",
+        "source": "Noahpinion (Noah Smith)"
+      },
+      {
+        "text": "Chinese guy tries to summarize why Elon might think we live in a simulation",
+        "refId": "20afc505dc8b",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "The Top MR Comments of 2026",
-        "refId": "3244e9efa743",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
-        "text": "The Top MR Posts of 2026",
-        "refId": "30f31d7806a5",
+        "text": "Teortaxes rant on AI",
+        "refId": "b6405dba06ee",
         "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
@@ -136,18 +151,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Private equity deal with corporate climate data group causes investor disquiet",
-        "refId": "e5c43162f879",
+        "text": "Japan, Inc. can thrive in the age of AI",
+        "refId": "9bb81c486fe2",
+        "source": "Noahpinion (Noah Smith)"
+      },
+      {
+        "text": "Gold\u2019s volatile year wreaks havoc on India\u2019s $100bn bullion loan market",
+        "refId": "883e57aa3757",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Top trader raises alarm on \u2018Balkanisation\u2019 of food supply",
-        "refId": "ef4e51dc1296",
-        "source": "Financial Times Markets"
-      },
-      {
-        "text": "Hormuz attacks cause \u2018catastrophic\u2019 oil spills",
-        "refId": "dd87b036f14e",
+        "text": "Year in a word: The house",
+        "refId": "797ce92e385c",
         "source": "Financial Times Markets"
       }
     ]
@@ -155,38 +170,38 @@
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7418.97,
-      "base": 7378.44,
+      "v": 7387.06,
+      "base": 7430.93,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 25090.63,
-      "base": 25028.96,
+      "v": 24942.97,
+      "base": 25187.15,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 50481.92,
-      "base": 50106.46,
+      "v": 50411.02,
+      "base": 50539.15,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 5.036,
-      "base": 5.028,
+      "v": 5.072,
+      "base": 5.036,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 15.43,
-      "base": 14.82,
+      "v": 15.73,
+      "base": 15.43,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 155.2747,
-      "base": 154.35,
+      "v": 154.8275,
+      "base": 155.59,
       "bp": false
     }
   ]
