@@ -1,6 +1,6 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "3 stories in this lane today.",
+    "lede": "4 stories in this lane today.",
     "bullets": [
       {
         "text": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -92,13 +92,13 @@
         "source": "Financial Times Markets"
       },
       {
-        "text": "Year in a word: The house",
-        "refId": "797ce92e385c",
+        "text": "OpenAI\u2019s rocky road to IPO",
+        "refId": "5bc380b47deb",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Liquidity is not everything in markets",
-        "refId": "0f44e0f88370",
+        "text": "Year in a word: The house",
+        "refId": "797ce92e385c",
         "source": "Financial Times Markets"
       }
     ]
@@ -131,11 +131,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Japan, Inc. can thrive in the age of AI",
-        "refId": "9bb81c486fe2",
-        "source": "Noahpinion (Noah Smith)"
-      },
-      {
         "text": "Chinese guy tries to summarize why Elon might think we live in a simulation",
         "refId": "20afc505dc8b",
         "source": "Marginal Revolution (Tyler Cowen)"
@@ -144,6 +139,11 @@
         "text": "Teortaxes rant on AI",
         "refId": "b6405dba06ee",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Why AI Permitting Isn\u2019t Speeding Up Construction (Yet)",
+        "refId": "15268f17e0e1",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
@@ -151,13 +151,13 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Japan, Inc. can thrive in the age of AI",
-        "refId": "9bb81c486fe2",
-        "source": "Noahpinion (Noah Smith)"
-      },
-      {
         "text": "Gold\u2019s volatile year wreaks havoc on India\u2019s $100bn bullion loan market",
         "refId": "883e57aa3757",
+        "source": "Financial Times Markets"
+      },
+      {
+        "text": "OpenAI\u2019s rocky road to IPO",
+        "refId": "5bc380b47deb",
         "source": "Financial Times Markets"
       },
       {
@@ -170,37 +170,37 @@
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7387.06,
+      "v": 7393.4,
       "base": 7430.93,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24942.97,
+      "v": 24936.332,
       "base": 25187.15,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 50411.02,
+      "v": 50455.94,
       "base": 50539.15,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 5.072,
+      "v": 5.064,
       "base": 5.036,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 15.73,
+      "v": 15.55,
       "base": 15.43,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 154.8275,
+      "v": 154.7525,
       "base": 155.59,
       "bp": false
     }
