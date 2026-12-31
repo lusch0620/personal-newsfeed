@@ -1,12 +1,7 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "5 stories in this lane today.",
+    "lede": "4 stories in this lane today.",
     "bullets": [
-      {
-        "text": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-        "refId": "7a6ee24f48e2",
-        "source": "Federal Reserve Press Releases"
-      },
       {
         "text": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
         "refId": "5339332dc882",
@@ -15,6 +10,11 @@
       {
         "text": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
         "refId": "4ec6a649aee5",
+        "source": "CNBC Finance"
+      },
+      {
+        "text": "Prediction market traders are split on rate outlook for 2027",
+        "refId": "9a6fea27ff10",
         "source": "CNBC Finance"
       }
     ]
@@ -87,11 +87,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "2027 Macro Alpha & Trades: Part 2 - The Dollar Is Diverging From Rates",
-        "refId": "1399de8cb984",
-        "source": "Capital Flows Research"
-      },
-      {
         "text": "The Fed, A.I. and Other Big Questions for 2027",
         "refId": "de4e261a0d41",
         "source": "Dealbook (NYT)"
@@ -99,6 +94,11 @@
       {
         "text": "Play Connections: DealBook Edition",
         "refId": "027d90924291",
+        "source": "Dealbook (NYT)"
+      },
+      {
+        "text": "Sign up for DealBook",
+        "refId": "7266ab567f47",
         "source": "Dealbook (NYT)"
       }
     ]
@@ -131,11 +131,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Private equity markets in everything",
-        "refId": "32f6fdb5e863",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
         "text": "What to Expect in 2027",
         "refId": "b067ca58b85d",
         "source": "Marginal Revolution (Tyler Cowen)"
@@ -144,6 +139,11 @@
         "text": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
         "refId": "57b9f0174bfe",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "What should I ask Ashlee Vance?",
+        "refId": "77b106ebe65e",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
@@ -151,56 +151,56 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-        "refId": "7a6ee24f48e2",
-        "source": "Federal Reserve Press Releases"
+        "text": "AI Adoption Is Not Shaping Up Like Past Technological Leaps for Banks",
+        "refId": "85006f9023c1",
+        "source": "The Daily Upside"
       },
       {
-        "text": "2027 Macro Alpha & Trades: Part 2 - The Dollar Is Diverging From Rates",
-        "refId": "1399de8cb984",
-        "source": "Capital Flows Research"
+        "text": "How Neobanks Branched Out in 2026",
+        "refId": "d0df94205da6",
+        "source": "The Daily Upside"
       },
       {
-        "text": "Private equity markets in everything",
-        "refId": "32f6fdb5e863",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "Taking Interest in Rate Hikes: What the Fed\u2019s 2027 Plans Mean for Banks",
+        "refId": "ed3cde069c8c",
+        "source": "The Daily Upside"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7225.44,
+      "v": 7265.61,
       "base": 7393.4,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24310.922,
+      "v": 24493.168,
       "base": 24936.33,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 49293.12,
+      "v": 49520.78,
       "base": 50455.94,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 5.189,
+      "v": 5.2,
       "base": 5.056,
       "bp": true
     },
     {
       "nm": "VIX",
-      "v": 19.17,
+      "v": 17.69,
       "base": 16.82,
       "bp": false
     },
     {
       "nm": "KBW Banks",
-      "v": 150.929,
+      "v": 151.725,
       "base": 154.75,
       "bp": false
     }
