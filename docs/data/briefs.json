@@ -1,6 +1,6 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "2 stories in this lane today.",
+    "lede": "5 stories in this lane today.",
     "bullets": [
       {
         "text": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
@@ -11,17 +11,17 @@
         "text": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
         "refId": "7a6ee24f48e2",
         "source": "Federal Reserve Press Releases"
+      },
+      {
+        "text": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+        "refId": "5339332dc882",
+        "source": "Federal Reserve Press Releases"
       }
     ]
   },
   "FIG \u2014 Asset & Wealth Management": {
     "lede": "5 stories in this lane today.",
     "bullets": [
-      {
-        "text": "Trusts &amp; Estates: January 2027 Digital Edition",
-        "refId": "df849d193eaf",
-        "source": "Wealth Management"
-      },
       {
         "text": "Treasurys Fall As Cuba Attack Stokes Fiscal And Inflation Angst",
         "refId": "bc050b2cc198",
@@ -30,6 +30,11 @@
       {
         "text": "Wells Fargo Strategists Throw Cold Water On Santa Rally Theory",
         "refId": "d47730846de6",
+        "source": "Financial Advisor Magazine"
+      },
+      {
+        "text": "What The Fed May Be Getting Wrong For 2027",
+        "refId": "23ca66455757",
         "source": "Financial Advisor Magazine"
       }
     ]
@@ -87,13 +92,13 @@
         "source": "Capital Flows Research"
       },
       {
-        "text": "European IPOs buck global trend to shrink in 2026",
-        "refId": "a0f9b52e6c4a",
+        "text": "US takes record share of private capital fundraising despite Trump turbulence",
+        "refId": "a79de0f7e2d9",
         "source": "Financial Times Markets"
       },
       {
-        "text": "US takes record share of private capital fundraising despite Trump turbulence",
-        "refId": "a79de0f7e2d9",
+        "text": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+        "refId": "ea6d2dc85200",
         "source": "Financial Times Markets"
       }
     ]
@@ -146,11 +151,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Trusts &amp; Estates: January 2027 Digital Edition",
-        "refId": "df849d193eaf",
-        "source": "Wealth Management"
-      },
-      {
         "text": "\u201cMedicare for All\u201d is still just a slogan, not a plan",
         "refId": "c4707598ab37",
         "source": "Noahpinion (Noah Smith)"
@@ -159,31 +159,36 @@
         "text": "2027 Macro Alpha & Trades: Part 1",
         "refId": "68fb96e41591",
         "source": "Capital Flows Research"
+      },
+      {
+        "text": "Innovating 2027: The Best- and Worst-Case Scenarios for AI Models Next Year",
+        "refId": "2421c71d0223",
+        "source": "The Daily Upside"
       }
     ]
   },
   "indices": [
     {
       "nm": "S&P 500",
-      "v": 7330.55,
+      "v": 7331.44,
       "base": 7418.97,
       "bp": false
     },
     {
       "nm": "Nasdaq",
-      "v": 24683.752,
+      "v": 24729.818,
       "base": 25090.63,
       "bp": false
     },
     {
       "nm": "Dow",
-      "v": 50031.91,
+      "v": 49962.51,
       "base": 50481.92,
       "bp": false
     },
     {
       "nm": "US 10Y",
-      "v": 5.062,
+      "v": 5.056,
       "base": 5.064,
       "bp": true
     },
@@ -195,7 +200,7 @@
     },
     {
       "nm": "KBW Banks",
-      "v": 153.0973,
+      "v": 152.818,
       "base": 155.27,
       "bp": false
     }
