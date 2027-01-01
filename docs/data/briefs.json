@@ -104,24 +104,8 @@
     ]
   },
   "Newsletters": {
-    "lede": "3 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "AI Adoption Is Not Shaping Up Like Past Technological Leaps for Banks",
-        "refId": "85006f9023c1",
-        "source": "The Daily Upside"
-      },
-      {
-        "text": "How Neobanks Branched Out in 2026",
-        "refId": "d0df94205da6",
-        "source": "The Daily Upside"
-      },
-      {
-        "text": "Taking Interest in Rate Hikes: What the Fed\u2019s 2027 Plans Mean for Banks",
-        "refId": "ed3cde069c8c",
-        "source": "The Daily Upside"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "Career Intel": {
     "lede": "No stories in this lane today.",
@@ -131,11 +115,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "What to Expect in 2027",
-        "refId": "b067ca58b85d",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
         "text": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
         "refId": "57b9f0174bfe",
         "source": "Marginal Revolution (Tyler Cowen)"
@@ -144,6 +123,11 @@
         "text": "What should I ask Ashlee Vance?",
         "refId": "77b106ebe65e",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "The 2027 SaaS Replacement Playbook: Cut $24,802/Year in Software Seats Using Claude, Agent Skills, and MCP",
+        "refId": "66a1d8081441",
+        "source": "The AI Corner (Ruben Dominguez)"
       }
     ]
   },
@@ -151,19 +135,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "AI Adoption Is Not Shaping Up Like Past Technological Leaps for Banks",
-        "refId": "85006f9023c1",
-        "source": "The Daily Upside"
+        "text": "The biggest fintech trends of 2026",
+        "refId": "137f39085892",
+        "source": "Finextra"
       },
       {
-        "text": "How Neobanks Branched Out in 2026",
-        "refId": "d0df94205da6",
-        "source": "The Daily Upside"
+        "text": "Court Halts Single-Stock Perp Trading On Kalshi, Coinbase",
+        "refId": "db47bed5a522",
+        "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Taking Interest in Rate Hikes: What the Fed\u2019s 2027 Plans Mean for Banks",
-        "refId": "ed3cde069c8c",
-        "source": "The Daily Upside"
+        "text": "Dollar Caps Best Year Since 2024 As Investors See More Gains",
+        "refId": "b1df47cd7520",
+        "source": "Financial Advisor Magazine"
       }
     ]
   },
