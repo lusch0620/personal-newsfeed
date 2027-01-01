@@ -23,18 +23,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Court Halts Single-Stock Perp Trading On Kalshi, Coinbase",
-        "refId": "db47bed5a522",
+        "text": "Vanishing Charitable Donations Reveal A More Disconnected America",
+        "refId": "808ad2d3a6ea",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Dollar Caps Best Year Since 2024 As Investors See More Gains",
-        "refId": "b1df47cd7520",
+        "text": "U.S. Benchmark Yield Is Set To End 2026 At Its Highest In 27 Years",
+        "refId": "35d21f8a9606",
         "source": "Financial Advisor Magazine"
       },
       {
-        "text": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
-        "refId": "5feefb7e107a",
+        "text": "Emerging Stocks Set For Fourth Year Of Gains As Oil Heralds Risk",
+        "refId": "c44d551d3ab1",
         "source": "Financial Advisor Magazine"
       }
     ]
@@ -42,11 +42,6 @@
   "FIG \u2014 Insurance": {
     "lede": "5 stories in this lane today.",
     "bullets": [
-      {
-        "text": "Reinsurer capital up 5% in 2026 as alternative growth accelerates: Marsh Re, AM Best",
-        "refId": "81267a72e98c",
-        "source": "Reinsurance News"
-      },
       {
         "text": "Protective names Meyers as Chief Legal Officer, Levy as Chief Digital & AI Officer",
         "refId": "53ea7f1c5893",
@@ -56,22 +51,17 @@
         "text": "Aegist Specialty establishes presence in DIFC",
         "refId": "8aafc8995abd",
         "source": "Reinsurance News"
+      },
+      {
+        "text": "Cyber reinsurance demand increases as AI risks continue to evolve: Aon",
+        "refId": "9f194ed5f0ff",
+        "source": "Reinsurance News"
       }
     ]
   },
   "FIG \u2014 Specialty Finance": {
-    "lede": "3 stories in this lane today.",
+    "lede": "1 story in this lane today.",
     "bullets": [
-      {
-        "text": "The biggest fintech trends of 2026",
-        "refId": "137f39085892",
-        "source": "Finextra"
-      },
-      {
-        "text": "One Loan Drives New Orleans Hotel Delinquency to 44.23%",
-        "refId": "daac9c3e142f",
-        "source": "Trepp Talk"
-      },
       {
         "text": "UK cyberattacks hit record high in 2026 \u2013 FT",
         "refId": "93ead34a9f97",
@@ -87,25 +77,31 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The Fed, A.I. and Other Big Questions for 2027",
-        "refId": "de4e261a0d41",
-        "source": "Dealbook (NYT)"
+        "text": "2027 Macro Alpha & Trades: Livestream Recording",
+        "refId": "acae20e1e15e",
+        "source": "Capital Flows Research"
       },
       {
-        "text": "Play Connections: DealBook Edition",
-        "refId": "027d90924291",
-        "source": "Dealbook (NYT)"
+        "text": "US stocks slip after Fed minutes hint at further rate rises",
+        "refId": "2b165076fe76",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "Sign up for DealBook",
-        "refId": "7266ab567f47",
-        "source": "Dealbook (NYT)"
+        "text": "Top nickel producer Indonesia facing \u2018difficult\u2019 choice over output curbs",
+        "refId": "f7fb4d67f77e",
+        "source": "Financial Times Markets"
       }
     ]
   },
   "Newsletters": {
-    "lede": "No stories in this lane today.",
-    "bullets": []
+    "lede": "1 story in this lane today.",
+    "bullets": [
+      {
+        "text": "Net Interest Survey",
+        "refId": "b88918498bcb",
+        "source": "Net Interest (Marc Rubinstein)"
+      }
+    ]
   },
   "Career Intel": {
     "lede": "No stories in this lane today.",
@@ -115,19 +111,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
-        "refId": "57b9f0174bfe",
+        "text": "EV Arts Patronage Tranche update",
+        "refId": "d513b81d8d1c",
         "source": "Marginal Revolution (Tyler Cowen)"
       },
       {
-        "text": "What should I ask Ashlee Vance?",
-        "refId": "77b106ebe65e",
-        "source": "Marginal Revolution (Tyler Cowen)"
+        "text": "Let people write with AI",
+        "refId": "9a551c6dcfb9",
+        "source": "Noahpinion (Noah Smith)"
       },
       {
-        "text": "The 2027 SaaS Replacement Playbook: Cut $24,802/Year in Software Seats Using Claude, Agent Skills, and MCP",
-        "refId": "66a1d8081441",
-        "source": "The AI Corner (Ruben Dominguez)"
+        "text": "Arthur Jafa and Tyler Cowen in conversation",
+        "refId": "2aa63739ed2a",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
@@ -135,19 +131,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "The biggest fintech trends of 2026",
-        "refId": "137f39085892",
-        "source": "Finextra"
+        "text": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+        "refId": "5339332dc882",
+        "source": "Federal Reserve Press Releases"
       },
       {
-        "text": "Court Halts Single-Stock Perp Trading On Kalshi, Coinbase",
-        "refId": "db47bed5a522",
-        "source": "Financial Advisor Magazine"
+        "text": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "refId": "4ec6a649aee5",
+        "source": "CNBC Finance"
       },
       {
-        "text": "Dollar Caps Best Year Since 2024 As Investors See More Gains",
-        "refId": "b1df47cd7520",
-        "source": "Financial Advisor Magazine"
+        "text": "Prediction market traders are split on rate outlook for 2027",
+        "refId": "9a6fea27ff10",
+        "source": "CNBC Finance"
       }
     ]
   },
@@ -179,7 +175,7 @@
     {
       "nm": "VIX",
       "v": 17.69,
-      "base": 16.82,
+      "base": 17.69,
       "bp": false
     },
     {
