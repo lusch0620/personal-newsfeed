@@ -1,23 +1,7 @@
 {
   "FIG \u2014 Banks": {
-    "lede": "4 stories in this lane today.",
-    "bullets": [
-      {
-        "text": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-        "refId": "5339332dc882",
-        "source": "Federal Reserve Press Releases"
-      },
-      {
-        "text": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-        "refId": "4ec6a649aee5",
-        "source": "CNBC Finance"
-      },
-      {
-        "text": "Prediction market traders are split on rate outlook for 2027",
-        "refId": "9a6fea27ff10",
-        "source": "CNBC Finance"
-      }
-    ]
+    "lede": "No stories in this lane today.",
+    "bullets": []
   },
   "FIG \u2014 Asset & Wealth Management": {
     "lede": "5 stories in this lane today.",
@@ -77,18 +61,18 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "2027 Macro Alpha & Trades: Livestream Recording",
-        "refId": "acae20e1e15e",
-        "source": "Capital Flows Research"
-      },
-      {
-        "text": "US stocks slip after Fed minutes hint at further rate rises",
-        "refId": "2b165076fe76",
+        "text": "An FT podcast pick: try The Story of Money",
+        "refId": "a36230441914",
         "source": "Financial Times Markets"
       },
       {
-        "text": "Top nickel producer Indonesia facing \u2018difficult\u2019 choice over output curbs",
-        "refId": "f7fb4d67f77e",
+        "text": "Activist short sellers enjoy revival as AI trade unravels",
+        "refId": "7cbedd310f01",
+        "source": "Financial Times Markets"
+      },
+      {
+        "text": "Predictions for the world in 2027",
+        "refId": "84ca0b473311",
         "source": "Financial Times Markets"
       }
     ]
@@ -111,11 +95,6 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "EV Arts Patronage Tranche update",
-        "refId": "d513b81d8d1c",
-        "source": "Marginal Revolution (Tyler Cowen)"
-      },
-      {
         "text": "Let people write with AI",
         "refId": "9a551c6dcfb9",
         "source": "Noahpinion (Noah Smith)"
@@ -124,6 +103,11 @@
         "text": "Arthur Jafa and Tyler Cowen in conversation",
         "refId": "2aa63739ed2a",
         "source": "Marginal Revolution (Tyler Cowen)"
+      },
+      {
+        "text": "Myths, Morals, and Movies",
+        "refId": "5775e884d2dc",
+        "source": "Marginal Revolution (Tyler Cowen)"
       }
     ]
   },
@@ -131,19 +115,19 @@
     "lede": "5 stories in this lane today.",
     "bullets": [
       {
-        "text": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-        "refId": "5339332dc882",
-        "source": "Federal Reserve Press Releases"
+        "text": "Let people write with AI",
+        "refId": "9a551c6dcfb9",
+        "source": "Noahpinion (Noah Smith)"
       },
       {
-        "text": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-        "refId": "4ec6a649aee5",
-        "source": "CNBC Finance"
+        "text": "An FT podcast pick: try The Story of Money",
+        "refId": "a36230441914",
+        "source": "Financial Times Markets"
       },
       {
-        "text": "Prediction market traders are split on rate outlook for 2027",
-        "refId": "9a6fea27ff10",
-        "source": "CNBC Finance"
+        "text": "Activist short sellers enjoy revival as AI trade unravels",
+        "refId": "7cbedd310f01",
+        "source": "Financial Times Markets"
       }
     ]
   },
